@@ -1,0 +1,21 @@
+{
+  "budget": "66e0538ab6ae4ad9aaccece39385dc745bc3d98510026dcd2a24688f2961a100",
+  "complete": true,
+  "final": "de7e2756b4b3c9bf27b0e91b7e9c60f784eabfb9bc43f57dc884337d89608400",
+  "order": "a206e99e8b36b63d9c9a5f1efb6eef3b3377a81efe6f2aca83b0cd405bc77020",
+  "policy": "1b0a4b3c32cca94d7e81277dee7b0c38d58e96c9165d964c483932dfb61c7817",
+  "registry": "8fd3f0a68b548fbecbd4bd46cae7fee2b7c72d0f53693896898a39bd16218116",
+  "root_kind": 1,
+  "root_role": 0,
+  "root_sku": 0,
+  "session": "15a1c317a16f0e3e13c4002ce1d05d1900000000000000000000000000000000",
+  "steps": 7,
+  "program_root": "09c7222d2b96d2173579f67d4ab5fd66af3fda17f6f338499364e4fe48d14124",
+  "program_nonce": "391759145989bd47380d03ed1be75c344bef36760df8f7edac7b8ba01de45a00",
+  "source_sha256": "30d1c5bb4ff353dec1f734396795ad3afef7b087576dd202dedc14d39af85014",
+  "adapter": "sum",
+  "program_context_version": 7,
+  "coverage_mode": "at_least",
+  "required_roles": 2,
+  "seal_nonce": "eb5901a78fdd2a9bc7fd5711241aa12200000000000000000000000000000000"
+}

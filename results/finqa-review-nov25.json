@@ -1,0 +1,114 @@
+[
+  {
+    "topology": "balanced",
+    "ids": [
+      "ETR/2016/page_23.pdf-2",
+      "RCL/2012/page_75.pdf-1",
+      "AON/2007/page_175.pdf-2",
+      "AES/2002/page_128.pdf-2",
+      "RSG/2016/page_145.pdf-1",
+      "GS/2012/page_189.pdf-2",
+      "AON/2007/page_188.pdf-4",
+      "MRO/2006/page_93.pdf-4"
+    ],
+    "events": 22,
+    "calls": 8,
+    "correct": 5,
+    "total": 273,
+    "reference_total": 269,
+    "framework": "1.0.10",
+    "dataset_sha256": "831dbfb2e785dbc227f895ce3f24046433467aec67b09db2bd6ac7692a8a30dc",
+    "source_sha256": "bad5b3a657267c2d3f343d0c341f20c78aaa2dbf7a3e601c7d44612533a9af57",
+    "immediate": {
+      "agent_private_witnesses_read": false,
+      "aggregate_verify_ms": 31.639584,
+      "archive_root": "13917880482160625987804567137799357599690898495393066764169795323443737850324",
+      "certificate_bytes": 28196,
+      "certified_view_root": "17618034192335648041329270024098569547074639689694498282969639220356070992091",
+      "events": 22,
+      "pairings_in_source_circuit": false,
+      "private_computation_authorized": true,
+      "record_ms": 3.739042,
+      "source_execution_certified": true,
+      "source_or_packet_archive_read": false,
+      "source_verify_ms": 3.135666,
+      "status": "pass",
+      "total_verify_ms": 67.695917
+    },
+    "native": {
+      "elapsed_ms": 7.590958,
+      "execution_authorized": true,
+      "profile": "attested-native",
+      "root": "8bb9c42a8fe9090c0d121462c28e4bff2c9ca67f7afd53d6bdd4b36f49c39910",
+      "view": "db6893286fa071668c81d13ed5fa6c1340a98296037895b6cf876fe43774f326"
+    },
+    "selective": {
+      "checked_distinct": 1,
+      "covered_required": 1,
+      "deadline": 10,
+      "elapsed_ms": 11.974333,
+      "execution_authorized": true,
+      "ignored_invalid_openings": 0,
+      "required_slots": 1,
+      "root": "8bb9c42a8fe9090c0d121462c28e4bff2c9ca67f7afd53d6bdd4b36f49c39910",
+      "state": "final-monitored",
+      "view": "db6893286fa071668c81d13ed5fa6c1340a98296037895b6cf876fe43774f326"
+    }
+  },
+  {
+    "topology": "ladder",
+    "ids": [
+      "PPG/2012/page_29.pdf-2",
+      "KHC/2018/page_132.pdf-3",
+      "GS/2014/page_165.pdf-2",
+      "AON/2015/page_96.pdf-2",
+      "HWM/2015/page_173.pdf-1",
+      "PNC/2012/page_247.pdf-2",
+      "ADBE/2008/page_74.pdf-1",
+      "AWK/2018/page_146.pdf-3"
+    ],
+    "events": 22,
+    "calls": 8,
+    "correct": 4,
+    "total": 329,
+    "reference_total": 326,
+    "framework": "1.0.10",
+    "dataset_sha256": "831dbfb2e785dbc227f895ce3f24046433467aec67b09db2bd6ac7692a8a30dc",
+    "source_sha256": "30bb6a2d7b0bace8ba2556ad20741f387801e32d84bbc9d15f4bb41761a9f8f4",
+    "immediate": {
+      "agent_private_witnesses_read": false,
+      "aggregate_verify_ms": 34.172208000000005,
+      "archive_root": "15673210537053534294548737743333523054192939276552348754089193300852579496982",
+      "certificate_bytes": 28122,
+      "certified_view_root": "16613193623675190314887000334499242482428992636231655951356172433190903579804",
+      "events": 22,
+      "pairings_in_source_circuit": false,
+      "private_computation_authorized": true,
+      "record_ms": 4.232125,
+      "source_execution_certified": true,
+      "source_or_packet_archive_read": false,
+      "source_verify_ms": 3.4125829999999997,
+      "status": "pass",
+      "total_verify_ms": 73.558417
+    },
+    "native": {
+      "elapsed_ms": 7.575958,
+      "execution_authorized": true,
+      "profile": "attested-native",
+      "root": "57dbda2d892000a1e5ed80fc23cc323f6640c418943fba87fcdc45360a5aae01",
+      "view": "9c84bbe5604e5950ed9481b9f75fdf0fd3876daebc70f69e365108b7ffbbba24"
+    },
+    "selective": {
+      "checked_distinct": 1,
+      "covered_required": 1,
+      "deadline": 10,
+      "elapsed_ms": 11.711167,
+      "execution_authorized": true,
+      "ignored_invalid_openings": 0,
+      "required_slots": 1,
+      "root": "57dbda2d892000a1e5ed80fc23cc323f6640c418943fba87fcdc45360a5aae01",
+      "state": "final-monitored",
+      "view": "9c84bbe5604e5950ed9481b9f75fdf0fd3876daebc70f69e365108b7ffbbba24"
+    }
+  }
+]

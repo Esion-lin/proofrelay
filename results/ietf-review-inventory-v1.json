@@ -1,0 +1,999 @@
+{
+  "binary_sha256": "a67af7c882c9a935807f288a2fcf4300335052a5c11c9059583f91f9b74eb21d",
+  "board": {
+    "monitor": {
+      "cpu_ms": 46.025999999999996,
+      "elapsed_ms": 40.563834,
+      "events": 31,
+      "execution_authorized": true,
+      "root": "7424a7407a89f39ea970199fd26f5aa9c75e0973bd1f4ddd76faf65690b00510",
+      "state": "final-eager",
+      "view": "413868b89a2a1a57921999c330afed542b7f3dd9b588149e006bacc7b6c6f018",
+      "wall_ms": 45.896667
+    },
+    "monitor_ms": 48.9695,
+    "publish_ms": 9.061084,
+    "tick_ms": 22.202792000000304
+  },
+  "clients": [
+    {
+      "role": 6,
+      "seconds_from_publication": 6828,
+      "slots": 1,
+      "team": "OPSDIR",
+      "ticket": 25093,
+      "trials": [
+        {
+          "bytes": 1673,
+          "method": "relay",
+          "rep": 0,
+          "response_ms": 20.928291999999793,
+          "verify_ms": 18.964667
+        },
+        {
+          "bytes": 1895,
+          "method": "index",
+          "rep": 0,
+          "response_ms": 19.88241699999982,
+          "verify_ms": 17.771583
+        },
+        {
+          "bytes": 6574,
+          "method": "scan",
+          "rep": 0,
+          "response_ms": 34.1284169999998,
+          "verify_ms": 31.947167
+        },
+        {
+          "bytes": 1895,
+          "method": "index",
+          "rep": 1,
+          "response_ms": 19.84087499999987,
+          "verify_ms": 17.771958
+        },
+        {
+          "bytes": 6574,
+          "method": "scan",
+          "rep": 1,
+          "response_ms": 34.61800000000004,
+          "verify_ms": 32.315667
+        },
+        {
+          "bytes": 1673,
+          "method": "relay",
+          "rep": 1,
+          "response_ms": 20.105708,
+          "verify_ms": 17.836541
+        },
+        {
+          "bytes": 6574,
+          "method": "scan",
+          "rep": 2,
+          "response_ms": 34.994707999999704,
+          "verify_ms": 32.759958
+        },
+        {
+          "bytes": 1673,
+          "method": "relay",
+          "rep": 2,
+          "response_ms": 19.863666000000002,
+          "verify_ms": 17.738834
+        },
+        {
+          "bytes": 1895,
+          "method": "index",
+          "rep": 2,
+          "response_ms": 19.920083999999783,
+          "verify_ms": 17.653375
+        },
+        {
+          "bytes": 1673,
+          "method": "relay",
+          "rep": 3,
+          "response_ms": 19.373040999999702,
+          "verify_ms": 17.227166
+        },
+        {
+          "bytes": 1895,
+          "method": "index",
+          "rep": 3,
+          "response_ms": 19.573791000000007,
+          "verify_ms": 17.348833
+        },
+        {
+          "bytes": 6574,
+          "method": "scan",
+          "rep": 3,
+          "response_ms": 34.433916999999866,
+          "verify_ms": 32.140667
+        },
+        {
+          "bytes": 1895,
+          "method": "index",
+          "rep": 4,
+          "response_ms": 20.004290999999785,
+          "verify_ms": 17.7925
+        },
+        {
+          "bytes": 6574,
+          "method": "scan",
+          "rep": 4,
+          "response_ms": 33.86262500000026,
+          "verify_ms": 31.704375
+        },
+        {
+          "bytes": 1673,
+          "method": "relay",
+          "rep": 4,
+          "response_ms": 19.998042000000105,
+          "verify_ms": 17.71475
+        },
+        {
+          "bytes": 6574,
+          "method": "scan",
+          "rep": 5,
+          "response_ms": 34.368832999999825,
+          "verify_ms": 32.2295
+        },
+        {
+          "bytes": 1673,
+          "method": "relay",
+          "rep": 5,
+          "response_ms": 20.283875000000062,
+          "verify_ms": 17.907542
+        },
+        {
+          "bytes": 1895,
+          "method": "index",
+          "rep": 5,
+          "response_ms": 19.788958999999995,
+          "verify_ms": 17.493417
+        },
+        {
+          "bytes": 1673,
+          "method": "relay",
+          "rep": 6,
+          "response_ms": 19.66512499999995,
+          "verify_ms": 17.456875
+        },
+        {
+          "bytes": 1895,
+          "method": "index",
+          "rep": 6,
+          "response_ms": 19.488083000000156,
+          "verify_ms": 17.197
+        },
+        {
+          "bytes": 6574,
+          "method": "scan",
+          "rep": 6,
+          "response_ms": 33.99387499999973,
+          "verify_ms": 31.936083
+        },
+        {
+          "bytes": 1895,
+          "method": "index",
+          "rep": 7,
+          "response_ms": 19.725415999999996,
+          "verify_ms": 17.691
+        },
+        {
+          "bytes": 6574,
+          "method": "scan",
+          "rep": 7,
+          "response_ms": 34.48233300000014,
+          "verify_ms": 32.408375
+        },
+        {
+          "bytes": 1673,
+          "method": "relay",
+          "rep": 7,
+          "response_ms": 19.583334000000008,
+          "verify_ms": 17.499042
+        },
+        {
+          "bytes": 6574,
+          "method": "scan",
+          "rep": 8,
+          "response_ms": 35.1490830000003,
+          "verify_ms": 32.914125
+        },
+        {
+          "bytes": 1673,
+          "method": "relay",
+          "rep": 8,
+          "response_ms": 19.74479099999993,
+          "verify_ms": 17.496125
+        },
+        {
+          "bytes": 1895,
+          "method": "index",
+          "rep": 8,
+          "response_ms": 19.59691699999988,
+          "verify_ms": 17.599417
+        },
+        {
+          "bytes": 1673,
+          "method": "relay",
+          "rep": 9,
+          "response_ms": 20.05595799999993,
+          "verify_ms": 17.828875
+        },
+        {
+          "bytes": 1895,
+          "method": "index",
+          "rep": 9,
+          "response_ms": 19.875584000000224,
+          "verify_ms": 17.973
+        },
+        {
+          "bytes": 6574,
+          "method": "scan",
+          "rep": 9,
+          "response_ms": 35.391250000000426,
+          "verify_ms": 33.286083
+        },
+        {
+          "bytes": 1895,
+          "method": "index",
+          "rep": 10,
+          "response_ms": 19.942707999999865,
+          "verify_ms": 17.782459
+        },
+        {
+          "bytes": 6574,
+          "method": "scan",
+          "rep": 10,
+          "response_ms": 34.68483400000011,
+          "verify_ms": 32.380542
+        },
+        {
+          "bytes": 1673,
+          "method": "relay",
+          "rep": 10,
+          "response_ms": 20.132666999999937,
+          "verify_ms": 17.732833
+        },
+        {
+          "bytes": 6574,
+          "method": "scan",
+          "rep": 11,
+          "response_ms": 35.476917,
+          "verify_ms": 33.210167
+        },
+        {
+          "bytes": 1673,
+          "method": "relay",
+          "rep": 11,
+          "response_ms": 20.1060420000001,
+          "verify_ms": 17.937875
+        },
+        {
+          "bytes": 1895,
+          "method": "index",
+          "rep": 11,
+          "response_ms": 19.990167000000003,
+          "verify_ms": 17.755292
+        },
+        {
+          "bytes": 1673,
+          "method": "relay",
+          "rep": 12,
+          "response_ms": 19.588124999999845,
+          "verify_ms": 17.413083
+        },
+        {
+          "bytes": 1895,
+          "method": "index",
+          "rep": 12,
+          "response_ms": 19.480708000000124,
+          "verify_ms": 17.511833
+        },
+        {
+          "bytes": 6574,
+          "method": "scan",
+          "rep": 12,
+          "response_ms": 34.07758400000027,
+          "verify_ms": 31.953834
+        },
+        {
+          "bytes": 1895,
+          "method": "index",
+          "rep": 13,
+          "response_ms": 19.619374999999994,
+          "verify_ms": 17.523042
+        },
+        {
+          "bytes": 6574,
+          "method": "scan",
+          "rep": 13,
+          "response_ms": 33.76549999999989,
+          "verify_ms": 31.549292
+        },
+        {
+          "bytes": 1673,
+          "method": "relay",
+          "rep": 13,
+          "response_ms": 20.441708999999975,
+          "verify_ms": 17.612916
+        },
+        {
+          "bytes": 6574,
+          "method": "scan",
+          "rep": 14,
+          "response_ms": 34.045417000000185,
+          "verify_ms": 31.919208
+        },
+        {
+          "bytes": 1673,
+          "method": "relay",
+          "rep": 14,
+          "response_ms": 20.385708999999697,
+          "verify_ms": 17.9445
+        },
+        {
+          "bytes": 1895,
+          "method": "index",
+          "rep": 14,
+          "response_ms": 19.6277079999998,
+          "verify_ms": 17.403084
+        },
+        {
+          "bytes": 1673,
+          "method": "relay",
+          "rep": 15,
+          "response_ms": 19.87079199999986,
+          "verify_ms": 17.683708
+        },
+        {
+          "bytes": 1895,
+          "method": "index",
+          "rep": 15,
+          "response_ms": 20.060374999999908,
+          "verify_ms": 17.679375
+        },
+        {
+          "bytes": 6574,
+          "method": "scan",
+          "rep": 15,
+          "response_ms": 34.55533299999969,
+          "verify_ms": 32.464625
+        },
+        {
+          "bytes": 1895,
+          "method": "index",
+          "rep": 16,
+          "response_ms": 19.834332999999926,
+          "verify_ms": 17.781334
+        },
+        {
+          "bytes": 6574,
+          "method": "scan",
+          "rep": 16,
+          "response_ms": 34.718375000000194,
+          "verify_ms": 32.5535
+        },
+        {
+          "bytes": 1673,
+          "method": "relay",
+          "rep": 16,
+          "response_ms": 20.70445799999998,
+          "verify_ms": 18.184
+        },
+        {
+          "bytes": 6574,
+          "method": "scan",
+          "rep": 17,
+          "response_ms": 35.185083000000006,
+          "verify_ms": 32.8885
+        },
+        {
+          "bytes": 1673,
+          "method": "relay",
+          "rep": 17,
+          "response_ms": 20.12212499999988,
+          "verify_ms": 17.827709
+        },
+        {
+          "bytes": 1895,
+          "method": "index",
+          "rep": 17,
+          "response_ms": 20.12299999999989,
+          "verify_ms": 17.998208
+        },
+        {
+          "bytes": 1673,
+          "method": "relay",
+          "rep": 18,
+          "response_ms": 20.376249999999985,
+          "verify_ms": 18.178792
+        },
+        {
+          "bytes": 1895,
+          "method": "index",
+          "rep": 18,
+          "response_ms": 20.18929199999997,
+          "verify_ms": 18.055042
+        },
+        {
+          "bytes": 6574,
+          "method": "scan",
+          "rep": 18,
+          "response_ms": 34.9565829999996,
+          "verify_ms": 32.764333
+        },
+        {
+          "bytes": 1895,
+          "method": "index",
+          "rep": 19,
+          "response_ms": 20.777833000000356,
+          "verify_ms": 18.306333
+        },
+        {
+          "bytes": 6574,
+          "method": "scan",
+          "rep": 19,
+          "response_ms": 34.741292000000534,
+          "verify_ms": 32.633458
+        },
+        {
+          "bytes": 1673,
+          "method": "relay",
+          "rep": 19,
+          "response_ms": 20.306749999999596,
+          "verify_ms": 17.908083
+        },
+        {
+          "bytes": 6574,
+          "method": "scan",
+          "rep": 20,
+          "response_ms": 35.26704200000008,
+          "verify_ms": 32.83375
+        },
+        {
+          "bytes": 1673,
+          "method": "relay",
+          "rep": 20,
+          "response_ms": 20.028374999999876,
+          "verify_ms": 17.76075
+        },
+        {
+          "bytes": 1895,
+          "method": "index",
+          "rep": 20,
+          "response_ms": 19.736958000000193,
+          "verify_ms": 17.634834
+        }
+      ]
+    },
+    {
+      "role": 9,
+      "seconds_from_publication": 251407,
+      "slots": 1,
+      "team": "SECDIR",
+      "ticket": 25112,
+      "trials": [
+        {
+          "bytes": 1895,
+          "method": "index",
+          "rep": 0,
+          "response_ms": 19.50295900000043,
+          "verify_ms": 17.491
+        },
+        {
+          "bytes": 6574,
+          "method": "scan",
+          "rep": 0,
+          "response_ms": 34.31833299999987,
+          "verify_ms": 32.272792
+        },
+        {
+          "bytes": 1673,
+          "method": "relay",
+          "rep": 0,
+          "response_ms": 19.40225000000062,
+          "verify_ms": 17.451
+        },
+        {
+          "bytes": 6574,
+          "method": "scan",
+          "rep": 1,
+          "response_ms": 34.07749999999954,
+          "verify_ms": 32.036959
+        },
+        {
+          "bytes": 1673,
+          "method": "relay",
+          "rep": 1,
+          "response_ms": 19.916916999999756,
+          "verify_ms": 17.759083
+        },
+        {
+          "bytes": 1895,
+          "method": "index",
+          "rep": 1,
+          "response_ms": 20.07954100000031,
+          "verify_ms": 18.163333
+        },
+        {
+          "bytes": 1673,
+          "method": "relay",
+          "rep": 2,
+          "response_ms": 19.44974999999971,
+          "verify_ms": 17.471834
+        },
+        {
+          "bytes": 1895,
+          "method": "index",
+          "rep": 2,
+          "response_ms": 20.053707999999837,
+          "verify_ms": 18.105542
+        },
+        {
+          "bytes": 6574,
+          "method": "scan",
+          "rep": 2,
+          "response_ms": 35.23316600000026,
+          "verify_ms": 32.782875
+        },
+        {
+          "bytes": 1895,
+          "method": "index",
+          "rep": 3,
+          "response_ms": 19.891041000000165,
+          "verify_ms": 17.97875
+        },
+        {
+          "bytes": 6574,
+          "method": "scan",
+          "rep": 3,
+          "response_ms": 34.39233299999955,
+          "verify_ms": 32.559666
+        },
+        {
+          "bytes": 1673,
+          "method": "relay",
+          "rep": 3,
+          "response_ms": 20.152750000000275,
+          "verify_ms": 17.950583
+        },
+        {
+          "bytes": 6574,
+          "method": "scan",
+          "rep": 4,
+          "response_ms": 33.84570800000031,
+          "verify_ms": 31.945875
+        },
+        {
+          "bytes": 1673,
+          "method": "relay",
+          "rep": 4,
+          "response_ms": 19.942665999999498,
+          "verify_ms": 17.941125
+        },
+        {
+          "bytes": 1895,
+          "method": "index",
+          "rep": 4,
+          "response_ms": 19.85620800000021,
+          "verify_ms": 17.753708
+        },
+        {
+          "bytes": 1673,
+          "method": "relay",
+          "rep": 5,
+          "response_ms": 19.567208999999863,
+          "verify_ms": 17.627375
+        },
+        {
+          "bytes": 1895,
+          "method": "index",
+          "rep": 5,
+          "response_ms": 19.789749999999273,
+          "verify_ms": 17.842083
+        },
+        {
+          "bytes": 6574,
+          "method": "scan",
+          "rep": 5,
+          "response_ms": 34.325583000000215,
+          "verify_ms": 32.538
+        },
+        {
+          "bytes": 1895,
+          "method": "index",
+          "rep": 6,
+          "response_ms": 20.22404200000061,
+          "verify_ms": 18.201084
+        },
+        {
+          "bytes": 6574,
+          "method": "scan",
+          "rep": 6,
+          "response_ms": 35.354375000000715,
+          "verify_ms": 33.274875
+        },
+        {
+          "bytes": 1673,
+          "method": "relay",
+          "rep": 6,
+          "response_ms": 19.91308400000058,
+          "verify_ms": 17.805
+        },
+        {
+          "bytes": 6574,
+          "method": "scan",
+          "rep": 7,
+          "response_ms": 35.78516699999934,
+          "verify_ms": 33.648167
+        },
+        {
+          "bytes": 1673,
+          "method": "relay",
+          "rep": 7,
+          "response_ms": 19.850541000000277,
+          "verify_ms": 17.826917
+        },
+        {
+          "bytes": 1895,
+          "method": "index",
+          "rep": 7,
+          "response_ms": 20.52233399999981,
+          "verify_ms": 18.407458
+        },
+        {
+          "bytes": 1673,
+          "method": "relay",
+          "rep": 8,
+          "response_ms": 19.77570800000006,
+          "verify_ms": 17.753084
+        },
+        {
+          "bytes": 1895,
+          "method": "index",
+          "rep": 8,
+          "response_ms": 20.973291999999866,
+          "verify_ms": 18.819833
+        },
+        {
+          "bytes": 6574,
+          "method": "scan",
+          "rep": 8,
+          "response_ms": 35.90087499999939,
+          "verify_ms": 33.782458
+        },
+        {
+          "bytes": 1895,
+          "method": "index",
+          "rep": 9,
+          "response_ms": 20.338041999999668,
+          "verify_ms": 18.185292
+        },
+        {
+          "bytes": 6574,
+          "method": "scan",
+          "rep": 9,
+          "response_ms": 34.77437500000047,
+          "verify_ms": 32.577542
+        },
+        {
+          "bytes": 1673,
+          "method": "relay",
+          "rep": 9,
+          "response_ms": 19.683166000000085,
+          "verify_ms": 17.376209
+        },
+        {
+          "bytes": 6574,
+          "method": "scan",
+          "rep": 10,
+          "response_ms": 35.047959000000795,
+          "verify_ms": 32.859875
+        },
+        {
+          "bytes": 1673,
+          "method": "relay",
+          "rep": 10,
+          "response_ms": 20.056042000000218,
+          "verify_ms": 17.942833
+        },
+        {
+          "bytes": 1895,
+          "method": "index",
+          "rep": 10,
+          "response_ms": 19.96399999999987,
+          "verify_ms": 17.831292
+        },
+        {
+          "bytes": 1673,
+          "method": "relay",
+          "rep": 11,
+          "response_ms": 19.785416999999583,
+          "verify_ms": 17.60825
+        },
+        {
+          "bytes": 1895,
+          "method": "index",
+          "rep": 11,
+          "response_ms": 20.16858300000024,
+          "verify_ms": 18.089625
+        },
+        {
+          "bytes": 6574,
+          "method": "scan",
+          "rep": 11,
+          "response_ms": 34.61137499999989,
+          "verify_ms": 32.416125
+        },
+        {
+          "bytes": 1895,
+          "method": "index",
+          "rep": 12,
+          "response_ms": 20.062291000000343,
+          "verify_ms": 17.906875
+        },
+        {
+          "bytes": 6574,
+          "method": "scan",
+          "rep": 12,
+          "response_ms": 34.96674999999971,
+          "verify_ms": 32.736584
+        },
+        {
+          "bytes": 1673,
+          "method": "relay",
+          "rep": 12,
+          "response_ms": 20.255833000000223,
+          "verify_ms": 18.1675
+        },
+        {
+          "bytes": 6574,
+          "method": "scan",
+          "rep": 13,
+          "response_ms": 35.008165999999896,
+          "verify_ms": 32.9655
+        },
+        {
+          "bytes": 1673,
+          "method": "relay",
+          "rep": 13,
+          "response_ms": 20.55829199999959,
+          "verify_ms": 18.517375
+        },
+        {
+          "bytes": 1895,
+          "method": "index",
+          "rep": 13,
+          "response_ms": 20.02325000000038,
+          "verify_ms": 17.930209
+        },
+        {
+          "bytes": 1673,
+          "method": "relay",
+          "rep": 14,
+          "response_ms": 19.878000000000284,
+          "verify_ms": 17.763417
+        },
+        {
+          "bytes": 1895,
+          "method": "index",
+          "rep": 14,
+          "response_ms": 20.089916999999957,
+          "verify_ms": 18.144875
+        },
+        {
+          "bytes": 6574,
+          "method": "scan",
+          "rep": 14,
+          "response_ms": 34.93466699999992,
+          "verify_ms": 33.131917
+        },
+        {
+          "bytes": 1895,
+          "method": "index",
+          "rep": 15,
+          "response_ms": 20.287374999999663,
+          "verify_ms": 18.075917
+        },
+        {
+          "bytes": 6574,
+          "method": "scan",
+          "rep": 15,
+          "response_ms": 34.74641599999995,
+          "verify_ms": 32.628042
+        },
+        {
+          "bytes": 1673,
+          "method": "relay",
+          "rep": 15,
+          "response_ms": 20.11791700000032,
+          "verify_ms": 17.788708
+        },
+        {
+          "bytes": 6574,
+          "method": "scan",
+          "rep": 16,
+          "response_ms": 35.04845900000042,
+          "verify_ms": 33.151333
+        },
+        {
+          "bytes": 1673,
+          "method": "relay",
+          "rep": 16,
+          "response_ms": 19.714291999999745,
+          "verify_ms": 17.557708
+        },
+        {
+          "bytes": 1895,
+          "method": "index",
+          "rep": 16,
+          "response_ms": 20.63895800000015,
+          "verify_ms": 18.34325
+        },
+        {
+          "bytes": 1673,
+          "method": "relay",
+          "rep": 17,
+          "response_ms": 20.0471250000005,
+          "verify_ms": 17.89325
+        },
+        {
+          "bytes": 1895,
+          "method": "index",
+          "rep": 17,
+          "response_ms": 19.64770800000082,
+          "verify_ms": 17.590709
+        },
+        {
+          "bytes": 6574,
+          "method": "scan",
+          "rep": 17,
+          "response_ms": 34.691082999999345,
+          "verify_ms": 32.752375
+        },
+        {
+          "bytes": 1895,
+          "method": "index",
+          "rep": 18,
+          "response_ms": 20.080583000000374,
+          "verify_ms": 18.000208
+        },
+        {
+          "bytes": 6574,
+          "method": "scan",
+          "rep": 18,
+          "response_ms": 34.918250000000484,
+          "verify_ms": 33.160542
+        },
+        {
+          "bytes": 1673,
+          "method": "relay",
+          "rep": 18,
+          "response_ms": 20.038374999999498,
+          "verify_ms": 17.868375
+        },
+        {
+          "bytes": 6574,
+          "method": "scan",
+          "rep": 19,
+          "response_ms": 35.94745900000085,
+          "verify_ms": 33.854208
+        },
+        {
+          "bytes": 1673,
+          "method": "relay",
+          "rep": 19,
+          "response_ms": 19.864042000000026,
+          "verify_ms": 17.499542
+        },
+        {
+          "bytes": 1895,
+          "method": "index",
+          "rep": 19,
+          "response_ms": 20.047374999999867,
+          "verify_ms": 18.134625
+        },
+        {
+          "bytes": 1673,
+          "method": "relay",
+          "rep": 20,
+          "response_ms": 19.9217909999998,
+          "verify_ms": 17.641958
+        },
+        {
+          "bytes": 1895,
+          "method": "index",
+          "rep": 20,
+          "response_ms": 19.86787500000009,
+          "verify_ms": 17.862459
+        },
+        {
+          "bytes": 6574,
+          "method": "scan",
+          "rep": 20,
+          "response_ms": 34.78924999999933,
+          "verify_ms": 32.827208
+        }
+      ]
+    }
+  ],
+  "compact_sha256": "2f116099a379068e8267058736a32e983bc5c72594ae84df86de4ae21d537bb6",
+  "docket_sha256": "a081280049c57aee29f097f887562e5f81a76e53b4bf0ba34adb909caef33dd9",
+  "draft_sha256": "a84ec7e793bfb634a9fbb797e0059530877adbdccd2312bc12e412051a97c4fe",
+  "etcd_sha256": "3ef08956a108eae919d1f914b3af4912fb1d1582b290f0a89640b7098c9df1ab",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "preparation": {
+    "arms": {
+      "index": {
+        "proof": {
+          "cpu_ms": 14584.302000000001,
+          "elapsed_ms": 6117.6600419999995,
+          "source_proof_bytes": 128,
+          "view_root": "413868b89a2a1a57921999c330afed542b7f3dd9b588149e006bacc7b6c6f018",
+          "wall_ms": 6144.801709
+        },
+        "serving_material": {
+          "cpu_ms": 20.184,
+          "directory": "c0e4e94dca1285ea28cbb1fef3dce400b85fb872eef80f233550a751fb478e1f",
+          "elapsed_ms": 17.475709,
+          "root": "7424a7407a89f39ea970199fd26f5aa9c75e0973bd1f4ddd76faf65690b00510",
+          "wall_ms": 22.146375
+        }
+      },
+      "relay": {
+        "proof": {
+          "cpu_ms": 14310.972999999998,
+          "elapsed_ms": 6015.853583,
+          "source_proof_bytes": 128,
+          "view_root": "413868b89a2a1a57921999c330afed542b7f3dd9b588149e006bacc7b6c6f018",
+          "wall_ms": 6036.891667
+        },
+        "serving_material": {
+          "cpu_ms": 15.225000000000001,
+          "elapsed_ms": 13.107541000000001,
+          "opened": 31,
+          "wall_ms": 17.089917
+        }
+      }
+    },
+    "capacity": 32,
+    "checkpoint": "7491701513ee82af121c9c48befb274dfc0f15caeff700dfd537e8c99b21081f",
+    "common": {
+      "approve_and_receiver_ms": 44.749458000000075,
+      "capture": {
+        "cpu_ms": 15.204,
+        "elapsed_ms": 13.109875,
+        "record_bytes": 231,
+        "root": "7424a7407a89f39ea970199fd26f5aa9c75e0973bd1f4ddd76faf65690b00510",
+        "wall_ms": 16.819667
+      },
+      "pack_ms": 1.350041000000246,
+      "role_lookup_ms": 0.733292
+    },
+    "import_ms": 47776.54079091735,
+    "n": 31,
+    "root": "7424a7407a89f39ea970199fd26f5aa9c75e0973bd1f4ddd76faf65690b00510",
+    "setup": {
+      "index": {
+        "constraints": 582704,
+        "cpu_ms": 21775.096999999998,
+        "elapsed_ms": 8082.336791999999,
+        "public_inputs": 26,
+        "wall_ms": 8109.76525
+      },
+      "relay": {
+        "constraints": 562106,
+        "cpu_ms": 20435.477,
+        "elapsed_ms": 7562.94075,
+        "public_inputs": 25,
+        "wall_ms": 7589.112833
+      }
+    },
+    "view": "413868b89a2a1a57921999c330afed542b7f3dd9b588149e006bacc7b6c6f018"
+  },
+  "proof_sha256": {
+    "index": "351f744bb861d76d7374965a7074aebacbc5962f57ac459f0c895d254eba8231",
+    "relay": "7dc501b8902183fe44ad0c75ba7c7d0974e705f956d450e4d238295c72addf38"
+  },
+  "scan_cache_ms": 0.023499999999995747
+}

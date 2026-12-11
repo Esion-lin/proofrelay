@@ -1,0 +1,11 @@
+{
+  "version": "ProofRelay/Flow/v1",
+  "adapter": "sum",
+  "required_roles": 6,
+  "body": {
+    "kind": "fork",
+    "agent": 0,
+    "left": {"kind": "call", "agent": 1, "sku": 1, "optional": false, "max_retries": 2},
+    "right": {"kind": "call", "agent": 2, "sku": 2, "optional": false, "max_retries": 2}
+  }
+}

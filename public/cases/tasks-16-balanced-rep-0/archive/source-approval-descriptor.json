@@ -1,0 +1,14 @@
+{
+  "version": "ProofRelay/SourceApproval/v1",
+  "program_root": "aa1f7ed5d2740fec8a17562f92a23109b106df3ec2024d18198a2e044ae00b2a",
+  "source_sha256": "1aaf294842d59328a6846c071fda063b7173ad4d32deb830cf221ee2643f9b74",
+  "adapter": "sum",
+  "coverage_mode": "at_least",
+  "required_roles": 510,
+  "root_role": 0,
+  "root_kind": 1,
+  "root_sku": 0,
+  "instructions": 31,
+  "independent_structure_validation": true,
+  "scope": "one-time program approval; session, keys and final claim require separate caller approval"
+}

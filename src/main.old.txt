@@ -1,0 +1,191 @@
+pub type Result<T> = std::result::Result<T, Box<dyn std::error::Error>>;
+mod aggregate;
+
+mod crypto;
+mod journal;
+
+mod ledger;
+#[cfg(feature = "cost-ablation")]
+mod legacy_cost;
+mod local;
+mod nova;
+
+mod relation;
+use crypto::*;
+use std::path::Path;
+fn main() -> Result<()> {
+    let a: Vec<_> = std::env::args().collect();
+    match a.get(1).map(String::as_str) {
+        #[cfg(feature = "cost-ablation")]
+        Some("cost-ablation") => println!("{}", legacy_cost::measure(Path::new(&a[2]))?),
+        Some("prepare-proving-cache") => {
+            let root = Path::new(&a[2]);
+            let pk = load_bin(root.join("params/local.pk"))?;
+            local::write_proving_cache(root, &pk)?
+        }
+        Some("setup") => local::setup(Path::new(&a[2]))?,
+        Some("ivc-setup") => nova::setup(Path::new(&a[2]))?,
+        Some("compose") => nova::compose(Path::new(&a[2]), a[3].parse()?)?,
+        Some("verify") => println!("{}", nova::verify(Path::new(&a[2]), a[3].parse()?)?),
+        Some("prove") => local::prove(Path::new(&a[2]), Path::new(&a[3]), Path::new(&a[4]))?,
+        Some("claim") => {
+            let policy: local::Policy = load(&a[2])?;
+            let r: local::Request = load(&a[3])?;
+            let reg = local::reg_tree(&r.registry_keys)[4][0];
+            println!(
+                "{}",
+                serde_json::json!({"session":r.session,"policy":encode(&policy.digest(reg)),"order":r.order,"budget":encode(&local::commit(r.inputs[2],decode(&r.input_salts[2])?,local::STATE)),"registry":encode(&reg),"root_role":r.role,"root_kind":r.kind,"steps":0,"final":encode(&ark_bn254::Fr::from(0)),"complete":true})
+            )
+        }
+        Some("issue") => {
+            let policy: local::Policy = load(Path::new(&a[2]).join("policy.json"))?;
+            let req: local::Request = load(&a[3])?;
+            let key = load_bin(Path::new(&a[2]).join(if req.op == 2 {
+                "issuer-only/authority.secret"
+            } else {
+                "issuer-only/provider.secret"
+            }))?;
+            let catalog: [u64; 4] = load(Path::new(&a[2]).join("issuer-only/catalog.json"))?;
+            save(&a[4], &local::issue(&policy, &req, key, &catalog)?)?
+        }
+        Some("issue-at") => {
+            let root = Path::new(&a[2]);
+            let policy: local::Policy = load(root.join("policy.json"))?;
+            let req: local::Request = load(&a[3])?;
+            let key = load_bin(root.join(if req.op == 2 {
+                "issuer-only/authority.secret"
+            } else {
+                "issuer-only/provider.secret"
+            }))?;
+            let catalog: [u64; 4] = load(root.join("issuer-only/catalog.json"))?;
+            let e = local::issue(&policy, &req, key, &catalog)?;
+            save(
+                &a[4],
+                &journal::reissue(&policy, e, key, a[5].parse()?, decode(&a[6])?)?,
+            )?;
+        }
+        Some("journal-initial") => {
+            let e: serde_json::Value = load(&a[2])?;
+            println!(
+                "{}",
+                serde_json::to_string(
+                    &journal::initial_state(&e)?
+                        .iter()
+                        .map(encode)
+                        .collect::<Vec<_>>()
+                )?
+            );
+        }
+        Some("close-sign") => {
+            let root = Path::new(&a[2]);
+            let policy: local::Policy = load(root.join("policy.json"))?;
+            let v: serde_json::Value = load(&a[3])?;
+            let lane = v["lane"].as_u64().ok_or("lane")?;
+            let sk = load_bin(root.join(if lane == 0 {
+                "issuer-only/provider.secret"
+            } else {
+                "issuer-only/authority.secret"
+            }))?;
+            let context = v["context"]
+                .as_array()
+                .ok_or("context")?
+                .iter()
+                .map(|x| x.as_str().unwrap().to_string())
+                .collect();
+            let seal = journal::seal_sign(
+                &policy,
+                sk,
+                context,
+                lane,
+                v["count"].as_u64().ok_or("count")?,
+                v["head"].as_str().ok_or("head")?.into(),
+                v["nonce"].as_str().ok_or("nonce")?.into(),
+            )?;
+            save(&a[4], &seal)?;
+        }
+        Some("journal-check") => {
+            let policy = load(&a[2])?;
+            let e = load(&a[3])?;
+            let words: Vec<String> = load(&a[4])?;
+            let words = words
+                .iter()
+                .map(|s| decode(s))
+                .collect::<Result<Vec<ark_bn254::Fq>>>()?;
+            let seals = load::<Vec<journal::Seal>>(&a[5])?;
+            journal::verify_seals(&policy, &e, &words, &seals)?;
+            println!(
+                "{}",
+                serde_json::json!({"status":"pass","scope":"sealed issuer frontier; task closure is checked separately"})
+            );
+        }
+        Some("task-only-audit") => {
+            let root = Path::new(&a[2]);
+            let n: usize = a[3].parse()?;
+            let vk = load_bin(root.join("params/local.vk"))?;
+            for i in 0..n {
+                let p = load(root.join(format!("packets/event-{i}.json")))?;
+                if !local::valid(&vk, &p)? {
+                    return Err("bad local proof".into());
+                }
+            }
+            let v = client::state(root, n)?;
+            println!(
+                "{}",
+                serde_json::json!({"scope":"task-only ablation; not a complete v3 certificate","local_proofs_valid":true,"task_only_closed":v["pending"]==0,"state":v["state"]})
+            );
+        }
+        Some("agent-sign") => {
+            let policy: local::Policy = load(&a[2])?;
+            let key = load_bin(&a[3])?;
+            save(&a[5], &local::agent_sign(&policy, key, load(&a[4])?)?)?
+        }
+        Some("fresh-salt") => println!("{}", encode(&json_adapter::salt())),
+        Some("new-registry") => client::registry(Path::new(&a[2]))?,
+        Some("replay") => println!(
+            "{}",
+            client::replay(Path::new(&a[2]), a[3].parse()?, false, None)?
+        ),
+        Some("replay-batch") => {
+            println!(
+                "{}",
+                client::replay(Path::new(&a[2]), a[3].parse()?, true, None)?
+            )
+        }
+        Some("verify-wire") => println!(
+            "{}",
+            client::replay(
+                Path::new(&a[2]),
+                a[3].parse()?,
+                true,
+                Some(Path::new(&a[4]))
+            )?
+        ),
+        Some("open-check") => {
+            let value: u64 = a[3].parse()?;
+            if value > u32::MAX as u64 {
+                return Err("output range".into());
+            }
+            let salt: ark_bn254::Fr = decode(&a[4])?;
+            if encode(&local::commit(value, salt, local::STATE)) != a[2] {
+                return Err("output opening rejected".into());
+            }
+            println!("{}", serde_json::json!({"status":"pass","value":value}));
+        }
+        Some("state") => println!("{}", client::state(Path::new(&a[2]), a[3].parse()?)?),
+        Some("checks") => controls::run(Path::new(&a[2]), Path::new(&a[3]))?,
+        Some("corrupt") => {
+            let mut p: local::Packet = load(&a[2])?;
+            let mut proof: ark_groth16::Proof<ark_bn254::Bn254> = decode(&p.proof)?;
+            use ark_ec::{AffineRepr, CurveGroup, Group};
+            proof.a = (proof.a.into_group() + ark_bn254::G1Projective::generator()).into_affine();
+            p.proof = encode(&proof);
+            save(&a[3], &p)?
+        }
+        _ => {
+            return Err(
+                "setup|ivc-setup|issue|agent-sign|prove|state|replay|compose|verify|checks".into(),
+            )
+        }
+    }
+    Ok(())
+}

@@ -1,0 +1,210 @@
+{
+  "workflows": 12,
+  "local_decisions": 384,
+  "new_model_calls": 0,
+  "common_source_checkpoint_bytes": [
+    423
+  ],
+  "summary": [
+    {
+      "tasks": 8,
+      "policy": "worker",
+      "required_slots": [
+        1,
+        2,
+        1
+      ],
+      "multi": {
+        "payload_bytes": 1128,
+        "ms": 11.2
+      },
+      "leaf-scan": {
+        "payload_bytes": 1640,
+        "ms": 12.27
+      },
+      "select": {
+        "payload_bytes": 1124,
+        "ms": 11.2
+      },
+      "scan": {
+        "payload_bytes": 19104,
+        "ms": 17.54
+      }
+    },
+    {
+      "tasks": 8,
+      "policy": "coordinator",
+      "required_slots": [
+        14,
+        14,
+        14
+      ],
+      "multi": {
+        "payload_bytes": 13692,
+        "ms": 31.97
+      },
+      "leaf-scan": {
+        "payload_bytes": 13756,
+        "ms": 32.45
+      },
+      "select": {
+        "payload_bytes": 15736,
+        "ms": 33.71
+      },
+      "scan": {
+        "payload_bytes": 20352,
+        "ms": 34.64
+      }
+    },
+    {
+      "tasks": 16,
+      "policy": "worker",
+      "required_slots": [
+        2,
+        3,
+        2
+      ],
+      "multi": {
+        "payload_bytes": 2220,
+        "ms": 12.83
+      },
+      "leaf-scan": {
+        "payload_bytes": 3340,
+        "ms": 14.98
+      },
+      "select": {
+        "payload_bytes": 2312,
+        "ms": 13.01
+      },
+      "scan": {
+        "payload_bytes": 39936,
+        "ms": 26.0
+      }
+    },
+    {
+      "tasks": 16,
+      "policy": "coordinator",
+      "required_slots": [
+        30,
+        30,
+        30
+      ],
+      "multi": {
+        "payload_bytes": 29148,
+        "ms": 57.33
+      },
+      "leaf-scan": {
+        "payload_bytes": 29436,
+        "ms": 58.25
+      },
+      "select": {
+        "payload_bytes": 34680,
+        "ms": 62.28
+      },
+      "scan": {
+        "payload_bytes": 42624,
+        "ms": 62.37
+      }
+    },
+    {
+      "tasks": 32,
+      "policy": "worker",
+      "required_slots": [
+        4,
+        5,
+        4
+      ],
+      "multi": {
+        "payload_bytes": 4404,
+        "ms": 16.24
+      },
+      "leaf-scan": {
+        "payload_bytes": 6740,
+        "ms": 20.49
+      },
+      "select": {
+        "payload_bytes": 4752,
+        "ms": 16.64
+      },
+      "scan": {
+        "payload_bytes": 81600,
+        "ms": 42.69
+      }
+    },
+    {
+      "tasks": 32,
+      "policy": "coordinator",
+      "required_slots": [
+        62,
+        62,
+        62
+      ],
+      "multi": {
+        "payload_bytes": 60028,
+        "ms": 106.86
+      },
+      "leaf-scan": {
+        "payload_bytes": 60796,
+        "ms": 109.48
+      },
+      "select": {
+        "payload_bytes": 73656,
+        "ms": 119.14
+      },
+      "scan": {
+        "payload_bytes": 87168,
+        "ms": 117.17
+      }
+    },
+    {
+      "tasks": 64,
+      "policy": "worker",
+      "required_slots": [
+        8,
+        9,
+        8
+      ],
+      "multi": {
+        "payload_bytes": 8772,
+        "ms": 22.79
+      },
+      "leaf-scan": {
+        "payload_bytes": 13540,
+        "ms": 31.41
+      },
+      "select": {
+        "payload_bytes": 9760,
+        "ms": 23.89
+      },
+      "scan": {
+        "payload_bytes": 164928,
+        "ms": 75.81
+      }
+    },
+    {
+      "tasks": 64,
+      "policy": "coordinator",
+      "required_slots": [
+        126,
+        126,
+        126
+      ],
+      "multi": {
+        "payload_bytes": 121756,
+        "ms": 205.29
+      },
+      "leaf-scan": {
+        "payload_bytes": 123516,
+        "ms": 209.94
+      },
+      "select": {
+        "payload_bytes": 153720,
+        "ms": 233.72
+      },
+      "scan": {
+        "payload_bytes": 176256,
+        "ms": 226.15
+      }
+    }
+  ]
+}

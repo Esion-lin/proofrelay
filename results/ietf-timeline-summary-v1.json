@@ -1,0 +1,157 @@
+{
+  "inventory": {
+    "arm_ready_s": {
+      "index": 53.954081623917354,
+      "relay": 53.93281062391735,
+      "scan": 47.945594123917346
+    },
+    "clients": [
+      {
+        "median_paired_ms_saved_by_relay": {
+          "index": -0.1770419999997941,
+          "scan": 14.552167000000171
+        },
+        "ready_bytes": {
+          "index": 1895,
+          "relay": 1673,
+          "scan": 6574
+        },
+        "ready_ms": {
+          "index": 19.84087499999987,
+          "relay": 20.105708,
+          "scan": 34.61800000000004
+        },
+        "remaining_seconds": {
+          "index": 6774.045918376082,
+          "relay": 6774.067189376083,
+          "scan": 6780.0544058760825
+        },
+        "samples": 21,
+        "slots": 1,
+        "team": "OPSDIR",
+        "ticket": 25093
+      },
+      {
+        "median_paired_ms_saved_by_relay": {
+          "index": 0.16945799999934508,
+          "scan": 14.879875000000986
+        },
+        "ready_bytes": {
+          "index": 1895,
+          "relay": 1673,
+          "scan": 6574
+        },
+        "ready_ms": {
+          "index": 20.062291000000343,
+          "relay": 19.91308400000058,
+          "scan": 34.918250000000484
+        },
+        "remaining_seconds": {
+          "index": 251353.04591837607,
+          "relay": 251353.06718937607,
+          "scan": 251359.0544058761
+        },
+        "samples": 21,
+        "slots": 1,
+        "team": "SECDIR",
+        "ticket": 25112
+      }
+    ],
+    "common_import_s": 47.77654079091735,
+    "incremental_ready_ms": {
+      "index": 6166.948084000001,
+      "relay": 6053.981584,
+      "scan": 0.023499999999995747
+    },
+    "proof_s": {
+      "index": 6.144801709,
+      "relay": 6.036891667
+    },
+    "setup_s": {
+      "index": 8.10976525,
+      "relay": 7.589112833
+    },
+    "stage_sum_s": {
+      "index": 54.08737470891736,
+      "relay": 53.97440820891735,
+      "scan": 47.92045012491736
+    },
+    "steps": 31
+  },
+  "lifecycle": {
+    "arm_ready_s": {
+      "index": 268.10121145818846,
+      "relay": 264.0858087491885,
+      "scan": 219.8758565831885
+    },
+    "clients": [
+      {
+        "median_paired_ms_saved_by_relay": {
+          "index": -0.5346660000000725,
+          "scan": 75.00875000000029
+        },
+        "ready_bytes": {
+          "index": 4819,
+          "relay": 4917,
+          "scan": 28803
+        },
+        "ready_ms": {
+          "index": 20.364666999999947,
+          "relay": 20.884625000000323,
+          "scan": 95.73383300000016
+        },
+        "remaining_seconds": {
+          "index": 6559.898788541812,
+          "relay": 6563.914191250811,
+          "scan": 6608.124143416811
+        },
+        "samples": 21,
+        "slots": 4,
+        "team": "OPSDIR",
+        "ticket": 25093
+      },
+      {
+        "median_paired_ms_saved_by_relay": {
+          "index": -0.7734999999993164,
+          "scan": 83.37008400000023
+        },
+        "ready_bytes": {
+          "index": 6747,
+          "relay": 6877,
+          "scan": 28995
+        },
+        "ready_ms": {
+          "index": 24.311833000000505,
+          "relay": 25.084374999998715,
+          "scan": 108.2698329999996
+        },
+        "remaining_seconds": {
+          "index": 251138.89878854182,
+          "relay": 251142.9141912508,
+          "scan": 251187.12414341682
+        },
+        "samples": 21,
+        "slots": 6,
+        "team": "SECDIR",
+        "ticket": 25112
+      }
+    ],
+    "common_import_s": 219.4917569581885,
+    "incremental_ready_ms": {
+      "index": 45152.667498999996,
+      "relay": 41033.013625,
+      "scan": 0.05141699999999805
+    },
+    "proof_s": {
+      "index": 45.071183708,
+      "relay": 40.9584085
+    },
+    "setup_s": {},
+    "stage_sum_s": {
+      "index": 265.02628224818847,
+      "relay": 260.9066283741885,
+      "scan": 219.87366616618849
+    },
+    "steps": 142
+  }
+}

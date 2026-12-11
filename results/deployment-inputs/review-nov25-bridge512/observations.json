@@ -1,0 +1,22 @@
+{
+  "profile": "Darwin child RSS, sampled 100 ms, wait4 high water bytes",
+  "rss_guard_bytes": 12884901888,
+  "wall_guard_per_stage_s": 120,
+  "threads": 4,
+  "rows": [
+    {
+      "stage": "bridge-512-setup",
+      "exit": -9,
+      "outcome": "rss-guard",
+      "elapsed_s": 19.933700083,
+      "peak_rss_bytes": 12949045248,
+      "user_s": 15.176437,
+      "sys_s": 3.81235,
+      "result": null
+    }
+  ],
+  "executables": {
+    "bridge-envelope": "cdf306014fa4fa067f81fe0109c991dff05cdc48e9c24b366f6c37d908bd473e",
+    "proofrelay-view-seal": "8e00c5bb9f52d4e62a7a63572cd421848b4da6fa84f9cee954179c128dc1cfae"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "batch": true,
+  "canonical_view": true,
+  "capacity": 32,
+  "compile_ms": 82210.710875,
+  "constraints": 22848940,
+  "gt_annotation_assumption": false,
+  "local_key_limbs": [
+    "204487063346404816999308743881186295119",
+    "17171537286088871222403053666280582488"
+  ],
+  "local_proofs_verified_inside_circuit": true,
+  "local_verifier_mode": "full-transcript",
+  "public_inputs": 25,
+  "shape_sha256": "02b9f60118d28b3edfd13c55053e41c9eb885727d650835512238a3b0f9c9c65",
+  "version": "ProofRelay/v23/full-transcript-verifier"
+}

@@ -1,0 +1,143 @@
+[
+  {
+    "active_revision": {
+      "by": "/api/v1/person/person/113086/",
+      "desc": "New version available: <b>draft-ietf-opsawg-rfc5706bis-09.txt</b>",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1231432,
+      "resource_uri": "/api/v1/doc/docevent/1231432/",
+      "rev": "09",
+      "time": "2026-10-06T12:53:35Z",
+      "type": "new_revision"
+    },
+    "assignment": {
+      "assigned_on": "2026-10-06T14:48:22Z",
+      "completed_on": "2026-10-21T07:41:32Z",
+      "id": 19296,
+      "resource_uri": "/api/v1/review/reviewassignment/19296/",
+      "result": "/api/v1/name/reviewresultname/issues/",
+      "review": "/api/v1/doc/document/review-ietf-opsawg-rfc5706bis-09-opsdir-lc-tsou-2026-10-21/",
+      "reviewed_rev": "09"
+    },
+    "request": {
+      "comment": "",
+      "deadline": "2026-10-23",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 25093,
+      "requested_by": "/api/v1/person/person/107859/",
+      "requested_rev": "",
+      "resource_uri": "/api/v1/review/reviewrequest/25093/",
+      "state": "/api/v1/name/reviewrequeststatename/assigned/",
+      "team": "/api/v1/group/group/1976/",
+      "time": "2026-10-06T14:47:23Z",
+      "type": "/api/v1/name/reviewtypename/lc/"
+    },
+    "request_event": {
+      "by": "/api/v1/person/person/107859/",
+      "desc": "Requested IETF Last Call review by OPSDIR",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1231452,
+      "resource_uri": "/api/v1/doc/docevent/1231452/",
+      "rev": "09",
+      "time": "2026-10-06T14:47:23Z",
+      "type": "requested_review"
+    },
+    "seconds_from_publication": 6828,
+    "team": "OPSDIR",
+    "ticket": 25093
+  },
+  {
+    "active_revision": {
+      "by": "/api/v1/person/person/113086/",
+      "desc": "New version available: <b>draft-ietf-opsawg-rfc5706bis-09.txt</b>",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1231432,
+      "resource_uri": "/api/v1/doc/docevent/1231432/",
+      "rev": "09",
+      "time": "2026-10-06T12:53:35Z",
+      "type": "new_revision"
+    },
+    "assignment": {
+      "assigned_on": "2026-10-15T00:23:24Z",
+      "completed_on": "2026-10-22T22:01:30Z",
+      "id": 19339,
+      "resource_uri": "/api/v1/review/reviewassignment/19339/",
+      "result": "/api/v1/name/reviewresultname/ready/",
+      "review": "/api/v1/doc/document/review-ietf-opsawg-rfc5706bis-09-secdir-lc-mccall-2026-10-22/",
+      "reviewed_rev": "09"
+    },
+    "request": {
+      "comment": "",
+      "deadline": "2026-10-22",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 25112,
+      "requested_by": "/api/v1/person/person/123703/",
+      "requested_rev": "",
+      "resource_uri": "/api/v1/review/reviewrequest/25112/",
+      "state": "/api/v1/name/reviewrequeststatename/assigned/",
+      "team": "/api/v1/group/group/1261/",
+      "time": "2026-10-09T10:43:42Z",
+      "type": "/api/v1/name/reviewtypename/lc/"
+    },
+    "request_event": {
+      "by": "/api/v1/person/person/123703/",
+      "desc": "Requested IETF Last Call review by SECDIR",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1232438,
+      "resource_uri": "/api/v1/doc/docevent/1232438/",
+      "rev": "09",
+      "time": "2026-10-09T10:43:42Z",
+      "type": "requested_review"
+    },
+    "seconds_from_publication": 251407,
+    "team": "SECDIR",
+    "ticket": 25112
+  },
+  {
+    "active_revision": {
+      "by": "/api/v1/person/person/113086/",
+      "desc": "New version available: <b>draft-ietf-opsawg-rfc5706bis-08.txt</b>",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1228952,
+      "resource_uri": "/api/v1/doc/docevent/1228952/",
+      "rev": "08",
+      "time": "2026-09-24T12:35:26Z",
+      "type": "new_revision"
+    },
+    "assignment": {
+      "assigned_on": "2026-10-08T11:21:16Z",
+      "completed_on": "2026-10-23T14:04:09Z",
+      "id": 19298,
+      "resource_uri": "/api/v1/review/reviewassignment/19298/",
+      "result": "/api/v1/name/reviewresultname/issues/",
+      "review": "/api/v1/doc/document/review-ietf-opsawg-rfc5706bis-09-rtgdir-lc-dhody-2026-10-23/",
+      "reviewed_rev": "09"
+    },
+    "request": {
+      "comment": "An early TSVART review was provided by Lars. Maybe the review can be assigned to him. Similarly, Dhruv performed the RTGDIR review, and Martin did the YANG Doctors review of an earlier version of this document.",
+      "deadline": "2026-10-23",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 25071,
+      "requested_by": "/api/v1/person/person/107859/",
+      "requested_rev": "",
+      "resource_uri": "/api/v1/review/reviewrequest/25071/",
+      "state": "/api/v1/name/reviewrequeststatename/assigned/",
+      "team": "/api/v1/group/group/1982/",
+      "time": "2026-10-02T22:59:52Z",
+      "type": "/api/v1/name/reviewtypename/lc/"
+    },
+    "request_event": {
+      "by": "/api/v1/person/person/107859/",
+      "desc": "Requested IETF Last Call review by RTGDIR",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1230934,
+      "resource_uri": "/api/v1/doc/docevent/1230934/",
+      "rev": "08",
+      "time": "2026-10-02T22:59:52Z",
+      "type": "requested_review"
+    },
+    "seconds_from_publication": -309223,
+    "team": "RTGDIR",
+    "ticket": 25071
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "profile": "ProofRelay/source-role-index/v1",
+  "bounds": {
+    "events": 256,
+    "program": 128
+  },
+  "local_vk": "4f3debcd73f511b0e2e8e05b9ec6d69958ad2aef08c11ec69c252029271eeb0c",
+  "source_vk": "a1363482e8ce5ea816d6051a1afab1bf8717dae538165852b0f6236147627422",
+  "source_shape": "8336dcf725e8c6ccea0c34511fa2af2b4f33332f0cd218256012053b981d6bb1",
+  "pk_digest": "185f9228ccee6d515a3c83c2ee2945993aa5ca39857e80727b311742dcecb606"
+}

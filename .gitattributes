@@ -1,0 +1,8 @@
+# Signed and digest-pinned inputs must retain their original bytes on checkout.
+public/** -text
+fixtures/** -text
+evidence/** -text
+native-ceremony/fixtures/** -text
+*.bin binary
+*.vk binary
+*.srs binary

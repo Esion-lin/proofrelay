@@ -1,0 +1,177 @@
+{
+  "version": "ProofRelay/Flow/v2",
+  "adapter": "sum",
+  "required_roles": 510,
+  "body": {
+    "kind": "fork",
+    "agent": 0,
+    "left": {
+      "kind": "fork",
+      "agent": 0,
+      "left": {
+        "kind": "fork",
+        "agent": 0,
+        "left": {
+          "kind": "fork",
+          "agent": 0,
+          "left": {
+            "kind": "call",
+            "agent": 1,
+            "sku": 0,
+            "optional": false,
+            "max_retries": 2
+          },
+          "right": {
+            "kind": "call",
+            "agent": 2,
+            "sku": 1,
+            "optional": false,
+            "max_retries": 2
+          }
+        },
+        "right": {
+          "kind": "fork",
+          "agent": 0,
+          "left": {
+            "kind": "call",
+            "agent": 3,
+            "sku": 2,
+            "optional": false,
+            "max_retries": 2
+          },
+          "right": {
+            "kind": "call",
+            "agent": 4,
+            "sku": 3,
+            "optional": false,
+            "max_retries": 2
+          }
+        }
+      },
+      "right": {
+        "kind": "fork",
+        "agent": 0,
+        "left": {
+          "kind": "fork",
+          "agent": 0,
+          "left": {
+            "kind": "call",
+            "agent": 5,
+            "sku": 0,
+            "optional": false,
+            "max_retries": 2
+          },
+          "right": {
+            "kind": "call",
+            "agent": 6,
+            "sku": 1,
+            "optional": false,
+            "max_retries": 2
+          }
+        },
+        "right": {
+          "kind": "fork",
+          "agent": 0,
+          "left": {
+            "kind": "call",
+            "agent": 7,
+            "sku": 2,
+            "optional": false,
+            "max_retries": 2
+          },
+          "right": {
+            "kind": "call",
+            "agent": 8,
+            "sku": 3,
+            "optional": false,
+            "max_retries": 2
+          }
+        }
+      }
+    },
+    "right": {
+      "kind": "fork",
+      "agent": 0,
+      "left": {
+        "kind": "fork",
+        "agent": 0,
+        "left": {
+          "kind": "fork",
+          "agent": 0,
+          "left": {
+            "kind": "call",
+            "agent": 1,
+            "sku": 0,
+            "optional": false,
+            "max_retries": 2
+          },
+          "right": {
+            "kind": "call",
+            "agent": 2,
+            "sku": 1,
+            "optional": false,
+            "max_retries": 2
+          }
+        },
+        "right": {
+          "kind": "fork",
+          "agent": 0,
+          "left": {
+            "kind": "call",
+            "agent": 3,
+            "sku": 2,
+            "optional": false,
+            "max_retries": 2
+          },
+          "right": {
+            "kind": "call",
+            "agent": 4,
+            "sku": 3,
+            "optional": false,
+            "max_retries": 2
+          }
+        }
+      },
+      "right": {
+        "kind": "fork",
+        "agent": 0,
+        "left": {
+          "kind": "fork",
+          "agent": 0,
+          "left": {
+            "kind": "call",
+            "agent": 5,
+            "sku": 0,
+            "optional": false,
+            "max_retries": 2
+          },
+          "right": {
+            "kind": "call",
+            "agent": 6,
+            "sku": 1,
+            "optional": false,
+            "max_retries": 2
+          }
+        },
+        "right": {
+          "kind": "fork",
+          "agent": 0,
+          "left": {
+            "kind": "call",
+            "agent": 7,
+            "sku": 2,
+            "optional": false,
+            "max_retries": 2
+          },
+          "right": {
+            "kind": "call",
+            "agent": 8,
+            "sku": 3,
+            "optional": false,
+            "max_retries": 2
+          }
+        }
+      }
+    }
+  }
+}

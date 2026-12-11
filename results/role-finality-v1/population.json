@@ -1,0 +1,21 @@
+{
+  "cases": [
+    "tasks-8-balanced-rep-0",
+    "tasks-8-balanced-rep-2",
+    "tasks-8-ladder-rep-1",
+    "tasks-16-balanced-rep-0",
+    "tasks-16-balanced-rep-2",
+    "tasks-16-ladder-rep-1",
+    "tasks-32-balanced-rep-0",
+    "tasks-32-balanced-rep-2",
+    "tasks-32-ladder-rep-1",
+    "tasks-64-balanced-rep-0",
+    "tasks-64-balanced-rep-2",
+    "tasks-64-ladder-rep-1"
+  ],
+  "model_calls_added": 0,
+  "repetitions_per_policy_method": 4,
+  "threads": 4,
+  "binary_sha256": "9ee370313f4cf5d86312f9368e581fb1f4fe65d6de7c50d848a4b67da7ea4493",
+  "population": "All twelve retained v25 workflows, post-hoc conversion only."
+}

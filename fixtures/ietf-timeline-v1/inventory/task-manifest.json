@@ -1,0 +1,198 @@
+{
+  "version": "ProofRelay/ietf-docket/v1",
+  "tasks": [
+    {
+      "role": 3,
+      "family": "IETF review lifecycle",
+      "record": {
+        "assignment": 18234,
+        "body_bytes": 3552,
+        "body_sha256": "c80007e5368d8d7fe0e3a41c859fdf48317484a6044531bc3436297e3eb3ade8",
+        "body_url": "https://datatracker.ietf.org/doc/review-ietf-opsawg-rfc5706bis-01-genart-early-halpern-2026-01-10/00/",
+        "id": 1116214,
+        "result": "/api/v1/name/reviewresultname/almost-ready/",
+        "reviewed_revision": "01",
+        "team": "GENART",
+        "ticket": 23425,
+        "time": "2026-01-10T20:25:29Z"
+      },
+      "expected": 1
+    },
+    {
+      "role": 2,
+      "family": "IETF review lifecycle",
+      "record": {
+        "assignment": 18224,
+        "body_bytes": 5526,
+        "body_sha256": "09cf114132b7cb39e9e727073a5166339e44cc86f94bd1bfbda74d1a3a660470",
+        "body_url": "https://datatracker.ietf.org/doc/review-ietf-opsawg-rfc5706bis-01-dnsdir-early-stenstam-2026-01-20/00/",
+        "id": 1117569,
+        "result": "/api/v1/name/reviewresultname/ready-nits/",
+        "reviewed_revision": "01",
+        "team": "DNSDIR",
+        "ticket": 23421,
+        "time": "2026-01-20T19:00:45Z"
+      },
+      "expected": 1
+    },
+    {
+      "role": 10,
+      "family": "IETF review lifecycle",
+      "record": {
+        "assignment": 18237,
+        "body_bytes": 4155,
+        "body_sha256": "c93f32a747beb1e2fe452cbb5e43dc988e6cd6b3e95109f2da06d8ef1d40d4a9",
+        "body_url": "https://datatracker.ietf.org/doc/review-ietf-opsawg-rfc5706bis-01-tsvart-early-eggert-2026-01-22/00/",
+        "id": 1118020,
+        "result": "/api/v1/name/reviewresultname/not-ready/",
+        "reviewed_revision": "01",
+        "team": "TSVART",
+        "ticket": 23428,
+        "time": "2026-01-22T12:11:59Z"
+      },
+      "expected": 1
+    },
+    {
+      "role": 5,
+      "family": "IETF review lifecycle",
+      "record": {
+        "assignment": 18223,
+        "body_bytes": 11921,
+        "body_sha256": "5e066b2eac4d00240c2dcc93348f42615784248a2ec2394e4ef03ae57961ec40",
+        "body_url": "https://datatracker.ietf.org/doc/review-ietf-opsawg-rfc5706bis-01-iotdir-early-thaler-2026-01-23/00/",
+        "id": 1118370,
+        "result": "/api/v1/name/reviewresultname/right-track/",
+        "reviewed_revision": "01",
+        "team": "IOTDIR",
+        "ticket": 23422,
+        "time": "2026-01-23T18:01:38Z"
+      },
+      "expected": 1
+    },
+    {
+      "role": 6,
+      "family": "IETF review lifecycle",
+      "record": {
+        "assignment": 18271,
+        "body_bytes": 3630,
+        "body_sha256": "1781fb5b7678888404e6605caf785bb9eb4184290ab91e90c44a7323af011824",
+        "body_url": "https://datatracker.ietf.org/doc/review-ietf-opsawg-rfc5706bis-01-opsdir-early-tsou-2026-01-24/00/",
+        "id": 1118494,
+        "result": "/api/v1/name/reviewresultname/nits/",
+        "reviewed_revision": "01",
+        "team": "OPSDIR",
+        "ticket": 23487,
+        "time": "2026-01-25T07:40:22Z"
+      },
+      "expected": 1
+    },
+    {
+      "role": 1,
+      "family": "IETF review lifecycle",
+      "record": {
+        "assignment": 18231,
+        "body_bytes": 2402,
+        "body_sha256": "e276cb57eb8ccd3732b98e8447e5032b015f6fc8b6ae174ae70d1c5557dfb5f6",
+        "body_url": "https://datatracker.ietf.org/doc/review-ietf-opsawg-rfc5706bis-01-artart-early-alvestrand-2026-01-26/00/",
+        "id": 1118637,
+        "result": "/api/v1/name/reviewresultname/ready-issues/",
+        "reviewed_revision": "01",
+        "team": "ARTART",
+        "ticket": 23420,
+        "time": "2026-01-26T14:54:03Z"
+      },
+      "expected": 1
+    },
+    {
+      "role": 7,
+      "family": "IETF review lifecycle",
+      "record": {
+        "assignment": 18222,
+        "body_bytes": 848,
+        "body_sha256": "ee3640d766d91623b92032da674acfb397d13987ac339f57c2519a01061e7ec6",
+        "body_url": "https://datatracker.ietf.org/doc/review-ietf-opsawg-rfc5706bis-01-perfmetrdir-early-mirsky-2026-01-26/00/",
+        "id": 1118722,
+        "result": "/api/v1/name/reviewresultname/issues/",
+        "reviewed_revision": "01",
+        "team": "PERFMETRDIR",
+        "ticket": 23424,
+        "time": "2026-01-26T20:49:03Z"
+      },
+      "expected": 1
+    },
+    {
+      "role": 11,
+      "family": "IETF review lifecycle",
+      "record": {
+        "assignment": 18226,
+        "body_bytes": 1241,
+        "body_sha256": "3b6874b8ddff0a6f53969aa76119e0eb6343d6391974a701f762e48ea509ec80",
+        "body_url": "https://datatracker.ietf.org/doc/review-ietf-opsawg-rfc5706bis-01-yangdoctors-early-bjorklund-2026-02-02/00/",
+        "id": 1119768,
+        "result": "/api/v1/name/reviewresultname/ready-nits/",
+        "reviewed_revision": "01",
+        "team": "YANGDOCTORS",
+        "ticket": 23423,
+        "time": "2026-02-02T09:21:01Z"
+      },
+      "expected": 1
+    },
+    {
+      "role": 8,
+      "family": "IETF review lifecycle",
+      "record": {
+        "assignment": 18283,
+        "body_bytes": 5442,
+        "body_sha256": "a304064d78507260ff6348b6175cc9fc4462906bccdb4a50ecd68376d356e71e",
+        "body_url": "https://datatracker.ietf.org/doc/review-ietf-opsawg-rfc5706bis-01-rtgdir-early-dhody-2026-02-04/00/",
+        "id": 1120259,
+        "result": "/api/v1/name/reviewresultname/issues/",
+        "reviewed_revision": "01",
+        "team": "RTGDIR",
+        "ticket": 23488,
+        "time": "2026-02-04T08:30:21Z"
+      },
+      "expected": 1
+    },
+    {
+      "role": 9,
+      "family": "IETF review lifecycle",
+      "record": {
+        "assignment": 18393,
+        "body_bytes": 4087,
+        "body_sha256": "f5eb4eedc0fbf0247b4f3a5cbe1d7c03383fc599014e26b9247fa3c439cc23ce",
+        "body_url": "https://datatracker.ietf.org/doc/review-ietf-opsawg-rfc5706bis-03-secdir-early-mccall-2026-03-04/00/",
+        "id": 1127856,
+        "result": "/api/v1/name/reviewresultname/issues/",
+        "reviewed_revision": "03",
+        "team": "SECDIR",
+        "ticket": 23427,
+        "time": "2026-03-05T04:23:47Z"
+      },
+      "expected": 1
+    },
+    {
+      "role": 4,
+      "family": "IETF review lifecycle",
+      "record": {
+        "assignment": 18345,
+        "body_bytes": 1544,
+        "body_sha256": "2ea86f5be9271b5594649c11f009cfa53c7f90ea01d3acc6b1047d33ed4c902d",
+        "body_url": "https://datatracker.ietf.org/doc/review-ietf-opsawg-rfc5706bis-04-intdir-early-winters-2026-03-18/00/",
+        "id": 1132920,
+        "result": "/api/v1/name/reviewresultname/right-track/",
+        "reviewed_revision": "04",
+        "team": "INTDIR",
+        "ticket": 23426,
+        "time": "2026-03-19T02:49:05Z"
+      },
+      "expected": 1
+    }
+  ],
+  "model": null,
+  "controlled_retry": false,
+  "agents": 11,
+  "topology": "balanced",
+  "prompt_version": null,
+  "archive_sha256": "a081280049c57aee29f097f887562e5f81a76e53b4bf0ba34adb909caef33dd9"
+}

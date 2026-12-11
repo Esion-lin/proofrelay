@@ -1,0 +1,76 @@
+{
+  "cases": [
+    {
+      "case": "tasks-8-balanced-rep-0",
+      "events": 22,
+      "capacity": 32,
+      "tasks": 8
+    },
+    {
+      "case": "tasks-8-ladder-rep-1",
+      "events": 22,
+      "capacity": 32,
+      "tasks": 8
+    },
+    {
+      "case": "tasks-8-balanced-rep-2",
+      "events": 23,
+      "capacity": 32,
+      "tasks": 8
+    },
+    {
+      "case": "tasks-16-balanced-rep-0",
+      "events": 46,
+      "capacity": 64,
+      "tasks": 16
+    },
+    {
+      "case": "tasks-16-ladder-rep-1",
+      "events": 46,
+      "capacity": 64,
+      "tasks": 16
+    },
+    {
+      "case": "tasks-16-balanced-rep-2",
+      "events": 47,
+      "capacity": 64,
+      "tasks": 16
+    },
+    {
+      "case": "tasks-32-balanced-rep-0",
+      "events": 94,
+      "capacity": 128,
+      "tasks": 32
+    },
+    {
+      "case": "tasks-32-ladder-rep-1",
+      "events": 94,
+      "capacity": 128,
+      "tasks": 32
+    },
+    {
+      "case": "tasks-32-balanced-rep-2",
+      "events": 95,
+      "capacity": 128,
+      "tasks": 32
+    },
+    {
+      "case": "tasks-64-balanced-rep-0",
+      "events": 190,
+      "capacity": 256,
+      "tasks": 64
+    },
+    {
+      "case": "tasks-64-ladder-rep-1",
+      "events": 190,
+      "capacity": 256,
+      "tasks": 64
+    },
+    {
+      "case": "tasks-64-balanced-rep-2",
+      "events": 191,
+      "capacity": 256,
+      "tasks": 64
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "source": "https://github.com/ethereum/kzg-ceremony",
+  "archive_sha256": "8ed1c73857e77ae98ea23e36cdcf828ccbf32b423fddc7480de658f9d116c848",
+  "archive_bytes": 253714449,
+  "contributions": 141416,
+  "fully_signed": 82443,
+  "windows": [
+    {
+      "file": "t1-n4.bin",
+      "first": 6,
+      "last": 9,
+      "n": 4,
+      "bytes": 3652,
+      "sha256": "188660fff461d14c07196d5f10deb15a519119ac75b4753916cf1a33085eb7d6"
+    },
+    {
+      "file": "t1-n16.bin",
+      "first": 130,
+      "last": 145,
+      "n": 16,
+      "bytes": 13888,
+      "sha256": "ac13cdec18f762c1f8ce641ffbad7a92e94644444fa2dee214884e8551a91b8f"
+    },
+    {
+      "file": "t1-n64.bin",
+      "first": 1306,
+      "last": 1369,
+      "n": 64,
+      "bytes": 54832,
+      "sha256": "5b656dcd1bbec3392ba56d694752951d699d4fbc09cfc829985f70563f5a90a2"
+    },
+    {
+      "file": "t2-n4.bin",
+      "first": 47154,
+      "last": 47157,
+      "n": 4,
+      "bytes": 3652,
+      "sha256": "112c62d666dd12065028f30d85d43726642b5e7f84da78560d096fd44ba088fd"
+    },
+    {
+      "file": "t2-n16.bin",
+      "first": 47816,
+      "last": 47831,
+      "n": 16,
+      "bytes": 13888,
+      "sha256": "e948ece06aada7fb3ceaca9dc7e3e8d95ecddc3c60c491d0028091e383800645"
+    },
+    {
+      "file": "t3-n4.bin",
+      "first": 94278,
+      "last": 94281,
+      "n": 4,
+      "bytes": 3652,
+      "sha256": "01388203b54349b1562a3d90040c9af7f812e8d2b0d6daebe156ac91f19ad09c"
+    },
+    {
+      "file": "t3-n16.bin",
+      "first": 94719,
+      "last": 94734,
+      "n": 16,
+      "bytes": 13888,
+      "sha256": "09937db71609ad988c4829885da071cbe502488adf574001af013026d62d4409"
+    },
+    {
+      "file": "t3-n64.bin",
+      "first": 97137,
+      "last": 97200,
+      "n": 64,
+      "bytes": 54832,
+      "sha256": "3b546d892190aaafc8727cd909f990280aeeb0fa01e28b6e4804c248326ee9aa"
+    }
+  ]
+}

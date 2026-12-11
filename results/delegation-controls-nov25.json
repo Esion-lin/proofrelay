@@ -1,0 +1,141 @@
+{
+  "full-valid": {
+    "accepted": true,
+    "result": {
+      "archive_root": "12099832290739962858616794394175928252345192841696348605098836379354218561364",
+      "certificate_bytes": 308,
+      "elapsed_ms": 43.819917,
+      "view": "3825944258823864613798142199102656135283126605008992748457989274815065670483"
+    }
+  },
+  "full-signature": {
+    "accepted": true,
+    "result": {
+      "archive_root": "12099832290739962858616794394175928252345192841696348605098836379354218561364",
+      "elapsed_ms": 2.829667,
+      "execution_authorized": true,
+      "view": "3825944258823864613798142199102656135283126605008992748457989274815065670483"
+    }
+  },
+  "full-modified-view": {
+    "accepted": false,
+    "result": {
+      "diagnostic": "Error: \"invalid execution endorsement\""
+    }
+  },
+  "full-false-local": {
+    "accepted": false,
+    "result": {
+      "diagnostic": "Error: \"randomized batch rejected local certificate\""
+    }
+  },
+  "full-incomplete-wire": {
+    "accepted": false,
+    "result": {
+      "diagnostic": "Error: InvalidData"
+    }
+  },
+  "audit-original": {
+    "accepted": true,
+    "result": {
+      "archive_root": "12099832290739962858616794394175928252345192841696348605098836379354218561364",
+      "audit_ms": 68.040083,
+      "execution_authorized": false,
+      "views_match": true
+    }
+  },
+  "audit-unrelated-anchor": {
+    "accepted": false,
+    "result": {
+      "diagnostic": "Error: \"record does not match pinned archive and recomputed views\""
+    }
+  },
+  "audit-changed-archive": {
+    "accepted": false,
+    "result": {
+      "diagnostic": "Error: \"record does not match pinned archive and recomputed views\""
+    }
+  },
+  "native-valid": {
+    "accepted": true,
+    "result": {
+      "elapsed_ms": 24.218291999999998,
+      "events": 22,
+      "native_receipt_bytes": 143,
+      "native_validity_attested": true,
+      "source_authorized": false
+    }
+  },
+  "native-false": {
+    "accepted": false,
+    "result": {
+      "diagnostic": "Error: \"native batch rejected\""
+    }
+  },
+  "native-plus-source": {
+    "accepted": true,
+    "result": {
+      "elapsed_ms": 7.50525,
+      "execution_authorized": true,
+      "profile": "attested-native",
+      "root": "cc0cce5bc56a8fccc7b65ac37db92f173156bf039ce40e671ef36880a3547123",
+      "view": "53c33e9e7c216ca7ba82319f9a66bff00c67110b9fb303e32bab29c55f687508"
+    }
+  },
+  "native-foreign-source": {
+    "accepted": false,
+    "result": {
+      "diagnostic": "Error: \"source proof does not open checkpoint\""
+    }
+  },
+  "capture-is-not-native": {
+    "accepted": false,
+    "result": {
+      "diagnostic": "Error: \"native validity signature\""
+    }
+  },
+  "native-substituted-root": {
+    "accepted": false,
+    "result": {
+      "diagnostic": "Error: \"native validity signature\""
+    }
+  },
+  "unsigned-projections": {
+    "accepted": true,
+    "result": {
+      "agent_private_witnesses_read": false,
+      "aggregate_verify_ms": 31.340709,
+      "archive_root": "12099832290739962858616794394175928252345192841696348605098836379354218561364",
+      "certified_view_root": "3825944258823864613798142199102656135283126605008992748457989274815065670483",
+      "events": 22,
+      "pairings_in_source_circuit": false,
+      "private_computation_authorized": true,
+      "projection_signature_required": false,
+      "proof_and_checkpoint_bytes_excluding_packets": 24353,
+      "record_ms": 75.06337500000001,
+      "source_execution_certified": true,
+      "source_or_packet_archive_read": true,
+      "source_verify_ms": 2.9985,
+      "status": "pass",
+      "total_verify_ms": 138.546292
+    }
+  },
+  "conflicting-genuine-checkpoint": {
+    "accepted": false,
+    "result": {
+      "diagnostic": "Error: \"independent packet checkpoint does not open this execution\""
+    }
+  },
+  "changed-packets-under-original-checkpoint": {
+    "accepted": false,
+    "result": {
+      "diagnostic": "Error: \"independent packet checkpoint does not open this execution\""
+    }
+  },
+  "different-certified-trace": {
+    "accepted": false,
+    "result": {
+      "diagnostic": "Error: \"source bridge proof\""
+    }
+  }
+}

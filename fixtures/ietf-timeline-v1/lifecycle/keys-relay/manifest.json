@@ -1,0 +1,11 @@
+{
+  "profile": "ProofRelay/packet-finality/v1",
+  "bounds": {
+    "events": 256,
+    "program": 128
+  },
+  "local_vk": "4f3debcd73f511b0e2e8e05b9ec6d69958ad2aef08c11ec69c252029271eeb0c",
+  "source_vk": "c1213ca3b1121b082407492feaeca8a7cc1210f4a68a0aec1e0eba664e14af35",
+  "source_shape": "8336dcf725e8c6ccea0c34511fa2af2b4f33332f0cd218256012053b981d6bb1",
+  "pk_digest": "e21962a3d0602ed3ea6a302e406efee99faf16758f7eea5efbe6b7eb3d8ac254"
+}

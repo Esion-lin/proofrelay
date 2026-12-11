@@ -1,0 +1,504 @@
+{
+  "document": "draft-ietf-opsawg-rfc5706bis",
+  "event_source": "https://datatracker.ietf.org/api/v1/doc/docevent/?doc__name=draft-ietf-opsawg-rfc5706bis&limit=1000&format=json",
+  "event_types": [
+    "assigned_review_request",
+    "closed_review_assignment",
+    "closed_review_request",
+    "requested_review"
+  ],
+  "events": [
+    {
+      "by": "/api/v1/person/person/109802/",
+      "desc": "Requested Early review by HTTPDIR",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1115516,
+      "resource_uri": "/api/v1/doc/docevent/1115516/",
+      "rev": "01",
+      "time": "2026-01-07T16:33:12Z",
+      "type": "requested_review"
+    },
+    {
+      "by": "/api/v1/person/person/109802/",
+      "desc": "Requested Early review by ARTART",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1115517,
+      "resource_uri": "/api/v1/doc/docevent/1115517/",
+      "rev": "01",
+      "time": "2026-01-07T16:33:12Z",
+      "type": "requested_review"
+    },
+    {
+      "by": "/api/v1/person/person/109802/",
+      "desc": "Requested Early review by DNSDIR",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1115518,
+      "resource_uri": "/api/v1/doc/docevent/1115518/",
+      "rev": "01",
+      "time": "2026-01-07T16:33:12Z",
+      "type": "requested_review"
+    },
+    {
+      "by": "/api/v1/person/person/109802/",
+      "desc": "Requested Early review by IOTDIR",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1115519,
+      "resource_uri": "/api/v1/doc/docevent/1115519/",
+      "rev": "01",
+      "time": "2026-01-07T16:33:12Z",
+      "type": "requested_review"
+    },
+    {
+      "by": "/api/v1/person/person/109802/",
+      "desc": "Requested Early review by YANGDOCTORS",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1115520,
+      "resource_uri": "/api/v1/doc/docevent/1115520/",
+      "rev": "01",
+      "time": "2026-01-07T16:33:12Z",
+      "type": "requested_review"
+    },
+    {
+      "by": "/api/v1/person/person/109802/",
+      "desc": "Requested Early review by PERFMETRDIR",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1115521,
+      "resource_uri": "/api/v1/doc/docevent/1115521/",
+      "rev": "01",
+      "time": "2026-01-07T16:33:12Z",
+      "type": "requested_review"
+    },
+    {
+      "by": "/api/v1/person/person/109802/",
+      "desc": "Requested Early review by GENART",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1115522,
+      "resource_uri": "/api/v1/doc/docevent/1115522/",
+      "rev": "01",
+      "time": "2026-01-07T16:33:12Z",
+      "type": "requested_review"
+    },
+    {
+      "by": "/api/v1/person/person/109802/",
+      "desc": "Requested Early review by INTDIR",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1115523,
+      "resource_uri": "/api/v1/doc/docevent/1115523/",
+      "rev": "01",
+      "time": "2026-01-07T16:33:12Z",
+      "type": "requested_review"
+    },
+    {
+      "by": "/api/v1/person/person/109802/",
+      "desc": "Requested Early review by SECDIR",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1115524,
+      "resource_uri": "/api/v1/doc/docevent/1115524/",
+      "rev": "01",
+      "time": "2026-01-07T16:33:12Z",
+      "type": "requested_review"
+    },
+    {
+      "by": "/api/v1/person/person/109802/",
+      "desc": "Requested Early review by TSVART",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1115525,
+      "resource_uri": "/api/v1/doc/docevent/1115525/",
+      "rev": "01",
+      "time": "2026-01-07T16:33:12Z",
+      "type": "requested_review"
+    },
+    {
+      "by": "/api/v1/person/person/118407/",
+      "desc": "Request for Early review by PERFMETRDIR is assigned to Greg Mirsky",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1115531,
+      "resource_uri": "/api/v1/doc/docevent/1115531/",
+      "rev": "01",
+      "time": "2026-01-07T16:37:19Z",
+      "type": "assigned_review_request"
+    },
+    {
+      "by": "/api/v1/person/person/115213/",
+      "desc": "Request for Early review by IOTDIR is assigned to Dave Thaler",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1115563,
+      "resource_uri": "/api/v1/doc/docevent/1115563/",
+      "rev": "01",
+      "time": "2026-01-07T17:23:18Z",
+      "type": "assigned_review_request"
+    },
+    {
+      "by": "/api/v1/person/person/107287/",
+      "desc": "Request for Early review by DNSDIR is assigned to Johan Stenstam",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1115632,
+      "resource_uri": "/api/v1/doc/docevent/1115632/",
+      "rev": "01",
+      "time": "2026-01-07T21:12:46Z",
+      "type": "assigned_review_request"
+    },
+    {
+      "by": "/api/v1/person/person/127495/",
+      "desc": "Request for Early review by YANGDOCTORS is assigned to Martin Björklund",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1115747,
+      "resource_uri": "/api/v1/doc/docevent/1115747/",
+      "rev": "01",
+      "time": "2026-01-08T07:48:33Z",
+      "type": "assigned_review_request"
+    },
+    {
+      "by": "/api/v1/person/person/103881/",
+      "desc": "Closed request for Early review by HTTPDIR with state 'Team Will not Review Document'",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1115923,
+      "resource_uri": "/api/v1/doc/docevent/1115923/",
+      "rev": "01",
+      "time": "2026-01-09T02:22:25Z",
+      "type": "closed_review_request"
+    },
+    {
+      "by": "/api/v1/person/person/21684/",
+      "desc": "Request for Early review by ARTART is assigned to Harald Alvestrand",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1115936,
+      "resource_uri": "/api/v1/doc/docevent/1115936/",
+      "rev": "01",
+      "time": "2026-01-09T05:05:49Z",
+      "type": "assigned_review_request"
+    },
+    {
+      "by": "/api/v1/person/person/114455/",
+      "desc": "Request for Early review by GENART is assigned to Joel Halpern",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1116153,
+      "resource_uri": "/api/v1/doc/docevent/1116153/",
+      "rev": "01",
+      "time": "2026-01-09T21:07:07Z",
+      "type": "assigned_review_request"
+    },
+    {
+      "by": "/api/v1/person/person/3862/",
+      "desc": "Request for Early review by GENART Completed: Almost Ready. Reviewer: Joel Halpern. Sent review to list.",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1116215,
+      "resource_uri": "/api/v1/doc/docevent/1116215/",
+      "rev": "01",
+      "time": "2026-01-10T20:25:29Z",
+      "type": "closed_review_assignment"
+    },
+    {
+      "by": "/api/v1/person/person/104294/",
+      "desc": "Request for Early review by TSVART is assigned to Lars Eggert",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1116340,
+      "resource_uri": "/api/v1/doc/docevent/1116340/",
+      "rev": "01",
+      "time": "2026-01-12T09:39:01Z",
+      "type": "assigned_review_request"
+    },
+    {
+      "by": "/api/v1/person/person/110121/",
+      "desc": "Request for Early review by SECDIR is assigned to Robert Sparks",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1116562,
+      "resource_uri": "/api/v1/doc/docevent/1116562/",
+      "rev": "01",
+      "time": "2026-01-13T07:14:32Z",
+      "type": "assigned_review_request"
+    },
+    {
+      "by": "/api/v1/person/person/106461/",
+      "desc": "Request for Early review by INTDIR is assigned to Jen Linkova",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1116589,
+      "resource_uri": "/api/v1/doc/docevent/1116589/",
+      "rev": "01",
+      "time": "2026-01-13T12:08:44Z",
+      "type": "assigned_review_request"
+    },
+    {
+      "by": "/api/v1/person/person/109802/",
+      "desc": "Requested Early review by OPSDIR",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1117348,
+      "resource_uri": "/api/v1/doc/docevent/1117348/",
+      "rev": "01",
+      "time": "2026-01-19T14:36:09Z",
+      "type": "requested_review"
+    },
+    {
+      "by": "/api/v1/person/person/109802/",
+      "desc": "Requested Early review by RTGDIR",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1117349,
+      "resource_uri": "/api/v1/doc/docevent/1117349/",
+      "rev": "01",
+      "time": "2026-01-19T14:36:30Z",
+      "type": "requested_review"
+    },
+    {
+      "by": "/api/v1/person/person/110678/",
+      "desc": "Request for Early review by RTGDIR is assigned to Joel Halpern",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1117423,
+      "resource_uri": "/api/v1/doc/docevent/1117423/",
+      "rev": "01",
+      "time": "2026-01-20T06:11:52Z",
+      "type": "assigned_review_request"
+    },
+    {
+      "by": "/api/v1/person/person/105347/",
+      "desc": "Request for Early review by DNSDIR Completed: Ready with Nits. Reviewer: Johan Stenstam. Sent review to list.",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1117570,
+      "resource_uri": "/api/v1/doc/docevent/1117570/",
+      "rev": "01",
+      "time": "2026-01-20T19:00:45Z",
+      "type": "closed_review_assignment"
+    },
+    {
+      "by": "/api/v1/person/person/109983/",
+      "desc": "Request for Early review by OPSDIR is assigned to Tina Tsou",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1117743,
+      "resource_uri": "/api/v1/doc/docevent/1117743/",
+      "rev": "01",
+      "time": "2026-01-21T10:01:49Z",
+      "type": "assigned_review_request"
+    },
+    {
+      "by": "/api/v1/person/person/112773/",
+      "desc": "Request for Early review by TSVART Completed: Not Ready. Reviewer: Lars Eggert. Sent review to list.",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1118021,
+      "resource_uri": "/api/v1/doc/docevent/1118021/",
+      "rev": "01",
+      "time": "2026-01-22T12:12:00Z",
+      "type": "closed_review_assignment"
+    },
+    {
+      "by": "/api/v1/person/person/15927/",
+      "desc": "Request for Early review by IOTDIR Completed: On the Right Track. Reviewer: Dave Thaler. Sent review to list.",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1118371,
+      "resource_uri": "/api/v1/doc/docevent/1118371/",
+      "rev": "01",
+      "time": "2026-01-23T18:01:38Z",
+      "type": "closed_review_assignment"
+    },
+    {
+      "by": "/api/v1/person/person/107598/",
+      "desc": "Request for Early review by OPSDIR Completed: Has Nits. Reviewer: Tina Tsou.",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1118496,
+      "resource_uri": "/api/v1/doc/docevent/1118496/",
+      "rev": "01",
+      "time": "2026-01-25T07:40:22Z",
+      "type": "closed_review_assignment"
+    },
+    {
+      "by": "/api/v1/person/person/107598/",
+      "desc": "Request for Early review by OPSDIR Completed: Has Nits. Reviewer: Tina Tsou. Sent review to list. Submission of review completed at an earlier date.",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1118495,
+      "resource_uri": "/api/v1/doc/docevent/1118495/",
+      "rev": "01",
+      "time": "2026-01-25T07:40:23Z",
+      "type": "closed_review_assignment"
+    },
+    {
+      "by": "/api/v1/person/person/5778/",
+      "desc": "Request for Early review by ARTART Completed: Ready with Issues. Reviewer: Harald Alvestrand. Sent review to list.",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1118638,
+      "resource_uri": "/api/v1/doc/docevent/1118638/",
+      "rev": "01",
+      "time": "2026-01-26T14:54:03Z",
+      "type": "closed_review_assignment"
+    },
+    {
+      "by": "/api/v1/person/person/113047/",
+      "desc": "Request for Early review by PERFMETRDIR Completed: Has Issues. Reviewer: Greg Mirsky. Sent review to list.",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1118723,
+      "resource_uri": "/api/v1/doc/docevent/1118723/",
+      "rev": "01",
+      "time": "2026-01-26T20:49:03Z",
+      "type": "closed_review_assignment"
+    },
+    {
+      "by": "/api/v1/person/person/110678/",
+      "desc": "Assignment of request for Early review by RTGDIR to Joel Halpern was withdrawn",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1118757,
+      "resource_uri": "/api/v1/doc/docevent/1118757/",
+      "rev": "01",
+      "time": "2026-01-27T00:35:03Z",
+      "type": "closed_review_assignment"
+    },
+    {
+      "by": "/api/v1/person/person/110678/",
+      "desc": "Request for Early review by RTGDIR is assigned to Dhruv Dhody",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1118758,
+      "resource_uri": "/api/v1/doc/docevent/1118758/",
+      "rev": "01",
+      "time": "2026-01-27T00:35:30Z",
+      "type": "assigned_review_request"
+    },
+    {
+      "by": "/api/v1/person/person/107965/",
+      "desc": "Request for Early review by YANGDOCTORS Completed: Ready with Nits. Reviewer: Martin Björklund. Sent review to list.",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1119769,
+      "resource_uri": "/api/v1/doc/docevent/1119769/",
+      "rev": "01",
+      "time": "2026-02-02T09:21:01Z",
+      "type": "closed_review_assignment"
+    },
+    {
+      "by": "/api/v1/person/person/111477/",
+      "desc": "Request for Early review by RTGDIR Completed: Has Issues. Reviewer: Dhruv Dhody. Sent review to list.",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1120260,
+      "resource_uri": "/api/v1/doc/docevent/1120260/",
+      "rev": "01",
+      "time": "2026-02-04T08:30:22Z",
+      "type": "closed_review_assignment"
+    },
+    {
+      "by": "/api/v1/person/person/106461/",
+      "desc": "Assignment of request for Early review by INTDIR to Jen Linkova was marked no-response",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1120714,
+      "resource_uri": "/api/v1/doc/docevent/1120714/",
+      "rev": "01",
+      "time": "2026-02-06T11:46:58Z",
+      "type": "closed_review_assignment"
+    },
+    {
+      "by": "/api/v1/person/person/106461/",
+      "desc": "Request for Early review by INTDIR is assigned to Timothy Winters",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1120715,
+      "resource_uri": "/api/v1/doc/docevent/1120715/",
+      "rev": "01",
+      "time": "2026-02-06T11:50:20Z",
+      "type": "assigned_review_request"
+    },
+    {
+      "by": "/api/v1/person/person/110121/",
+      "desc": "Assignment of request for Early review by SECDIR to Robert Sparks was rejected",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1123201,
+      "resource_uri": "/api/v1/doc/docevent/1123201/",
+      "rev": "02",
+      "time": "2026-02-19T18:30:05Z",
+      "type": "closed_review_assignment"
+    },
+    {
+      "by": "/api/v1/person/person/110121/",
+      "desc": "Request for Early review by SECDIR is assigned to Jacqueline McCall",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1123210,
+      "resource_uri": "/api/v1/doc/docevent/1123210/",
+      "rev": "02",
+      "time": "2026-02-19T18:38:40Z",
+      "type": "assigned_review_request"
+    },
+    {
+      "by": "/api/v1/person/person/143542/",
+      "desc": "Request for Early review by SECDIR Completed: Has Issues. Reviewer: Jacqueline McCall. Sent review to list. Submission of review completed at an earlier date.",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1127857,
+      "resource_uri": "/api/v1/doc/docevent/1127857/",
+      "rev": "03",
+      "time": "2026-03-05T04:23:47Z",
+      "type": "closed_review_assignment"
+    },
+    {
+      "by": "/api/v1/person/person/143542/",
+      "desc": "Request for Early review by SECDIR Completed: Has Issues. Reviewer: Jacqueline McCall.",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1127858,
+      "resource_uri": "/api/v1/doc/docevent/1127858/",
+      "rev": "03",
+      "time": "2026-03-05T04:23:47Z",
+      "type": "closed_review_assignment"
+    },
+    {
+      "by": "/api/v1/person/person/116338/",
+      "desc": "Request for Early review by INTDIR Completed: On the Right Track. Reviewer: Timothy Winters. Sent review to list. Submission of review completed at an earlier date.",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1132921,
+      "resource_uri": "/api/v1/doc/docevent/1132921/",
+      "rev": "04",
+      "time": "2026-03-19T02:49:05Z",
+      "type": "closed_review_assignment"
+    },
+    {
+      "by": "/api/v1/person/person/116338/",
+      "desc": "Request for Early review by INTDIR Completed: On the Right Track. Reviewer: Timothy Winters.",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1132922,
+      "resource_uri": "/api/v1/doc/docevent/1132922/",
+      "rev": "04",
+      "time": "2026-03-19T02:49:05Z",
+      "type": "closed_review_assignment"
+    },
+    {
+      "by": "/api/v1/person/person/107859/",
+      "desc": "Requested IETF Last Call review by YANGDOCTORS",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1230933,
+      "resource_uri": "/api/v1/doc/docevent/1230933/",
+      "rev": "08",
+      "time": "2026-10-02T22:59:52Z",
+      "type": "requested_review"
+    },
+    {
+      "by": "/api/v1/person/person/107859/",
+      "desc": "Requested IETF Last Call review by RTGDIR",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1230934,
+      "resource_uri": "/api/v1/doc/docevent/1230934/",
+      "rev": "08",
+      "time": "2026-10-02T22:59:52Z",
+      "type": "requested_review"
+    },
+    {
+      "by": "/api/v1/person/person/107859/",
+      "desc": "Requested IETF Last Call review by TSVART",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1230935,
+      "resource_uri": "/api/v1/doc/docevent/1230935/",
+      "rev": "08",
+      "time": "2026-10-02T22:59:52Z",
+      "type": "requested_review"
+    },
+    {
+      "by": "/api/v1/person/person/104294/",
+      "desc": "Request for IETF Last Call review by TSVART is assigned to Lars Eggert",
+      "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+      "id": 1231134,
+      "resource_uri": "/api/v1/doc/docevent/1231134/",
+      "rev": "08",
+      "time": "2026-10-05T07:47:59Z",
+      "type": "assigned_review_request"
+    }
+  ],
+  "publication": {
+    "by": "/api/v1/person/person/113086/",
+    "desc": "New version available: <b>draft-ietf-opsawg-rfc5706bis-09.txt</b>",
+    "doc": "/api/v1/doc/document/draft-ietf-opsawg-rfc5706bis/",
+    "id": 1231432,
+    "resource_uri": "/api/v1/doc/docevent/1231432/",
+    "rev": "09",
+    "time": "2026-10-06T12:53:35Z",
+    "type": "new_revision"
+  },
+  "revision_sha256": "a84ec7e793bfb634a9fbb797e0059530877adbdccd2312bc12e412051a97c4fe",
+  "revision_url": "https://www.ietf.org/archive/id/draft-ietf-opsawg-rfc5706bis-09.txt"
+}

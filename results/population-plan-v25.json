@@ -1,0 +1,82 @@
+{
+  "status": "planned_before_execution",
+  "cases": [
+    {
+      "tasks": 8,
+      "replicate": 0,
+      "topology": "balanced",
+      "retry": false
+    },
+    {
+      "tasks": 8,
+      "replicate": 1,
+      "topology": "ladder",
+      "retry": false
+    },
+    {
+      "tasks": 8,
+      "replicate": 2,
+      "topology": "balanced",
+      "retry": true
+    },
+    {
+      "tasks": 16,
+      "replicate": 0,
+      "topology": "balanced",
+      "retry": false
+    },
+    {
+      "tasks": 16,
+      "replicate": 1,
+      "topology": "ladder",
+      "retry": false
+    },
+    {
+      "tasks": 16,
+      "replicate": 2,
+      "topology": "balanced",
+      "retry": true
+    },
+    {
+      "tasks": 32,
+      "replicate": 0,
+      "topology": "balanced",
+      "retry": false
+    },
+    {
+      "tasks": 32,
+      "replicate": 1,
+      "topology": "ladder",
+      "retry": false
+    },
+    {
+      "tasks": 32,
+      "replicate": 2,
+      "topology": "balanced",
+      "retry": true
+    },
+    {
+      "tasks": 64,
+      "replicate": 0,
+      "topology": "balanced",
+      "retry": false
+    },
+    {
+      "tasks": 64,
+      "replicate": 1,
+      "topology": "ladder",
+      "retry": false
+    },
+    {
+      "tasks": 64,
+      "replicate": 2,
+      "topology": "balanced",
+      "retry": true
+    }
+  ],
+  "registered_worker_agents": 8,
+  "coordinator_agents": 1,
+  "source": "synthetic grounded business records; genuine local model calls; not an external benchmark",
+  "frozen_calls_reused": 0,
+  "script_sha256": "e71408570f10e9458ddbc75a7dd20b097943d43b857aebf8d9f81189b9cb0fd0"
+}

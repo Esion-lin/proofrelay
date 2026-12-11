@@ -1,0 +1,78 @@
+{
+  "inventory": {
+    "index": {
+      "from_packets_to_proof_ms": 6035.690541000001,
+      "from_packets_to_ready_ms": 6132.791375,
+      "history": {
+        "checkpoint_id": "7491701513ee82af121c9c48befb274dfc0f15caeff700dfd537e8c99b21081f",
+        "events": [],
+        "registered_at": 10,
+        "tip": 13
+      },
+      "root": "7424a7407a89f39ea970199fd26f5aa9c75e0973bd1f4ddd76faf65690b00510",
+      "view": "413868b89a2a1a57921999c330afed542b7f3dd9b588149e006bacc7b6c6f018"
+    },
+    "relay": {
+      "from_packets_to_proof_ms": 6009.028541999999,
+      "from_packets_to_ready_ms": 6111.520374999999,
+      "history": {
+        "checkpoint_id": "7491701513ee82af121c9c48befb274dfc0f15caeff700dfd537e8c99b21081f",
+        "events": [],
+        "registered_at": 2,
+        "tip": 5
+      },
+      "root": "7424a7407a89f39ea970199fd26f5aa9c75e0973bd1f4ddd76faf65690b00510",
+      "view": "413868b89a2a1a57921999c330afed542b7f3dd9b588149e006bacc7b6c6f018"
+    },
+    "scan": {
+      "from_packets_to_proof_ms": null,
+      "from_packets_to_ready_ms": 124.30387499999895,
+      "history": {
+        "checkpoint_id": "7491701513ee82af121c9c48befb274dfc0f15caeff700dfd537e8c99b21081f",
+        "events": [],
+        "registered_at": 6,
+        "tip": 9
+      },
+      "root": "7424a7407a89f39ea970199fd26f5aa9c75e0973bd1f4ddd76faf65690b00510",
+      "view": "413868b89a2a1a57921999c330afed542b7f3dd9b588149e006bacc7b6c6f018"
+    }
+  },
+  "lifecycle": {
+    "index": {
+      "from_packets_to_proof_ms": 48207.368625,
+      "from_packets_to_ready_ms": 48504.953417,
+      "history": {
+        "checkpoint_id": "9536e8b0ae2c9120d47c71142b65a4b23778353d506a10c4fb9e65313c74dc0d",
+        "events": [],
+        "registered_at": 14,
+        "tip": 17
+      },
+      "root": "75967c957be4c301e767b7c84fb46c1076fa8844cd26db2c706bb8760507e805",
+      "view": "dea904619fca48de9e123cc7779a6698cf6f91cd7e7e753a9b796df9a9650b14"
+    },
+    "relay": {
+      "from_packets_to_proof_ms": 44204.98025000001,
+      "from_packets_to_ready_ms": 44489.550707999995,
+      "history": {
+        "checkpoint_id": "9536e8b0ae2c9120d47c71142b65a4b23778353d506a10c4fb9e65313c74dc0d",
+        "events": [],
+        "registered_at": 22,
+        "tip": 25
+      },
+      "root": "75967c957be4c301e767b7c84fb46c1076fa8844cd26db2c706bb8760507e805",
+      "view": "dea904619fca48de9e123cc7779a6698cf6f91cd7e7e753a9b796df9a9650b14"
+    },
+    "scan": {
+      "from_packets_to_proof_ms": null,
+      "from_packets_to_ready_ms": 279.5985419999951,
+      "history": {
+        "checkpoint_id": "9536e8b0ae2c9120d47c71142b65a4b23778353d506a10c4fb9e65313c74dc0d",
+        "events": [],
+        "registered_at": 18,
+        "tip": 21
+      },
+      "root": "75967c957be4c301e767b7c84fb46c1076fa8844cd26db2c706bb8760507e805",
+      "view": "dea904619fca48de9e123cc7779a6698cf6f91cd7e7e753a9b796df9a9650b14"
+    }
+  }
+}

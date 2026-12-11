@@ -1,0 +1,12 @@
+{
+  "version": "ProofRelay/Flow/v1",
+  "adapter": "sum",
+  "required_roles": 2,
+  "body": {
+    "kind": "call",
+    "agent": 1,
+    "sku": 1,
+    "optional": false,
+    "max_retries": 2
+  }
+}

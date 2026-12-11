@@ -1,0 +1,20 @@
+{
+  "batch": true,
+  "canonical_view": true,
+  "capacity": 4,
+  "compile_ms": 6459.299459000001,
+  "constraints": 3881958,
+  "gt_annotation_assumption": false,
+  "local_key_limbs": [
+    "204487063346404816999308743881186295119",
+    "17171537286088871222403053666280582488"
+  ],
+  "local_proofs_verified_inside_circuit": true,
+  "local_verifier_mode": "full-transcript",
+  "public_inputs": 25,
+  "setup_total_ms": 332630.883375,
+  "shape_sha256": "78d2e419b89bdfbe4d1981a38a8357fc977f4d3a347860065ba81782f72de03d",
+  "trusted_pk_raw_sha256": "4a5b231f16263e32aba0303910933ab15a37350b90556e4b01abc49d7acf428c",
+  "version": "ProofRelay/v23/full-transcript-verifier",
+  "vk_sha256": "609e28dd926ea4f494556a469823268ae360d72dff0e2270c193dca0e68a1467"
+}

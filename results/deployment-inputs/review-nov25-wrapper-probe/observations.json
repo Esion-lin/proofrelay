@@ -1,0 +1,70 @@
+{
+  "profile": "Darwin child RSS, sampled 100 ms, wait4 high water bytes",
+  "rss_guard_bytes": 12884901888,
+  "wall_guard_per_stage_s": 120,
+  "threads": 4,
+  "rows": [
+    {
+      "stage": "batch-export",
+      "exit": 0,
+      "outcome": "pass",
+      "elapsed_s": 0.632784916,
+      "peak_rss_bytes": 688078848,
+      "user_s": 0.545679,
+      "sys_s": 0.058404,
+      "result": {
+        "constraints": 190695,
+        "events": 22,
+        "local_proofs_reissued": false,
+        "private_agent_witnesses_read": false,
+        "publics": 22,
+        "root": "12099832290739962858616794394175928252345192841696348605098836379354218561364",
+        "status": "pass",
+        "witnesses": 179938
+      }
+    },
+    {
+      "stage": "batch-compile",
+      "exit": -9,
+      "outcome": "wall-guard",
+      "elapsed_s": 120.899676458,
+      "peak_rss_bytes": 4754489344,
+      "user_s": 51.576676,
+      "sys_s": 116.673552,
+      "result": null
+    },
+    {
+      "stage": "exact-export",
+      "exit": 0,
+      "outcome": "pass",
+      "elapsed_s": 0.688012915999991,
+      "peak_rss_bytes": 684834816,
+      "user_s": 0.5377529999999999,
+      "sys_s": 0.07657499999999999,
+      "result": {
+        "constraints": 190695,
+        "events": 22,
+        "local_proofs_reissued": false,
+        "private_agent_witnesses_read": false,
+        "publics": 22,
+        "root": "12099832290739962858616794394175928252345192841696348605098836379354218561364",
+        "status": "pass",
+        "witnesses": 179938
+      }
+    },
+    {
+      "stage": "exact-compile",
+      "exit": -9,
+      "outcome": "wall-guard",
+      "elapsed_s": 120.95081966699999,
+      "peak_rss_bytes": 8660582400,
+      "user_s": 90.498422,
+      "sys_s": 96.285968,
+      "result": null
+    }
+  ],
+  "executables": {
+    "bridge-envelope": "cdf306014fa4fa067f81fe0109c991dff05cdc48e9c24b366f6c37d908bd473e",
+    "proofrelay-view-seal": "8e00c5bb9f52d4e62a7a63572cd421848b4da6fa84f9cee954179c128dc1cfae"
+  }
+}

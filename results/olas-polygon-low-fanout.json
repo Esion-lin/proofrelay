@@ -1,0 +1,2818 @@
+{
+  "sampling": "Exploratory fixed mainnet block window, all on-chain MarketplaceRequest and MarketplaceDelivery events; groups use the actual requester Safe. No filter on elapsed proving, packet count or result.",
+  "raw_sources": {
+    "index": "https://subgraph.autonolas.tech/subgraphs/name/marketplace-polygon-v6_1_0",
+    "node": "https://polygon.drpc.org",
+    "first": 96960000,
+    "last": 96999999,
+    "closing_hash": "0xc963d5096b942dde0d1c42333da2cefe8a57dab93cb4671b66f4c982e8126d95",
+    "approved_evidence_digest": "ef85956769efb750990d13075fc434c5cf54081543490e860f5e0da3a10cf51b",
+    "raw_snapshot_sha256": "cce33e59eb6294e7a024ecf1c9195444f9a0ff8a93812a3bcb548f85a3dc3f53"
+  },
+  "units": "milliseconds, CPU user+system, bytes per receiver, four Rayon threads; three fresh paired producer trials per payer. n=2 uses two concurrent fresh processes with independently installed receiver files; end-to-end figures sum production stages and actual client group wall. Public transfer time, fetch, setup, and common import excluded.",
+  "trust": "Direct delegates source and native; compact replays source and batches originals; aggregate verifies signed derived views and original equations; native endorsement delegates the native equations only. Ledger-only computes count and delay sum from pre-acquired anchored public records; it does not verify the locally issued private-workflow certificates.",
+  "absent_public_artifacts": "Olas did not issue ProofRelay signatures or proofs; no inference replayed or independently verified.",
+  "verified_registration_receipts": 9,
+  "ready_ledger_ms": {
+    "median": 0.783125,
+    "min": 0.755166,
+    "max": 0.801417
+  },
+  "source_count": 38,
+  "raw_event_count": 76,
+  "local_packet_count": 100,
+  "service_accounts": 7,
+  "serving_mechs": 2,
+  "lag_blocks": {
+    "min": 11,
+    "max": 37,
+    "total": 963
+  },
+  "aggregation": "median within payer, then median and range across the seven payers; timings are exploratory, not intervals",
+  "metrics": {
+    "direct": {
+      "prepared_one_ms": {
+        "median": 5.627666,
+        "min": 5.459292,
+        "max": 6.059042
+      },
+      "prepared_two_ms": {
+        "median": 6.385667,
+        "min": 6.247375,
+        "max": 6.629
+      },
+      "producer_ms": {
+        "median": 31.729208,
+        "min": 22.742709,
+        "max": 48.863083
+      },
+      "one_wall_ms": {
+        "median": 37.851708,
+        "min": 28.382042,
+        "max": 54.293083
+      },
+      "two_wall_ms": {
+        "median": 38.312375,
+        "min": 29.003834,
+        "max": 55.201041000000004
+      },
+      "one_cpu_ms": {
+        "median": 36.20399999999999,
+        "min": 26.857999999999997,
+        "max": 53.799
+      },
+      "two_cpu_ms": {
+        "median": 40.733,
+        "min": 31.136,
+        "max": 58.178
+      },
+      "bytes_each": {
+        "median": 344,
+        "min": 344,
+        "max": 344
+      }
+    },
+    "compact": {
+      "prepared_one_ms": {
+        "median": 30.146541,
+        "min": 21.389708,
+        "max": 45.99425
+      },
+      "prepared_two_ms": {
+        "median": 30.816625,
+        "min": 21.929583,
+        "max": 46.497375
+      },
+      "producer_ms": {
+        "median": 48.365541,
+        "min": 31.488834,
+        "max": 82.420417
+      },
+      "one_wall_ms": {
+        "median": 78.749999,
+        "min": 52.57925,
+        "max": 128.685667
+      },
+      "two_wall_ms": {
+        "median": 79.479791,
+        "min": 53.418417000000005,
+        "max": 128.917792
+      },
+      "one_cpu_ms": {
+        "median": 82.375,
+        "min": 50.962,
+        "max": 139.67899999999997
+      },
+      "two_cpu_ms": {
+        "median": 112.094,
+        "min": 71.92599999999999,
+        "max": 187.62099999999998
+      },
+      "bytes_each": {
+        "median": 7925,
+        "min": 6155,
+        "max": 11446
+      }
+    },
+    "aggregate_bridge": {
+      "prepared_one_ms": {
+        "median": 59.980792,
+        "min": 50.931541,
+        "max": 69.07375
+      },
+      "prepared_two_ms": {
+        "median": 61.645167,
+        "min": 52.264459,
+        "max": 70.535667
+      },
+      "producer_ms": {
+        "median": 2892.1363340000003,
+        "min": 1489.1040409999998,
+        "max": 5674.262459
+      },
+      "one_wall_ms": {
+        "median": 2952.137251,
+        "min": 1540.1667499999999,
+        "max": 5743.6625429999995
+      },
+      "two_wall_ms": {
+        "median": 2953.4327510000003,
+        "min": 1541.3684999999998,
+        "max": 5744.798126
+      },
+      "one_cpu_ms": {
+        "median": 6815.798,
+        "min": 3689.358,
+        "max": 13054.619
+      },
+      "two_cpu_ms": {
+        "median": 6894.277999999999,
+        "min": 3755.271,
+        "max": 13144.376
+      },
+      "bytes_each": {
+        "median": 24325,
+        "min": 20344,
+        "max": 28234
+      }
+    },
+    "native_endorsed": {
+      "prepared_one_ms": {
+        "median": 10.153291,
+        "min": 10.037,
+        "max": 10.888666
+      },
+      "prepared_two_ms": {
+        "median": 11.332916,
+        "min": 11.137833,
+        "max": 12.145458
+      },
+      "producer_ms": {
+        "median": 2731.658,
+        "min": 1388.584293,
+        "max": 5464.152000000001
+      },
+      "one_wall_ms": {
+        "median": 2741.6949999999997,
+        "min": 1399.325085,
+        "max": 5474.697041000001
+      },
+      "two_wall_ms": {
+        "median": 2742.799375,
+        "min": 1399.852751,
+        "max": 5476.616875000001
+      },
+      "one_cpu_ms": {
+        "median": 6453.803,
+        "min": 3442.9719999999998,
+        "max": 12578.729000000003
+      },
+      "two_cpu_ms": {
+        "median": 6463.343,
+        "min": 3452.326,
+        "max": 12588.008000000002
+      },
+      "bytes_each": {
+        "median": 602,
+        "min": 602,
+        "max": 602
+      }
+    }
+  },
+  "payers": [
+    {
+      "payer": "0xd52ef5565367e81f46001206fa0259ba8b43852c",
+      "service": "199",
+      "pairs": 4,
+      "packets": 10,
+      "blocks": 120,
+      "fresh_import_ms": 14230.695334030315,
+      "methods": {
+        "direct": {
+          "prepared_one_ms": 5.68125,
+          "prepared_two_ms": 6.247375,
+          "producer_ms": 27.148417,
+          "one_wall_ms": 32.947251,
+          "two_wall_ms": 33.449876,
+          "one_cpu_ms": 31.768,
+          "two_cpu_ms": 36.054,
+          "bytes_each": 344
+        },
+        "compact": {
+          "prepared_one_ms": 25.765917,
+          "prepared_two_ms": 26.067,
+          "producer_ms": 42.686333000000005,
+          "one_wall_ms": 68.45225,
+          "two_wall_ms": 68.746666,
+          "one_cpu_ms": 72.253,
+          "two_cpu_ms": 97.582,
+          "bytes_each": 7043
+        },
+        "aggregate_bridge": {
+          "prepared_one_ms": 59.980792,
+          "prepared_two_ms": 61.793583,
+          "producer_ms": 2051.473333,
+          "one_wall_ms": 2111.378749,
+          "two_wall_ms": 2112.922916,
+          "one_cpu_ms": 4745.461,
+          "two_cpu_ms": 4822.9580000000005,
+          "bytes_each": 24332
+        },
+        "native_endorsed": {
+          "prepared_one_ms": 10.063292,
+          "prepared_two_ms": 11.332916,
+          "producer_ms": 1915.6184159999998,
+          "one_wall_ms": 1925.6817079999998,
+          "two_wall_ms": 1926.9513319999999,
+          "one_cpu_ms": 4426.856000000001,
+          "two_cpu_ms": 4436.973000000001,
+          "bytes_each": 602
+        }
+      },
+      "ready_ledger_ms": 0.779209,
+      "ledger_only": {
+        "1": 27.907583,
+        "2": 29.003458
+      }
+    },
+    {
+      "payer": "0x152f56f7eab016ec869b87d3068fd873b8962c6c",
+      "service": "262",
+      "pairs": 3,
+      "packets": 7,
+      "blocks": 63,
+      "fresh_import_ms": 9946.07683387585,
+      "methods": {
+        "direct": {
+          "prepared_one_ms": 5.627666,
+          "prepared_two_ms": 6.261125,
+          "producer_ms": 22.742709,
+          "one_wall_ms": 28.382042,
+          "two_wall_ms": 29.003834,
+          "one_cpu_ms": 26.857999999999997,
+          "two_cpu_ms": 31.136,
+          "bytes_each": 344
+        },
+        "compact": {
+          "prepared_one_ms": 21.389708,
+          "prepared_two_ms": 21.929583,
+          "producer_ms": 31.488834,
+          "one_wall_ms": 52.57925,
+          "two_wall_ms": 53.418417000000005,
+          "one_cpu_ms": 50.962,
+          "two_cpu_ms": 71.92599999999999,
+          "bytes_each": 6155
+        },
+        "aggregate_bridge": {
+          "prepared_one_ms": 50.931541,
+          "prepared_two_ms": 52.264459,
+          "producer_ms": 1489.1040409999998,
+          "one_wall_ms": 1540.1667499999999,
+          "two_wall_ms": 1541.3684999999998,
+          "one_cpu_ms": 3689.358,
+          "two_cpu_ms": 3755.271,
+          "bytes_each": 20344
+        },
+        "native_endorsed": {
+          "prepared_one_ms": 10.081291,
+          "prepared_two_ms": 11.137833,
+          "producer_ms": 1388.584293,
+          "one_wall_ms": 1399.325085,
+          "two_wall_ms": 1399.852751,
+          "one_cpu_ms": 3442.9719999999998,
+          "two_cpu_ms": 3452.326,
+          "bytes_each": 602
+        }
+      },
+      "ready_ledger_ms": 0.789083,
+      "ledger_only": {
+        "1": 27.503125,
+        "2": 28.965167
+      }
+    },
+    {
+      "payer": "0x9aa566d1e9f14fe498e3cd2a3c4196e6ecd8dc6e",
+      "service": "31",
+      "pairs": 5,
+      "packets": 13,
+      "blocks": 117,
+      "fresh_import_ms": 18192.145542008802,
+      "methods": {
+        "direct": {
+          "prepared_one_ms": 6.059042,
+          "prepared_two_ms": 6.583167,
+          "producer_ms": 31.729208,
+          "one_wall_ms": 37.851708,
+          "two_wall_ms": 38.312375,
+          "one_cpu_ms": 36.20399999999999,
+          "two_cpu_ms": 40.733,
+          "bytes_each": 344
+        },
+        "compact": {
+          "prepared_one_ms": 30.146541,
+          "prepared_two_ms": 30.816625,
+          "producer_ms": 48.365541,
+          "one_wall_ms": 78.749999,
+          "two_wall_ms": 79.479791,
+          "one_cpu_ms": 82.375,
+          "two_cpu_ms": 112.094,
+          "bytes_each": 7925
+        },
+        "aggregate_bridge": {
+          "prepared_one_ms": 61.031542,
+          "prepared_two_ms": 62.647959,
+          "producer_ms": 2940.9232500000003,
+          "one_wall_ms": 3001.9547920000005,
+          "two_wall_ms": 3003.7587500000004,
+          "one_cpu_ms": 6915.993,
+          "two_cpu_ms": 6995.073,
+          "bytes_each": 24325
+        },
+        "native_endorsed": {
+          "prepared_one_ms": 10.888666,
+          "prepared_two_ms": 12.145458,
+          "producer_ms": 2827.4961670000002,
+          "one_wall_ms": 2838.2303760000004,
+          "two_wall_ms": 2839.883209,
+          "one_cpu_ms": 6748.958,
+          "two_cpu_ms": 6758.533,
+          "bytes_each": 602
+        }
+      },
+      "ready_ledger_ms": 0.783125,
+      "ledger_only": {
+        "1": 27.541375,
+        "2": 28.642084
+      }
+    },
+    {
+      "payer": "0x898268191554169f4bfc8ea2ecb5904ffc279a34",
+      "service": "35",
+      "pairs": 6,
+      "packets": 16,
+      "blocks": 124,
+      "fresh_import_ms": 22405.651707900688,
+      "methods": {
+        "direct": {
+          "prepared_one_ms": 5.587,
+          "prepared_two_ms": 6.629,
+          "producer_ms": 35.377541,
+          "one_wall_ms": 41.22225,
+          "two_wall_ms": 41.906874,
+          "one_cpu_ms": 40.047,
+          "two_cpu_ms": 44.285,
+          "bytes_each": 344
+        },
+        "compact": {
+          "prepared_one_ms": 33.297292,
+          "prepared_two_ms": 33.965917,
+          "producer_ms": 49.253874,
+          "one_wall_ms": 82.895291,
+          "two_wall_ms": 83.24612400000001,
+          "one_cpu_ms": 88.806,
+          "two_cpu_ms": 122.535,
+          "bytes_each": 8805
+        },
+        "aggregate_bridge": {
+          "prepared_one_ms": 59.93175,
+          "prepared_two_ms": 61.603291,
+          "producer_ms": 2917.145292,
+          "one_wall_ms": 2976.976083,
+          "two_wall_ms": 2978.748583,
+          "one_cpu_ms": 6829.572999999999,
+          "two_cpu_ms": 6908.282,
+          "bytes_each": 24257
+        },
+        "native_endorsed": {
+          "prepared_one_ms": 10.153291,
+          "prepared_two_ms": 11.181875,
+          "producer_ms": 2728.624667,
+          "one_wall_ms": 2739.383042,
+          "two_wall_ms": 2739.966125,
+          "one_cpu_ms": 6432.300000000001,
+          "two_cpu_ms": 6441.836000000001,
+          "bytes_each": 602
+        }
+      },
+      "ready_ledger_ms": 0.755166,
+      "ledger_only": {
+        "1": 27.294667,
+        "2": 28.341958
+      }
+    },
+    {
+      "payer": "0xe72625771218ae5118efe21f683899f166bd976a",
+      "service": "42",
+      "pairs": 5,
+      "packets": 13,
+      "blocks": 135,
+      "fresh_import_ms": 18547.536291880533,
+      "methods": {
+        "direct": {
+          "prepared_one_ms": 5.53275,
+          "prepared_two_ms": 6.385667,
+          "producer_ms": 30.952499999999997,
+          "one_wall_ms": 36.662541000000004,
+          "two_wall_ms": 37.438791,
+          "one_cpu_ms": 35.587,
+          "two_cpu_ms": 40.054,
+          "bytes_each": 344
+        },
+        "compact": {
+          "prepared_one_ms": 29.414542,
+          "prepared_two_ms": 29.989458,
+          "producer_ms": 45.907292000000005,
+          "one_wall_ms": 75.32183400000001,
+          "two_wall_ms": 75.899583,
+          "one_cpu_ms": 80.317,
+          "two_cpu_ms": 109.64899999999999,
+          "bytes_each": 7923
+        },
+        "aggregate_bridge": {
+          "prepared_one_ms": 60.012417,
+          "prepared_two_ms": 61.296417,
+          "producer_ms": 2892.1363340000003,
+          "one_wall_ms": 2952.137251,
+          "two_wall_ms": 2953.4327510000003,
+          "one_cpu_ms": 6815.798,
+          "two_cpu_ms": 6894.277999999999,
+          "bytes_each": 24336
+        },
+        "native_endorsed": {
+          "prepared_one_ms": 10.160958,
+          "prepared_two_ms": 11.241,
+          "producer_ms": 2753.9602489999997,
+          "one_wall_ms": 2764.1212069999997,
+          "two_wall_ms": 2766.194291,
+          "one_cpu_ms": 6500.721,
+          "two_cpu_ms": 6510.1449999999995,
+          "bytes_each": 602
+        }
+      },
+      "ready_ledger_ms": 0.801417,
+      "ledger_only": {
+        "1": 27.675166,
+        "2": 28.646833
+      }
+    },
+    {
+      "payer": "0x28c51c6c3792502cc23722fbbc48034e1dfc97e6",
+      "service": "48",
+      "pairs": 6,
+      "packets": 16,
+      "blocks": 172,
+      "fresh_import_ms": 23912.67329105176,
+      "methods": {
+        "direct": {
+          "prepared_one_ms": 5.839917,
+          "prepared_two_ms": 6.399,
+          "producer_ms": 35.129459000000004,
+          "one_wall_ms": 40.659125,
+          "two_wall_ms": 41.528459000000005,
+          "one_cpu_ms": 39.80399999999999,
+          "two_cpu_ms": 44.32099999999999,
+          "bytes_each": 344
+        },
+        "compact": {
+          "prepared_one_ms": 33.644958,
+          "prepared_two_ms": 34.2335,
+          "producer_ms": 51.554542000000005,
+          "one_wall_ms": 85.1995,
+          "two_wall_ms": 85.788042,
+          "one_cpu_ms": 88.65499999999999,
+          "two_cpu_ms": 122.77499999999999,
+          "bytes_each": 8807
+        },
+        "aggregate_bridge": {
+          "prepared_one_ms": 59.971334,
+          "prepared_two_ms": 61.645167,
+          "producer_ms": 2884.896583,
+          "one_wall_ms": 2944.867917,
+          "two_wall_ms": 2946.290958,
+          "one_cpu_ms": 6764.956,
+          "two_cpu_ms": 6842.813,
+          "bytes_each": 24259
+        },
+        "native_endorsed": {
+          "prepared_one_ms": 10.037,
+          "prepared_two_ms": 11.412292,
+          "producer_ms": 2731.658,
+          "one_wall_ms": 2741.6949999999997,
+          "two_wall_ms": 2742.799375,
+          "one_cpu_ms": 6453.803,
+          "two_cpu_ms": 6463.343,
+          "bytes_each": 602
+        }
+      },
+      "ready_ledger_ms": 0.765625,
+      "ledger_only": {
+        "1": 27.463583,
+        "2": 29.174208
+      }
+    },
+    {
+      "payer": "0x63a3bfbd201d1074d33d00e21d84ff59bcba07a0",
+      "service": "52",
+      "pairs": 9,
+      "packets": 25,
+      "blocks": 232,
+      "fresh_import_ms": 36725.19249981269,
+      "methods": {
+        "direct": {
+          "prepared_one_ms": 5.459292,
+          "prepared_two_ms": 6.337958,
+          "producer_ms": 48.863083,
+          "one_wall_ms": 54.293083,
+          "two_wall_ms": 55.201041000000004,
+          "one_cpu_ms": 53.799,
+          "two_cpu_ms": 58.178,
+          "bytes_each": 344
+        },
+        "compact": {
+          "prepared_one_ms": 45.99425,
+          "prepared_two_ms": 46.497375,
+          "producer_ms": 82.420417,
+          "one_wall_ms": 128.685667,
+          "two_wall_ms": 128.917792,
+          "one_cpu_ms": 139.67899999999997,
+          "two_cpu_ms": 187.62099999999998,
+          "bytes_each": 11446
+        },
+        "aggregate_bridge": {
+          "prepared_one_ms": 69.07375,
+          "prepared_two_ms": 70.535667,
+          "producer_ms": 5674.262459,
+          "one_wall_ms": 5743.6625429999995,
+          "two_wall_ms": 5744.798126,
+          "one_cpu_ms": 13054.619,
+          "two_cpu_ms": 13144.376,
+          "bytes_each": 28234
+        },
+        "native_endorsed": {
+          "prepared_one_ms": 10.48,
+          "prepared_two_ms": 12.018292,
+          "producer_ms": 5464.152000000001,
+          "one_wall_ms": 5474.697041000001,
+          "two_wall_ms": 5476.616875000001,
+          "one_cpu_ms": 12578.729000000003,
+          "two_cpu_ms": 12588.008000000002,
+          "bytes_each": 602
+        }
+      },
+      "ready_ledger_ms": 0.785458,
+      "ledger_only": {
+        "1": 27.630625,
+        "2": 28.469709
+      }
+    }
+  ],
+  "raw_ledger_timings": [
+    {
+      "service": "199",
+      "reads": [
+        {
+          "n": 1,
+          "ms": 28.683292,
+          "cpu_ms": 26.035
+        },
+        {
+          "n": 2,
+          "ms": 29.127291,
+          "cpu_ms": 53.653
+        },
+        {
+          "n": 1,
+          "ms": 27.907583,
+          "cpu_ms": 26.122999999999998
+        },
+        {
+          "n": 2,
+          "ms": 29.003458,
+          "cpu_ms": 53.677
+        },
+        {
+          "n": 1,
+          "ms": 27.332458,
+          "cpu_ms": 25.616
+        },
+        {
+          "n": 2,
+          "ms": 28.891042,
+          "cpu_ms": 53.17
+        }
+      ],
+      "in_process_ms": [
+        0.997,
+        0.825292,
+        0.783209,
+        0.782875,
+        0.779209,
+        0.773834,
+        0.772917,
+        0.768542,
+        0.768709
+      ]
+    },
+    {
+      "service": "262",
+      "reads": [
+        {
+          "n": 1,
+          "ms": 27.431167,
+          "cpu_ms": 25.694000000000003
+        },
+        {
+          "n": 2,
+          "ms": 28.965167,
+          "cpu_ms": 53.26299999999999
+        },
+        {
+          "n": 1,
+          "ms": 27.848125,
+          "cpu_ms": 26.4
+        },
+        {
+          "n": 2,
+          "ms": 29.470292,
+          "cpu_ms": 54.111999999999995
+        },
+        {
+          "n": 1,
+          "ms": 27.503125,
+          "cpu_ms": 25.787
+        },
+        {
+          "n": 2,
+          "ms": 28.400125,
+          "cpu_ms": 52.245999999999995
+        }
+      ],
+      "in_process_ms": [
+        0.98825,
+        0.810333,
+        0.789083,
+        0.801416,
+        0.794166,
+        0.779291,
+        0.774917,
+        0.776625,
+        0.774458
+      ]
+    },
+    {
+      "service": "31",
+      "reads": [
+        {
+          "n": 1,
+          "ms": 27.364292,
+          "cpu_ms": 25.651999999999997
+        },
+        {
+          "n": 2,
+          "ms": 28.642084,
+          "cpu_ms": 52.756
+        },
+        {
+          "n": 1,
+          "ms": 27.572083,
+          "cpu_ms": 26.299999999999997
+        },
+        {
+          "n": 2,
+          "ms": 28.473875,
+          "cpu_ms": 52.43899999999999
+        },
+        {
+          "n": 1,
+          "ms": 27.541375,
+          "cpu_ms": 25.794999999999998
+        },
+        {
+          "n": 2,
+          "ms": 28.901666,
+          "cpu_ms": 53.251
+        }
+      ],
+      "in_process_ms": [
+        0.992292,
+        0.834959,
+        0.7955,
+        0.790667,
+        0.783125,
+        0.781667,
+        0.779209,
+        0.776167,
+        0.773833
+      ]
+    },
+    {
+      "service": "35",
+      "reads": [
+        {
+          "n": 1,
+          "ms": 27.322583,
+          "cpu_ms": 25.625
+        },
+        {
+          "n": 2,
+          "ms": 29.01875,
+          "cpu_ms": 53.387
+        },
+        {
+          "n": 1,
+          "ms": 27.294667,
+          "cpu_ms": 25.618
+        },
+        {
+          "n": 2,
+          "ms": 28.341958,
+          "cpu_ms": 52.257999999999996
+        },
+        {
+          "n": 1,
+          "ms": 27.284542,
+          "cpu_ms": 25.701999999999995
+        },
+        {
+          "n": 2,
+          "ms": 28.079583,
+          "cpu_ms": 52.08399999999999
+        }
+      ],
+      "in_process_ms": [
+        0.99475,
+        0.79325,
+        0.767333,
+        0.755166,
+        0.752292,
+        0.758333,
+        0.75325,
+        0.745167,
+        0.745833
+      ]
+    },
+    {
+      "service": "42",
+      "reads": [
+        {
+          "n": 1,
+          "ms": 27.22625,
+          "cpu_ms": 25.613
+        },
+        {
+          "n": 2,
+          "ms": 28.202167,
+          "cpu_ms": 52.5
+        },
+        {
+          "n": 1,
+          "ms": 28.0245,
+          "cpu_ms": 26.406
+        },
+        {
+          "n": 2,
+          "ms": 29.431791,
+          "cpu_ms": 53.908
+        },
+        {
+          "n": 1,
+          "ms": 27.675166,
+          "cpu_ms": 25.814
+        },
+        {
+          "n": 2,
+          "ms": 28.646833,
+          "cpu_ms": 52.769
+        }
+      ],
+      "in_process_ms": [
+        1.0055,
+        0.832,
+        0.821709,
+        0.80475,
+        0.786417,
+        0.795875,
+        0.801417,
+        0.786958,
+        0.786958
+      ]
+    },
+    {
+      "service": "48",
+      "reads": [
+        {
+          "n": 1,
+          "ms": 27.463583,
+          "cpu_ms": 25.592
+        },
+        {
+          "n": 2,
+          "ms": 29.174208,
+          "cpu_ms": 54.0
+        },
+        {
+          "n": 1,
+          "ms": 27.036166,
+          "cpu_ms": 25.493000000000002
+        },
+        {
+          "n": 2,
+          "ms": 29.999208,
+          "cpu_ms": 54.477999999999994
+        },
+        {
+          "n": 1,
+          "ms": 30.7375,
+          "cpu_ms": 26.076999999999995
+        },
+        {
+          "n": 2,
+          "ms": 28.208375,
+          "cpu_ms": 52.104
+        }
+      ],
+      "in_process_ms": [
+        0.988083,
+        0.784708,
+        0.775458,
+        0.765625,
+        0.766625,
+        0.762916,
+        0.7655,
+        0.761292,
+        0.755208
+      ]
+    },
+    {
+      "service": "52",
+      "reads": [
+        {
+          "n": 1,
+          "ms": 27.667167,
+          "cpu_ms": 26.012
+        },
+        {
+          "n": 2,
+          "ms": 27.983458,
+          "cpu_ms": 51.577
+        },
+        {
+          "n": 1,
+          "ms": 27.630625,
+          "cpu_ms": 25.910999999999998
+        },
+        {
+          "n": 2,
+          "ms": 28.52275,
+          "cpu_ms": 52.269999999999996
+        },
+        {
+          "n": 1,
+          "ms": 27.46225,
+          "cpu_ms": 25.673
+        },
+        {
+          "n": 2,
+          "ms": 28.469709,
+          "cpu_ms": 52.742999999999995
+        }
+      ],
+      "in_process_ms": [
+        0.975875,
+        0.805334,
+        0.78275,
+        0.785458,
+        0.776667,
+        0.780458,
+        0.78275,
+        0.787834,
+        0.794625
+      ]
+    }
+  ],
+  "checksum_local_binary": "c1feb85d50e8b029398ee56ad4e34c36206e42e5eb2bfe0208a9c2f046cefe6a",
+  "public_replay": {
+    "accounts": 7,
+    "verified_certificates": 28,
+    "accepted_outputs_match_origin": true,
+    "negative_controls": [
+      "delegated-verdict-changed-output",
+      "bridge-baseline-compact-changed-output",
+      "bridge-verify-changed-output",
+      "packet-finality-changed-output",
+      "omit",
+      "duplicate",
+      "mispaired-genuine-delivery",
+      "amount"
+    ]
+  },
+  "raw_crypto_timings": [
+    {
+      "archive_root": "21834685216047691635870096876693092327142067071524785100866093328804272594152",
+      "bounds": [
+        16,
+        8
+      ],
+      "fulfilled_pairs": 4,
+      "import_wall_ms": 14230.695334030315,
+      "packet_archive_sha256": "d9b357a05a7a2bbd51028021c5c9416e0d9be6b79c9e54b1ef0bb19287d6cbb6",
+      "packet_events": 10,
+      "payer": "0xd52ef5565367e81f46001206fa0259ba8b43852c",
+      "service_id": "199",
+      "sum_delivery_blocks": 120,
+      "trials": [
+        {
+          "bytes_per_client": {
+            "aggregate_bridge": 24332,
+            "compact": 7043,
+            "direct": 344,
+            "native_endorsed": 602
+          },
+          "client_groups": {
+            "aggregate_bridge": {
+              "1": {
+                "cpu_ms": 75.224,
+                "ms": 60.045583
+              },
+              "2": {
+                "cpu_ms": 152.88299999999998,
+                "ms": 61.793583
+              }
+            },
+            "compact": {
+              "1": {
+                "cpu_ms": 25.715999999999998,
+                "ms": 25.775708
+              },
+              "2": {
+                "cpu_ms": 50.818,
+                "ms": 26.067
+              }
+            },
+            "direct": {
+              "1": {
+                "cpu_ms": 4.5409999999999995,
+                "ms": 5.68125
+              },
+              "2": {
+                "cpu_ms": 8.878,
+                "ms": 6.247375
+              }
+            },
+            "native_endorsed": {
+              "1": {
+                "cpu_ms": 9.065,
+                "ms": 10.063292
+              },
+              "2": {
+                "cpu_ms": 18.674999999999997,
+                "ms": 11.332916
+              }
+            }
+          },
+          "preparation": {
+            "attest": {
+              "cpu_ms": 17.972999999999995,
+              "ms": 18.2855
+            },
+            "capture": {
+              "cpu_ms": 46.41,
+              "ms": 41.19075
+            },
+            "pack": {
+              "cpu_ms": 0.328,
+              "ms": 0.329
+            },
+            "packet_capture": {
+              "cpu_ms": 8.461,
+              "ms": 9.754166
+            },
+            "packet_prove": {
+              "cpu_ms": 4390.719,
+              "ms": 1887.57875
+            },
+            "prove": {
+              "cpu_ms": 4612.342,
+              "ms": 1992.909541
+            },
+            "sign": {
+              "cpu_ms": 26.844,
+              "ms": 26.998292
+            }
+          }
+        },
+        {
+          "bytes_per_client": {
+            "aggregate_bridge": 24332,
+            "compact": 7043,
+            "direct": 344,
+            "native_endorsed": 602
+          },
+          "client_groups": {
+            "aggregate_bridge": {
+              "1": {
+                "cpu_ms": 75.254,
+                "ms": 59.980792
+              },
+              "2": {
+                "cpu_ms": 155.30599999999998,
+                "ms": 62.12375
+              }
+            },
+            "compact": {
+              "1": {
+                "cpu_ms": 25.645999999999997,
+                "ms": 25.749417
+              },
+              "2": {
+                "cpu_ms": 51.424,
+                "ms": 26.6085
+              }
+            },
+            "direct": {
+              "1": {
+                "cpu_ms": 4.661999999999999,
+                "ms": 5.84525
+              },
+              "2": {
+                "cpu_ms": 8.911,
+                "ms": 6.347875
+              }
+            },
+            "native_endorsed": {
+              "1": {
+                "cpu_ms": 9.617,
+                "ms": 10.61625
+              },
+              "2": {
+                "cpu_ms": 19.734,
+                "ms": 11.901042
+              }
+            }
+          },
+          "preparation": {
+            "attest": {
+              "cpu_ms": 18.005,
+              "ms": 18.27325
+            },
+            "capture": {
+              "cpu_ms": 46.248,
+              "ms": 43.797625
+            },
+            "pack": {
+              "cpu_ms": 0.359,
+              "ms": 0.363709
+            },
+            "packet_capture": {
+              "cpu_ms": 8.137,
+              "ms": 9.369666
+            },
+            "packet_prove": {
+              "cpu_ms": 4391.097000000001,
+              "ms": 1886.536875
+            },
+            "prove": {
+              "cpu_ms": 4776.04,
+              "ms": 2050.311375
+            },
+            "sign": {
+              "cpu_ms": 26.819,
+              "ms": 26.738292
+            }
+          }
+        },
+        {
+          "bytes_per_client": {
+            "aggregate_bridge": 24332,
+            "compact": 7043,
+            "direct": 344,
+            "native_endorsed": 602
+          },
+          "client_groups": {
+            "aggregate_bridge": {
+              "1": {
+                "cpu_ms": 75.09400000000001,
+                "ms": 59.905416
+              },
+              "2": {
+                "cpu_ms": 152.59099999999998,
+                "ms": 61.449583
+              }
+            },
+            "compact": {
+              "1": {
+                "cpu_ms": 25.598,
+                "ms": 25.765917
+              },
+              "2": {
+                "cpu_ms": 50.946,
+                "ms": 26.060333
+              }
+            },
+            "direct": {
+              "1": {
+                "cpu_ms": 4.406000000000001,
+                "ms": 5.586542
+              },
+              "2": {
+                "cpu_ms": 8.692,
+                "ms": 6.040666
+              }
+            },
+            "native_endorsed": {
+              "1": {
+                "cpu_ms": 9.177,
+                "ms": 10.003542
+              },
+              "2": {
+                "cpu_ms": 18.376,
+                "ms": 11.107208
+              }
+            }
+          },
+          "preparation": {
+            "attest": {
+              "cpu_ms": 18.041999999999998,
+              "ms": 18.226416
+            },
+            "capture": {
+              "cpu_ms": 46.26599999999999,
+              "ms": 42.314458
+            },
+            "pack": {
+              "cpu_ms": 0.37,
+              "ms": 0.371875
+            },
+            "packet_capture": {
+              "cpu_ms": 8.295,
+              "ms": 9.569708
+            },
+            "packet_prove": {
+              "cpu_ms": 4400.168000000001,
+              "ms": 1891.543875
+            },
+            "prove": {
+              "cpu_ms": 4624.101000000001,
+              "ms": 2009.158875
+            },
+            "sign": {
+              "cpu_ms": 26.991999999999997,
+              "ms": 26.776542
+            }
+          }
+        }
+      ],
+      "view": "1291734461845289175560177672211553142074599364722661494741658820103965021320"
+    },
+    {
+      "archive_root": "563958804564881814743067159040884466933676730501971993333094944407849096997",
+      "bounds": [
+        8,
+        8
+      ],
+      "fulfilled_pairs": 3,
+      "import_wall_ms": 9946.07683387585,
+      "packet_archive_sha256": "515b1955944d18fbb4b5538fdcbde2e4ca41e89746fca1ec136a3327df250697",
+      "packet_events": 7,
+      "payer": "0x152f56f7eab016ec869b87d3068fd873b8962c6c",
+      "service_id": "262",
+      "sum_delivery_blocks": 63,
+      "trials": [
+        {
+          "bytes_per_client": {
+            "aggregate_bridge": 20344,
+            "compact": 6155,
+            "direct": 344,
+            "native_endorsed": 602
+          },
+          "client_groups": {
+            "aggregate_bridge": {
+              "1": {
+                "cpu_ms": 63.622,
+                "ms": 50.931541
+              },
+              "2": {
+                "cpu_ms": 130.70600000000002,
+                "ms": 52.303584
+              }
+            },
+            "compact": {
+              "1": {
+                "cpu_ms": 20.939,
+                "ms": 21.389708
+              },
+              "2": {
+                "cpu_ms": 41.75699999999999,
+                "ms": 21.788958
+              }
+            },
+            "direct": {
+              "1": {
+                "cpu_ms": 4.436,
+                "ms": 5.417417
+              },
+              "2": {
+                "cpu_ms": 8.704999999999998,
+                "ms": 6.216667
+              }
+            },
+            "native_endorsed": {
+              "1": {
+                "cpu_ms": 9.132,
+                "ms": 10.081291
+              },
+              "2": {
+                "cpu_ms": 18.605,
+                "ms": 11.137833
+              }
+            }
+          },
+          "preparation": {
+            "attest": {
+              "cpu_ms": 15.335999999999999,
+              "ms": 15.985959
+            },
+            "capture": {
+              "cpu_ms": 29.962,
+              "ms": 32.48025
+            },
+            "pack": {
+              "cpu_ms": 0.207,
+              "ms": 0.209542
+            },
+            "packet_capture": {
+              "cpu_ms": 7.146,
+              "ms": 8.466292
+            },
+            "packet_prove": {
+              "cpu_ms": 3428.094,
+              "ms": 1368.538083
+            },
+            "prove": {
+              "cpu_ms": 3687.2799999999997,
+              "ms": 1492.348917
+            },
+            "sign": {
+              "cpu_ms": 22.337,
+              "ms": 22.9105
+            }
+          }
+        },
+        {
+          "bytes_per_client": {
+            "aggregate_bridge": 20344,
+            "compact": 6155,
+            "direct": 344,
+            "native_endorsed": 602
+          },
+          "client_groups": {
+            "aggregate_bridge": {
+              "1": {
+                "cpu_ms": 63.18699999999999,
+                "ms": 50.549458
+              },
+              "2": {
+                "cpu_ms": 129.09999999999997,
+                "ms": 52.156084
+              }
+            },
+            "compact": {
+              "1": {
+                "cpu_ms": 21.023,
+                "ms": 21.44725
+              },
+              "2": {
+                "cpu_ms": 41.86399999999999,
+                "ms": 22.051042
+              }
+            },
+            "direct": {
+              "1": {
+                "cpu_ms": 4.584,
+                "ms": 5.627666
+              },
+              "2": {
+                "cpu_ms": 8.783,
+                "ms": 6.261125
+              }
+            },
+            "native_endorsed": {
+              "1": {
+                "cpu_ms": 9.098,
+                "ms": 10.0255
+              },
+              "2": {
+                "cpu_ms": 18.451999999999998,
+                "ms": 11.045041
+              }
+            }
+          },
+          "preparation": {
+            "attest": {
+              "cpu_ms": 15.505999999999998,
+              "ms": 16.195416
+            },
+            "capture": {
+              "cpu_ms": 29.637,
+              "ms": 29.333334
+            },
+            "pack": {
+              "cpu_ms": 0.302,
+              "ms": 0.30725
+            },
+            "packet_capture": {
+              "cpu_ms": 7.149,
+              "ms": 8.465375
+            },
+            "packet_prove": {
+              "cpu_ms": 3411.219,
+              "ms": 1363.041709
+            },
+            "prove": {
+              "cpu_ms": 3596.534,
+              "ms": 1459.328917
+            },
+            "sign": {
+              "cpu_ms": 21.971999999999998,
+              "ms": 22.435459
+            }
+          }
+        },
+        {
+          "bytes_per_client": {
+            "aggregate_bridge": 20344,
+            "compact": 6155,
+            "direct": 344,
+            "native_endorsed": 602
+          },
+          "client_groups": {
+            "aggregate_bridge": {
+              "1": {
+                "cpu_ms": 63.572,
+                "ms": 51.062709
+              },
+              "2": {
+                "cpu_ms": 129.92299999999997,
+                "ms": 52.264459
+              }
+            },
+            "compact": {
+              "1": {
+                "cpu_ms": 20.645,
+                "ms": 21.090416
+              },
+              "2": {
+                "cpu_ms": 42.044,
+                "ms": 21.929583
+              }
+            },
+            "direct": {
+              "1": {
+                "cpu_ms": 4.595,
+                "ms": 5.830041
+              },
+              "2": {
+                "cpu_ms": 8.883,
+                "ms": 6.402791
+              }
+            },
+            "native_endorsed": {
+              "1": {
+                "cpu_ms": 9.530999999999999,
+                "ms": 10.740792
+              },
+              "2": {
+                "cpu_ms": 18.63,
+                "ms": 11.268458
+              }
+            }
+          },
+          "preparation": {
+            "attest": {
+              "cpu_ms": 15.228,
+              "ms": 15.720709
+            },
+            "capture": {
+              "cpu_ms": 29.647,
+              "ms": 31.19925
+            },
+            "pack": {
+              "cpu_ms": 0.288,
+              "ms": 0.289584
+            },
+            "packet_capture": {
+              "cpu_ms": 7.124999999999999,
+              "ms": 8.458917
+            },
+            "packet_prove": {
+              "cpu_ms": 3410.552,
+              "ms": 1364.404667
+            },
+            "prove": {
+              "cpu_ms": 3594.6779999999994,
+              "ms": 1457.904791
+            },
+            "sign": {
+              "cpu_ms": 21.965,
+              "ms": 22.262417
+            }
+          }
+        }
+      ],
+      "view": "21097046802049643077403651656014172895700328596901083322397854987044983303891"
+    },
+    {
+      "archive_root": "11837167666313516424939828507678907952671096469578534090418607661325519147559",
+      "bounds": [
+        16,
+        16
+      ],
+      "fulfilled_pairs": 5,
+      "import_wall_ms": 18192.145542008802,
+      "packet_archive_sha256": "326688f10dd81fc7d5ab6cb7c3cc039b1389c76045a4460ff693f3ef8d0e344e",
+      "packet_events": 13,
+      "payer": "0x9aa566d1e9f14fe498e3cd2a3c4196e6ecd8dc6e",
+      "service_id": "31",
+      "sum_delivery_blocks": 117,
+      "trials": [
+        {
+          "bytes_per_client": {
+            "aggregate_bridge": 24325,
+            "compact": 7925,
+            "direct": 344,
+            "native_endorsed": 602
+          },
+          "client_groups": {
+            "aggregate_bridge": {
+              "1": {
+                "cpu_ms": 77.04599999999999,
+                "ms": 61.720208
+              },
+              "2": {
+                "cpu_ms": 156.12599999999998,
+                "ms": 62.595
+              }
+            },
+            "compact": {
+              "1": {
+                "cpu_ms": 29.851,
+                "ms": 30.039125
+              },
+              "2": {
+                "cpu_ms": 59.56999999999999,
+                "ms": 30.816625
+              }
+            },
+            "direct": {
+              "1": {
+                "cpu_ms": 4.744999999999999,
+                "ms": 6.008666
+              },
+              "2": {
+                "cpu_ms": 9.661999999999999,
+                "ms": 7.484
+              }
+            },
+            "native_endorsed": {
+              "1": {
+                "cpu_ms": 9.538,
+                "ms": 10.976084
+              },
+              "2": {
+                "cpu_ms": 19.711,
+                "ms": 12.145458
+              }
+            }
+          },
+          "preparation": {
+            "attest": {
+              "cpu_ms": 20.535,
+              "ms": 20.678125
+            },
+            "capture": {
+              "cpu_ms": 52.136,
+              "ms": 46.953917
+            },
+            "pack": {
+              "cpu_ms": 0.388,
+              "ms": 0.388834
+            },
+            "packet_capture": {
+              "cpu_ms": 9.126999999999999,
+              "ms": 10.796
+            },
+            "packet_prove": {
+              "cpu_ms": 6691.275999999999,
+              "ms": 2791.129792
+            },
+            "prove": {
+              "cpu_ms": 6786.811,
+              "ms": 2886.655458
+            },
+            "sign": {
+              "cpu_ms": 32.118,
+              "ms": 32.468083
+            }
+          }
+        },
+        {
+          "bytes_per_client": {
+            "aggregate_bridge": 24325,
+            "compact": 7925,
+            "direct": 344,
+            "native_endorsed": 602
+          },
+          "client_groups": {
+            "aggregate_bridge": {
+              "1": {
+                "cpu_ms": 76.215,
+                "ms": 61.031542
+              },
+              "2": {
+                "cpu_ms": 155.46300000000002,
+                "ms": 62.8355
+              }
+            },
+            "compact": {
+              "1": {
+                "cpu_ms": 30.008999999999997,
+                "ms": 30.384458
+              },
+              "2": {
+                "cpu_ms": 60.468999999999994,
+                "ms": 31.11425
+              }
+            },
+            "direct": {
+              "1": {
+                "cpu_ms": 4.684,
+                "ms": 6.1225
+              },
+              "2": {
+                "cpu_ms": 9.297,
+                "ms": 6.583167
+              }
+            },
+            "native_endorsed": {
+              "1": {
+                "cpu_ms": 9.382,
+                "ms": 10.734209
+              },
+              "2": {
+                "cpu_ms": 18.957,
+                "ms": 12.387042
+              }
+            }
+          },
+          "preparation": {
+            "attest": {
+              "cpu_ms": 20.453,
+              "ms": 20.6985
+            },
+            "capture": {
+              "cpu_ms": 50.893,
+              "ms": 47.910666
+            },
+            "pack": {
+              "cpu_ms": 0.453,
+              "ms": 0.454875
+            },
+            "packet_capture": {
+              "cpu_ms": 9.503,
+              "ms": 11.10775
+            },
+            "packet_prove": {
+              "cpu_ms": 6709.62,
+              "ms": 2795.689917
+            },
+            "prove": {
+              "cpu_ms": 6773.702,
+              "ms": 2893.012584
+            },
+            "sign": {
+              "cpu_ms": 30.982999999999997,
+              "ms": 31.274333
+            }
+          }
+        },
+        {
+          "bytes_per_client": {
+            "aggregate_bridge": 24325,
+            "compact": 7925,
+            "direct": 344,
+            "native_endorsed": 602
+          },
+          "client_groups": {
+            "aggregate_bridge": {
+              "1": {
+                "cpu_ms": 76.172,
+                "ms": 61.02175
+              },
+              "2": {
+                "cpu_ms": 156.59699999999998,
+                "ms": 62.647959
+              }
+            },
+            "compact": {
+              "1": {
+                "cpu_ms": 30.023999999999997,
+                "ms": 30.146541
+              },
+              "2": {
+                "cpu_ms": 60.168,
+                "ms": 30.614083
+              }
+            },
+            "direct": {
+              "1": {
+                "cpu_ms": 4.707,
+                "ms": 6.059042
+              },
+              "2": {
+                "cpu_ms": 8.931999999999999,
+                "ms": 6.489
+              }
+            },
+            "native_endorsed": {
+              "1": {
+                "cpu_ms": 9.655999999999999,
+                "ms": 10.888666
+              },
+              "2": {
+                "cpu_ms": 19.052,
+                "ms": 11.472792
+              }
+            }
+          },
+          "preparation": {
+            "attest": {
+              "cpu_ms": 20.410999999999998,
+              "ms": 20.787917
+            },
+            "capture": {
+              "cpu_ms": 52.047,
+              "ms": 50.929709
+            },
+            "pack": {
+              "cpu_ms": 0.433,
+              "ms": 0.434625
+            },
+            "packet_capture": {
+              "cpu_ms": 11.028999999999998,
+              "ms": 12.660291
+            },
+            "packet_prove": {
+              "cpu_ms": 6764.814,
+              "ms": 2834.937208
+            },
+            "prove": {
+              "cpu_ms": 7012.702,
+              "ms": 2968.721
+            },
+            "sign": {
+              "cpu_ms": 31.063999999999997,
+              "ms": 30.870834
+            }
+          }
+        }
+      ],
+      "view": "7498152117200762115050993591701685875301393353645161183587380116989776439983"
+    },
+    {
+      "archive_root": "14976084679519825943485614313742916898194311022440782006434013086887215256444",
+      "bounds": [
+        16,
+        16
+      ],
+      "fulfilled_pairs": 6,
+      "import_wall_ms": 22405.651707900688,
+      "packet_archive_sha256": "bfc1039e8bf780983ab3bccf217f18c063a15c3018ebfece41d68c81f3c5423d",
+      "packet_events": 16,
+      "payer": "0x898268191554169f4bfc8ea2ecb5904ffc279a34",
+      "service_id": "35",
+      "sum_delivery_blocks": 124,
+      "trials": [
+        {
+          "bytes_per_client": {
+            "aggregate_bridge": 24257,
+            "compact": 8805,
+            "direct": 344,
+            "native_endorsed": 602
+          },
+          "client_groups": {
+            "aggregate_bridge": {
+              "1": {
+                "cpu_ms": 76.085,
+                "ms": 60.60125
+              },
+              "2": {
+                "cpu_ms": 154.983,
+                "ms": 62.06575
+              }
+            },
+            "compact": {
+              "1": {
+                "cpu_ms": 33.332,
+                "ms": 33.164583
+              },
+              "2": {
+                "cpu_ms": 67.061,
+                "ms": 33.965917
+              }
+            },
+            "direct": {
+              "1": {
+                "cpu_ms": 4.513,
+                "ms": 5.587
+              },
+              "2": {
+                "cpu_ms": 9.041,
+                "ms": 6.629
+              }
+            },
+            "native_endorsed": {
+              "1": {
+                "cpu_ms": 9.562999999999999,
+                "ms": 10.758375
+              },
+              "2": {
+                "cpu_ms": 19.099,
+                "ms": 11.341458
+              }
+            }
+          },
+          "preparation": {
+            "attest": {
+              "cpu_ms": 22.444,
+              "ms": 22.612
+            },
+            "capture": {
+              "cpu_ms": 55.041999999999994,
+              "ms": 48.589041
+            },
+            "pack": {
+              "cpu_ms": 0.432,
+              "ms": 0.433792
+            },
+            "packet_capture": {
+              "cpu_ms": 10.008999999999999,
+              "ms": 11.376125
+            },
+            "packet_prove": {
+              "cpu_ms": 6390.284000000001,
+              "ms": 2694.636542
+            },
+            "prove": {
+              "cpu_ms": 6931.308999999999,
+              "ms": 2974.748583
+            },
+            "sign": {
+              "cpu_ms": 35.226,
+              "ms": 35.367833
+            }
+          }
+        },
+        {
+          "bytes_per_client": {
+            "aggregate_bridge": 24257,
+            "compact": 8805,
+            "direct": 344,
+            "native_endorsed": 602
+          },
+          "client_groups": {
+            "aggregate_bridge": {
+              "1": {
+                "cpu_ms": 75.27399999999999,
+                "ms": 59.93175
+              },
+              "2": {
+                "cpu_ms": 153.764,
+                "ms": 61.354458
+              }
+            },
+            "compact": {
+              "1": {
+                "cpu_ms": 33.813,
+                "ms": 33.641417
+              },
+              "2": {
+                "cpu_ms": 67.29399999999998,
+                "ms": 33.99225
+              }
+            },
+            "direct": {
+              "1": {
+                "cpu_ms": 4.538,
+                "ms": 5.844709
+              },
+              "2": {
+                "cpu_ms": 8.776,
+                "ms": 6.2905
+              }
+            },
+            "native_endorsed": {
+              "1": {
+                "cpu_ms": 9.209,
+                "ms": 10.153291
+              },
+              "2": {
+                "cpu_ms": 18.554,
+                "ms": 11.0575
+              }
+            }
+          },
+          "preparation": {
+            "attest": {
+              "cpu_ms": 22.528999999999996,
+              "ms": 22.798375
+            },
+            "capture": {
+              "cpu_ms": 54.979,
+              "ms": 48.692666
+            },
+            "pack": {
+              "cpu_ms": 0.557,
+              "ms": 0.561208
+            },
+            "packet_capture": {
+              "cpu_ms": 9.700000000000001,
+              "ms": 10.961458
+            },
+            "packet_prove": {
+              "cpu_ms": 6344.768,
+              "ms": 2678.544375
+            },
+            "prove": {
+              "cpu_ms": 6662.052,
+              "ms": 2842.041041
+            },
+            "sign": {
+              "cpu_ms": 34.952,
+              "ms": 34.816333
+            }
+          }
+        },
+        {
+          "bytes_per_client": {
+            "aggregate_bridge": 24257,
+            "compact": 8805,
+            "direct": 344,
+            "native_endorsed": 602
+          },
+          "client_groups": {
+            "aggregate_bridge": {
+              "1": {
+                "cpu_ms": 75.449,
+                "ms": 59.830791
+              },
+              "2": {
+                "cpu_ms": 154.15800000000002,
+                "ms": 61.603291
+              }
+            },
+            "compact": {
+              "1": {
+                "cpu_ms": 33.284,
+                "ms": 33.297292
+              },
+              "2": {
+                "cpu_ms": 67.405,
+                "ms": 33.907167
+              }
+            },
+            "direct": {
+              "1": {
+                "cpu_ms": 4.467,
+                "ms": 5.451125
+              },
+              "2": {
+                "cpu_ms": 8.979,
+                "ms": 6.631541
+              }
+            },
+            "native_endorsed": {
+              "1": {
+                "cpu_ms": 9.131,
+                "ms": 10.00025
+              },
+              "2": {
+                "cpu_ms": 18.738999999999997,
+                "ms": 11.181875
+              }
+            }
+          },
+          "preparation": {
+            "attest": {
+              "cpu_ms": 22.496000000000002,
+              "ms": 22.42175
+            },
+            "capture": {
+              "cpu_ms": 54.55599999999999,
+              "ms": 57.953542
+            },
+            "pack": {
+              "cpu_ms": 0.54,
+              "ms": 0.545458
+            },
+            "packet_capture": {
+              "cpu_ms": 9.82,
+              "ms": 11.43325
+            },
+            "packet_prove": {
+              "cpu_ms": 6429.022,
+              "ms": 2745.106166
+            },
+            "prove": {
+              "cpu_ms": 6699.568,
+              "ms": 2859.19175
+            },
+            "sign": {
+              "cpu_ms": 34.751999999999995,
+              "ms": 34.729875
+            }
+          }
+        }
+      ],
+      "view": "14516173246844605021738423701766784773088953476456105875500444489732119091548"
+    },
+    {
+      "archive_root": "2249144779240655292775048126697589325579600573522445224609432750061114817079",
+      "bounds": [
+        16,
+        16
+      ],
+      "fulfilled_pairs": 5,
+      "import_wall_ms": 18547.536291880533,
+      "packet_archive_sha256": "1f9c9387edfd87a9fe0f4d2a971c3d36dd2ca5bba84c476624f7bbab8fc5a2c5",
+      "packet_events": 13,
+      "payer": "0xe72625771218ae5118efe21f683899f166bd976a",
+      "service_id": "42",
+      "sum_delivery_blocks": 135,
+      "trials": [
+        {
+          "bytes_per_client": {
+            "aggregate_bridge": 24336,
+            "compact": 7923,
+            "direct": 344,
+            "native_endorsed": 602
+          },
+          "client_groups": {
+            "aggregate_bridge": {
+              "1": {
+                "cpu_ms": 75.894,
+                "ms": 61.022
+              },
+              "2": {
+                "cpu_ms": 153.81400000000002,
+                "ms": 61.896125
+              }
+            },
+            "compact": {
+              "1": {
+                "cpu_ms": 29.616999999999997,
+                "ms": 29.683083
+              },
+              "2": {
+                "cpu_ms": 58.958999999999996,
+                "ms": 30.290416
+              }
+            },
+            "direct": {
+              "1": {
+                "cpu_ms": 5.013,
+                "ms": 6.289083
+              },
+              "2": {
+                "cpu_ms": 9.251999999999999,
+                "ms": 6.643625
+              }
+            },
+            "native_endorsed": {
+              "1": {
+                "cpu_ms": 9.666999999999998,
+                "ms": 10.786125
+              },
+              "2": {
+                "cpu_ms": 18.729999999999997,
+                "ms": 11.241
+              }
+            }
+          },
+          "preparation": {
+            "attest": {
+              "cpu_ms": 20.337,
+              "ms": 20.629959
+            },
+            "capture": {
+              "cpu_ms": 50.31,
+              "ms": 45.234459
+            },
+            "pack": {
+              "cpu_ms": 0.374,
+              "ms": 0.374708
+            },
+            "packet_capture": {
+              "cpu_ms": 9.278,
+              "ms": 10.665958
+            },
+            "packet_prove": {
+              "cpu_ms": 6508.924999999999,
+              "ms": 2733.276458
+            },
+            "prove": {
+              "cpu_ms": 6717.548,
+              "ms": 2856.637667
+            },
+            "sign": {
+              "cpu_ms": 30.613,
+              "ms": 30.577792
+            }
+          }
+        },
+        {
+          "bytes_per_client": {
+            "aggregate_bridge": 24336,
+            "compact": 7923,
+            "direct": 344,
+            "native_endorsed": 602
+          },
+          "client_groups": {
+            "aggregate_bridge": {
+              "1": {
+                "cpu_ms": 75.397,
+                "ms": 60.012417
+              },
+              "2": {
+                "cpu_ms": 153.194,
+                "ms": 61.202041
+              }
+            },
+            "compact": {
+              "1": {
+                "cpu_ms": 29.525,
+                "ms": 29.324958
+              },
+              "2": {
+                "cpu_ms": 58.765,
+                "ms": 29.688583
+              }
+            },
+            "direct": {
+              "1": {
+                "cpu_ms": 4.352,
+                "ms": 5.53275
+              },
+              "2": {
+                "cpu_ms": 8.818999999999999,
+                "ms": 6.309
+              }
+            },
+            "native_endorsed": {
+              "1": {
+                "cpu_ms": 9.235,
+                "ms": 10.160958
+              },
+              "2": {
+                "cpu_ms": 18.659,
+                "ms": 12.234042
+              }
+            }
+          },
+          "preparation": {
+            "attest": {
+              "cpu_ms": 20.36,
+              "ms": 20.2665
+            },
+            "capture": {
+              "cpu_ms": 50.837,
+              "ms": 46.983333
+            },
+            "pack": {
+              "cpu_ms": 0.464,
+              "ms": 0.466041
+            },
+            "packet_capture": {
+              "cpu_ms": 9.138,
+              "ms": 10.367833
+            },
+            "packet_prove": {
+              "cpu_ms": 6461.988,
+              "ms": 2723.325916
+            },
+            "prove": {
+              "cpu_ms": 6625.714999999999,
+              "ms": 2835.533916
+            },
+            "sign": {
+              "cpu_ms": 30.771,
+              "ms": 30.66375
+            }
+          }
+        },
+        {
+          "bytes_per_client": {
+            "aggregate_bridge": 24336,
+            "compact": 7923,
+            "direct": 344,
+            "native_endorsed": 602
+          },
+          "client_groups": {
+            "aggregate_bridge": {
+              "1": {
+                "cpu_ms": 75.158,
+                "ms": 60.000917
+              },
+              "2": {
+                "cpu_ms": 153.63799999999998,
+                "ms": 61.296417
+              }
+            },
+            "compact": {
+              "1": {
+                "cpu_ms": 29.583,
+                "ms": 29.414542
+              },
+              "2": {
+                "cpu_ms": 58.91499999999999,
+                "ms": 29.989458
+              }
+            },
+            "direct": {
+              "1": {
+                "cpu_ms": 4.436,
+                "ms": 5.415791
+              },
+              "2": {
+                "cpu_ms": 8.957,
+                "ms": 6.385667
+              }
+            },
+            "native_endorsed": {
+              "1": {
+                "cpu_ms": 9.129,
+                "ms": 10.064708
+              },
+              "2": {
+                "cpu_ms": 18.55,
+                "ms": 11.230667
+              }
+            }
+          },
+          "preparation": {
+            "attest": {
+              "cpu_ms": 20.334,
+              "ms": 20.597542
+            },
+            "capture": {
+              "cpu_ms": 50.285,
+              "ms": 45.452792
+            },
+            "pack": {
+              "cpu_ms": 0.449,
+              "ms": 0.4545
+            },
+            "packet_capture": {
+              "cpu_ms": 9.191999999999998,
+              "ms": 10.911833
+            },
+            "packet_prove": {
+              "cpu_ms": 6340.102,
+              "ms": 2673.918959
+            },
+            "prove": {
+              "cpu_ms": 6690.355,
+              "ms": 2846.683542
+            },
+            "sign": {
+              "cpu_ms": 30.639999999999997,
+              "ms": 30.397083
+            }
+          }
+        }
+      ],
+      "view": "7498152117200762115050993591701685875301393353645161183587380116989776439983"
+    },
+    {
+      "archive_root": "15967151832816158686164770841118382393663911332758513257093592843034025621007",
+      "bounds": [
+        16,
+        16
+      ],
+      "fulfilled_pairs": 6,
+      "import_wall_ms": 23912.67329105176,
+      "packet_archive_sha256": "cbf11aa6da7fef9b5a5d547513bd64f9e81026a33d932ec3c8e604387c3ad1fb",
+      "packet_events": 16,
+      "payer": "0x28c51c6c3792502cc23722fbbc48034e1dfc97e6",
+      "service_id": "48",
+      "sum_delivery_blocks": 172,
+      "trials": [
+        {
+          "bytes_per_client": {
+            "aggregate_bridge": 24259,
+            "compact": 8807,
+            "direct": 344,
+            "native_endorsed": 602
+          },
+          "client_groups": {
+            "aggregate_bridge": {
+              "1": {
+                "cpu_ms": 74.955,
+                "ms": 59.641458
+              },
+              "2": {
+                "cpu_ms": 152.70600000000002,
+                "ms": 61.645167
+              }
+            },
+            "compact": {
+              "1": {
+                "cpu_ms": 33.413,
+                "ms": 33.4615
+              },
+              "2": {
+                "cpu_ms": 66.669,
+                "ms": 33.92125
+              }
+            },
+            "direct": {
+              "1": {
+                "cpu_ms": 4.643,
+                "ms": 5.839917
+              },
+              "2": {
+                "cpu_ms": 8.902000000000001,
+                "ms": 6.24925
+              }
+            },
+            "native_endorsed": {
+              "1": {
+                "cpu_ms": 9.073999999999998,
+                "ms": 10.037
+              },
+              "2": {
+                "cpu_ms": 18.614,
+                "ms": 11.141375
+              }
+            }
+          },
+          "preparation": {
+            "attest": {
+              "cpu_ms": 22.473,
+              "ms": 22.391
+            },
+            "capture": {
+              "cpu_ms": 53.919999999999995,
+              "ms": 48.953333
+            },
+            "pack": {
+              "cpu_ms": 0.39,
+              "ms": 0.392
+            },
+            "packet_capture": {
+              "cpu_ms": 9.757,
+              "ms": 11.040583
+            },
+            "packet_prove": {
+              "cpu_ms": 6412.499000000001,
+              "ms": 2698.226417
+            },
+            "prove": {
+              "cpu_ms": 6620.576,
+              "ms": 2823.1215
+            },
+            "sign": {
+              "cpu_ms": 34.535999999999994,
+              "ms": 34.427208
+            }
+          }
+        },
+        {
+          "bytes_per_client": {
+            "aggregate_bridge": 24259,
+            "compact": 8807,
+            "direct": 344,
+            "native_endorsed": 602
+          },
+          "client_groups": {
+            "aggregate_bridge": {
+              "1": {
+                "cpu_ms": 75.34,
+                "ms": 59.971334
+              },
+              "2": {
+                "cpu_ms": 153.197,
+                "ms": 61.394375
+              }
+            },
+            "compact": {
+              "1": {
+                "cpu_ms": 33.62899999999999,
+                "ms": 33.644958
+              },
+              "2": {
+                "cpu_ms": 67.749,
+                "ms": 34.2335
+              }
+            },
+            "direct": {
+              "1": {
+                "cpu_ms": 4.489,
+                "ms": 5.4665
+              },
+              "2": {
+                "cpu_ms": 9.006,
+                "ms": 6.399
+              }
+            },
+            "native_endorsed": {
+              "1": {
+                "cpu_ms": 9.023,
+                "ms": 9.808833
+              },
+              "2": {
+                "cpu_ms": 18.725,
+                "ms": 11.412292
+              }
+            }
+          },
+          "preparation": {
+            "attest": {
+              "cpu_ms": 22.612000000000002,
+              "ms": 22.501667
+            },
+            "capture": {
+              "cpu_ms": 54.467,
+              "ms": 50.993875
+            },
+            "pack": {
+              "cpu_ms": 0.559,
+              "ms": 0.560667
+            },
+            "packet_capture": {
+              "cpu_ms": 9.516,
+              "ms": 10.796584
+            },
+            "packet_prove": {
+              "cpu_ms": 6377.208,
+              "ms": 2688.507459
+            },
+            "prove": {
+              "cpu_ms": 6635.149,
+              "ms": 2833.902708
+            },
+            "sign": {
+              "cpu_ms": 34.75599999999999,
+              "ms": 34.568792
+            }
+          }
+        },
+        {
+          "bytes_per_client": {
+            "aggregate_bridge": 24259,
+            "compact": 8807,
+            "direct": 344,
+            "native_endorsed": 602
+          },
+          "client_groups": {
+            "aggregate_bridge": {
+              "1": {
+                "cpu_ms": 76.32,
+                "ms": 61.189791
+              },
+              "2": {
+                "cpu_ms": 155.349,
+                "ms": 63.277667
+              }
+            },
+            "compact": {
+              "1": {
+                "cpu_ms": 34.724,
+                "ms": 35.238083
+              },
+              "2": {
+                "cpu_ms": 69.589,
+                "ms": 35.586667
+              }
+            },
+            "direct": {
+              "1": {
+                "cpu_ms": 4.816,
+                "ms": 6.148708
+              },
+              "2": {
+                "cpu_ms": 9.280999999999999,
+                "ms": 6.816708
+              }
+            },
+            "native_endorsed": {
+              "1": {
+                "cpu_ms": 9.882,
+                "ms": 11.274042
+              },
+              "2": {
+                "cpu_ms": 19.372,
+                "ms": 11.660166
+              }
+            }
+          },
+          "preparation": {
+            "attest": {
+              "cpu_ms": 24.009,
+              "ms": 23.972959
+            },
+            "capture": {
+              "cpu_ms": 55.54,
+              "ms": 59.271958
+            },
+            "pack": {
+              "cpu_ms": 0.533,
+              "ms": 0.534708
+            },
+            "packet_capture": {
+              "cpu_ms": 9.776,
+              "ms": 10.960417
+            },
+            "packet_prove": {
+              "cpu_ms": 6533.5599999999995,
+              "ms": 2736.826583
+            },
+            "prove": {
+              "cpu_ms": 6660.655000000001,
+              "ms": 2834.675292
+            },
+            "sign": {
+              "cpu_ms": 35.532,
+              "ms": 35.679167
+            }
+          }
+        }
+      ],
+      "view": "14516173246844605021738423701766784773088953476456105875500444489732119091548"
+    },
+    {
+      "archive_root": "2677136390411422179648614159356136914356989826488085669219067617321484922150",
+      "bounds": [
+        32,
+        32
+      ],
+      "fulfilled_pairs": 9,
+      "import_wall_ms": 36725.19249981269,
+      "packet_archive_sha256": "040f42237034ecc350c76a7404f10ad1dd37dd0be6d6c2c549b9d9a9daff8b73",
+      "packet_events": 25,
+      "payer": "0x63a3bfbd201d1074d33d00e21d84ff59bcba07a0",
+      "service_id": "52",
+      "sum_delivery_blocks": 232,
+      "trials": [
+        {
+          "bytes_per_client": {
+            "aggregate_bridge": 28234,
+            "compact": 11446,
+            "direct": 344,
+            "native_endorsed": 602
+          },
+          "client_groups": {
+            "aggregate_bridge": {
+              "1": {
+                "cpu_ms": 87.07999999999998,
+                "ms": 68.83925
+              },
+              "2": {
+                "cpu_ms": 177.63199999999998,
+                "ms": 70.93925
+              }
+            },
+            "compact": {
+              "1": {
+                "cpu_ms": 46.665,
+                "ms": 45.8845
+              },
+              "2": {
+                "cpu_ms": 93.61099999999999,
+                "ms": 46.258833
+              }
+            },
+            "direct": {
+              "1": {
+                "cpu_ms": 4.545,
+                "ms": 6.044334
+              },
+              "2": {
+                "cpu_ms": 8.776,
+                "ms": 6.454541
+              }
+            },
+            "native_endorsed": {
+              "1": {
+                "cpu_ms": 9.376000000000001,
+                "ms": 10.48
+              },
+              "2": {
+                "cpu_ms": 18.663,
+                "ms": 12.018292
+              }
+            }
+          },
+          "preparation": {
+            "attest": {
+              "cpu_ms": 30.255,
+              "ms": 29.750083
+            },
+            "capture": {
+              "cpu_ms": 94.58699999999999,
+              "ms": 79.661
+            },
+            "pack": {
+              "cpu_ms": 0.685,
+              "ms": 0.687167
+            },
+            "packet_capture": {
+              "cpu_ms": 13.223,
+              "ms": 14.801875
+            },
+            "packet_prove": {
+              "cpu_ms": 13143.397,
+              "ms": 5655.0165
+            },
+            "prove": {
+              "cpu_ms": 14004.589,
+              "ms": 5974.42425
+            },
+            "sign": {
+              "cpu_ms": 49.094,
+              "ms": 48.659041
+            }
+          }
+        },
+        {
+          "bytes_per_client": {
+            "aggregate_bridge": 28234,
+            "compact": 11446,
+            "direct": 344,
+            "native_endorsed": 602
+          },
+          "client_groups": {
+            "aggregate_bridge": {
+              "1": {
+                "cpu_ms": 87.598,
+                "ms": 69.400084
+              },
+              "2": {
+                "cpu_ms": 177.47899999999998,
+                "ms": 70.535667
+              }
+            },
+            "compact": {
+              "1": {
+                "cpu_ms": 46.709999999999994,
+                "ms": 45.99425
+              },
+              "2": {
+                "cpu_ms": 94.757,
+                "ms": 47.417459
+              }
+            },
+            "direct": {
+              "1": {
+                "cpu_ms": 4.46,
+                "ms": 5.43
+              },
+              "2": {
+                "cpu_ms": 8.838999999999999,
+                "ms": 6.337958
+              }
+            },
+            "native_endorsed": {
+              "1": {
+                "cpu_ms": 9.181999999999999,
+                "ms": 10.318209
+              },
+              "2": {
+                "cpu_ms": 18.83,
+                "ms": 11.336709
+              }
+            }
+          },
+          "preparation": {
+            "attest": {
+              "cpu_ms": 31.165999999999997,
+              "ms": 30.495417
+            },
+            "capture": {
+              "cpu_ms": 92.044,
+              "ms": 105.64225
+            },
+            "pack": {
+              "cpu_ms": 0.82,
+              "ms": 0.820625
+            },
+            "packet_capture": {
+              "cpu_ms": 12.936,
+              "ms": 14.175417
+            },
+            "packet_prove": {
+              "cpu_ms": 12517.389,
+              "ms": 5392.014625
+            },
+            "prove": {
+              "cpu_ms": 12860.975,
+              "ms": 5568.620209
+            },
+            "sign": {
+              "cpu_ms": 48.519,
+              "ms": 48.042458
+            }
+          }
+        },
+        {
+          "bytes_per_client": {
+            "aggregate_bridge": 28234,
+            "compact": 11446,
+            "direct": 344,
+            "native_endorsed": 602
+          },
+          "client_groups": {
+            "aggregate_bridge": {
+              "1": {
+                "cpu_ms": 87.14499999999998,
+                "ms": 69.07375
+              },
+              "2": {
+                "cpu_ms": 176.902,
+                "ms": 70.188917
+              }
+            },
+            "compact": {
+              "1": {
+                "cpu_ms": 46.974999999999994,
+                "ms": 46.26525
+              },
+              "2": {
+                "cpu_ms": 93.631,
+                "ms": 46.497375
+              }
+            },
+            "direct": {
+              "1": {
+                "cpu_ms": 4.458,
+                "ms": 5.459292
+              },
+              "2": {
+                "cpu_ms": 8.575,
+                "ms": 6.107292
+              }
+            },
+            "native_endorsed": {
+              "1": {
+                "cpu_ms": 9.297999999999998,
+                "ms": 10.545041
+              },
+              "2": {
+                "cpu_ms": 18.576999999999998,
+                "ms": 12.464875
+              }
+            }
+          },
+          "preparation": {
+            "attest": {
+              "cpu_ms": 30.7,
+              "ms": 30.341
+            },
+            "capture": {
+              "cpu_ms": 91.945,
+              "ms": 81.660792
+            },
+            "pack": {
+              "cpu_ms": 0.759,
+              "ms": 0.759625
+            },
+            "packet_capture": {
+              "cpu_ms": 12.762999999999998,
+              "ms": 14.050167
+            },
+            "packet_prove": {
+              "cpu_ms": 12525.968,
+              "ms": 5419.760833
+            },
+            "prove": {
+              "cpu_ms": 12875.529,
+              "ms": 5583.274041
+            },
+            "sign": {
+              "cpu_ms": 47.853,
+              "ms": 46.994417
+            }
+          }
+        }
+      ],
+      "view": "3757188479836370913720453377966296540975646169663148931042266610132054719346"
+    }
+  ],
+  "native_ledger_wall_ms": {
+    "1": {
+      "median": 27.541375,
+      "min": 27.294667,
+      "max": 27.907583
+    },
+    "2": {
+      "median": 28.646833,
+      "min": 28.341958,
+      "max": 29.174208
+    }
+  },
+  "paired_wins_vs_compact": {
+    "direct": {
+      "prepared_one_ms": 7,
+      "one_wall_ms": 7,
+      "two_wall_ms": 7,
+      "one_cpu_ms": 7,
+      "two_cpu_ms": 7,
+      "bytes_each": 7
+    },
+    "aggregate_bridge": {
+      "prepared_one_ms": 0,
+      "one_wall_ms": 0,
+      "two_wall_ms": 0,
+      "one_cpu_ms": 0,
+      "two_cpu_ms": 0,
+      "bytes_each": 0
+    },
+    "native_endorsed": {
+      "prepared_one_ms": 7,
+      "one_wall_ms": 0,
+      "two_wall_ms": 0,
+      "one_cpu_ms": 0,
+      "two_cpu_ms": 0,
+      "bytes_each": 7
+    }
+  },
+  "wall_ms_including_lab_import": {
+    "direct": {
+      "one": {
+        "median": 18584.198832880535,
+        "min": 9974.45887587585,
+        "max": 36779.48558281269
+      },
+      "two": {
+        "median": 18584.975082880534,
+        "min": 9975.080667875849,
+        "max": 36780.39354081269
+      }
+    },
+    "compact": {
+      "one": {
+        "median": 18622.85812588053,
+        "min": 9998.65608387585,
+        "max": 36853.87816681269
+      },
+      "two": {
+        "median": 18623.43587488053,
+        "min": 9999.49525087585,
+        "max": 36854.11029181269
+      }
+    },
+    "aggregate_bridge": {
+      "one": {
+        "median": 21499.673542880533,
+        "min": 11486.24358387585,
+        "max": 42468.85504281269
+      },
+      "two": {
+        "median": 21500.969042880533,
+        "min": 11487.44533387585,
+        "max": 42469.990625812694
+      }
+    },
+    "native_endorsed": {
+      "one": {
+        "median": 21311.657498880533,
+        "min": 11345.40191887585,
+        "max": 42199.88954081269
+      },
+      "two": {
+        "median": 21313.730582880533,
+        "min": 11345.92958487585,
+        "max": 42201.80937481269
+      }
+    }
+  }
+}

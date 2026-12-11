@@ -1,0 +1,9 @@
+{
+  "timing": "offline after collection, sequential processes, four Rayon threads",
+  "client_repetitions": 15,
+  "source_proofs_per_workflow": 1,
+  "cases": 12,
+  "cross_workflow_distributions_not_timing_replicates": true,
+  "proving_parameter_format": "digest-pinned uncompressed; received certificates checked",
+  "binary_sha256": "cdf306014fa4fa067f81fe0109c991dff05cdc48e9c24b366f6c37d908bd473e"
+}

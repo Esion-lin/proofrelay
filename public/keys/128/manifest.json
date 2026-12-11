@@ -1,0 +1,15 @@
+{
+  "version": "ProofRelay/v25/attested-bridge",
+  "bounds": {
+    "events": 128,
+    "program": 64
+  },
+  "local_key": "4f3debcd73f511b0e2e8e05b9ec6d69958ad2aef08c11ec69c252029271eeb0c",
+  "source_shape": "0a36e630867fbf9b50ec1a267b7c31cd231fb5d89aaf3bf00ef9ca5547c9bf3b",
+  "pk_sha256": "3f1727ec12e9e6be3d4d259a5d487bbf73952aa16b5084e57087c182af4805ae",
+  "vk_sha256": "b0540d384d877ca015228919dd2c6fb1c2883ae2f8cf8ab5bf9ce69f5ee44f43",
+  "srs_sha256": "11492d49d794a9eb21b89593958f8b43c13f48e47229bb9dc3a70423358f0346",
+  "aggregate_vk_sha256": "1a29d12f90cdedf31801b925d8a6220be5088c546827fdbe74fb407e6437227f",
+  "constraints": 1886855,
+  "public_inputs": 51
+}

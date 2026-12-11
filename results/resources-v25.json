@@ -1,0 +1,25 @@
+{
+  "status": "pass",
+  "probes": [
+    {
+      "exit_code": 0,
+      "maxrss_bytes": 2190475264,
+      "stdout": "{\"agent_private_witnesses_read\":false,\"aggregate_bytes\":21988,\"aggregate_ms\":44.399792,\"capacity\":32,\"events\":22,\"key_load_ms\":403.754584,\"local_proofs_reissued\":false,\"proof_before_record_signature\":true,\"source_proof_bytes\":128,\"source_prove_ms\":3144.264417,\"status\":\"pass\",\"synthesis_and_record_views_ms\":399.81512499999997,\"total_prove_ms\":4026.258125}\n",
+      "stderr": "",
+      "tasks": 8,
+      "capacity": 32,
+      "events": 22,
+      "metric": "Darwin child peak RSS; not minimum required RAM"
+    },
+    {
+      "exit_code": 0,
+      "maxrss_bytes": 10936483840,
+      "stdout": "{\"agent_private_witnesses_read\":false,\"aggregate_bytes\":33700,\"aggregate_ms\":318.714542,\"capacity\":256,\"events\":190,\"key_load_ms\":4835.871375,\"local_proofs_reissued\":false,\"proof_before_record_signature\":true,\"source_proof_bytes\":128,\"source_prove_ms\":41053.112708,\"status\":\"pass\",\"synthesis_and_record_views_ms\":3505.086791,\"total_prove_ms\":50000.42}\n",
+      "stderr": "",
+      "tasks": 64,
+      "capacity": 256,
+      "events": 190,
+      "metric": "Darwin child peak RSS; not minimum required RAM"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "profile": "Darwin child RSS, sampled 100 ms, wait4 high water bytes",
+  "rss_guard_bytes": 19327352832,
+  "wall_guard_per_stage_s": 150,
+  "threads": 4,
+  "rows": [
+    {
+      "stage": "bridge-512-setup",
+      "exit": 0,
+      "outcome": "pass",
+      "elapsed_s": 102.321788333,
+      "peak_rss_bytes": 13491044352,
+      "user_s": 215.479029,
+      "sys_s": 16.470484,
+      "result": {
+        "aggregate_srs_bytes": 196612,
+        "capacity": 512,
+        "constraints": 7071332,
+        "pairings_in_source_circuit": false,
+        "program_capacity": 128,
+        "public_inputs": 51,
+        "setup_total_ms": 101929.87745799999,
+        "single_party_research_setup": true,
+        "source_pk_bytes": 2746655152,
+        "source_vk_bytes": 1896,
+        "status": "pass",
+        "synthesis_ms": 15608.069792
+      }
+    },
+    {
+      "stage": "bridge-512-prove",
+      "exit": 0,
+      "outcome": "pass",
+      "elapsed_s": 71.88593816599999,
+      "peak_rss_bytes": 13517127680,
+      "user_s": 122.395045,
+      "sys_s": 15.687347,
+      "result": {
+        "agent_private_witnesses_read": false,
+        "aggregate_bytes": 37604,
+        "aggregate_ms": 561.751083,
+        "capacity": 512,
+        "events": 190,
+        "key_load_ms": 6180.19025,
+        "local_proofs_reissued": false,
+        "proof_before_record_signature": true,
+        "source_proof_bytes": 128,
+        "source_prove_ms": 58121.5855,
+        "status": "pass",
+        "synthesis_and_record_views_ms": 5590.557667,
+        "total_prove_ms": 70930.289792
+      }
+    },
+    {
+      "stage": "bridge-512-capture",
+      "exit": 0,
+      "outcome": "pass",
+      "elapsed_s": 0.837728458000015,
+      "peak_rss_bytes": 62324736,
+      "user_s": 1.052389,
+      "sys_s": 0.01622,
+      "result": {
+        "local_equations_checked": false,
+        "record_bytes": 4077,
+        "record_ms": 779.226583,
+        "source_execution_checked": false,
+        "status": "pass",
+        "trusted_randomness_or_chronology": false
+      }
+    },
+    {
+      "stage": "bridge-512-verify",
+      "exit": 0,
+      "outcome": "pass",
+      "elapsed_s": 0.10718562499999962,
+      "peak_rss_bytes": 6242304,
+      "user_s": 0.130455,
+      "sys_s": 0.002472,
+      "result": {
+        "agent_private_witnesses_read": false,
+        "aggregate_verify_ms": 49.529375,
+        "archive_root": "17233329584545508391536089053602228731749431476520160173081062427328233499127",
+        "certificate_bytes": 43816,
+        "certified_view_root": "8793445304534809195652176522450520518903286896623948877041635375206612946610",
+        "events": 190,
+        "pairings_in_source_circuit": false,
+        "private_computation_authorized": true,
+        "record_ms": 4.124375,
+        "source_execution_certified": true,
+        "source_or_packet_archive_read": false,
+        "source_verify_ms": 3.284875,
+        "status": "pass",
+        "total_verify_ms": 101.16066599999999
+      }
+    }
+  ],
+  "executables": {
+    "bridge-envelope": "cdf306014fa4fa067f81fe0109c991dff05cdc48e9c24b366f6c37d908bd473e",
+    "proofrelay-view-seal": "8e00c5bb9f52d4e62a7a63572cd421848b4da6fa84f9cee954179c128dc1cfae"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "change-account": {
+    "individual": false,
+    "grouped": false,
+    "replay": false,
+    "fused": false,
+    "honest-issue": false,
+    "original-verdict-new-claim": false,
+    "wrong-bytes-original-pin": false
+  },
+  "swap-receipts": {
+    "individual": false,
+    "grouped": false,
+    "replay": false,
+    "fused": false,
+    "honest-issue": false,
+    "original-verdict-new-claim": false,
+    "wrong-bytes-original-pin": false
+  },
+  "swap-updates": {
+    "individual": false,
+    "grouped": false,
+    "replay": false,
+    "fused": false,
+    "honest-issue": false,
+    "original-verdict-new-claim": false,
+    "wrong-bytes-original-pin": false
+  },
+  "reorder-rows": {
+    "individual": false,
+    "grouped": false,
+    "replay": false,
+    "fused": false,
+    "honest-issue": false,
+    "original-verdict-new-claim": false,
+    "wrong-bytes-original-pin": false
+  },
+  "truncate": {
+    "individual": false,
+    "grouped": false,
+    "replay": false,
+    "fused": false,
+    "honest-issue": false,
+    "original-verdict-new-claim": false,
+    "wrong-bytes-original-pin": false
+  },
+  "wrong-initial": {
+    "individual": false,
+    "grouped": false,
+    "replay": false,
+    "fused": false,
+    "honest-issue": false,
+    "original-verdict-new-claim": false,
+    "wrong-bytes-original-pin": false
+  },
+  "invalid-group": {
+    "individual": false,
+    "grouped": false,
+    "replay": false,
+    "fused": false,
+    "honest-issue": false,
+    "original-verdict-new-claim": false,
+    "wrong-bytes-original-pin": false
+  }
+}

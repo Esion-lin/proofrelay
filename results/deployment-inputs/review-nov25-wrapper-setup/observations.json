@@ -1,0 +1,70 @@
+{
+  "profile": "Darwin child RSS, sampled 100 ms, wait4 high water bytes",
+  "rss_guard_bytes": 12884901888,
+  "wall_guard_per_stage_s": 120,
+  "threads": 4,
+  "rows": [
+    {
+      "stage": "batch-export",
+      "exit": 0,
+      "outcome": "pass",
+      "elapsed_s": 0.647548875,
+      "peak_rss_bytes": 692699136,
+      "user_s": 0.5316179999999999,
+      "sys_s": 0.059095999999999996,
+      "result": {
+        "constraints": 190695,
+        "events": 22,
+        "local_proofs_reissued": false,
+        "private_agent_witnesses_read": false,
+        "publics": 22,
+        "root": "12099832290739962858616794394175928252345192841696348605098836379354218561364",
+        "status": "pass",
+        "witnesses": 179938
+      }
+    },
+    {
+      "stage": "batch-setup",
+      "exit": -9,
+      "outcome": "wall-guard",
+      "elapsed_s": 120.829831,
+      "peak_rss_bytes": 11365810176,
+      "user_s": 192.30466,
+      "sys_s": 53.850984,
+      "result": null
+    },
+    {
+      "stage": "exact-export",
+      "exit": 0,
+      "outcome": "pass",
+      "elapsed_s": 0.63219220900001,
+      "peak_rss_bytes": 688046080,
+      "user_s": 0.516215,
+      "sys_s": 0.052131,
+      "result": {
+        "constraints": 190695,
+        "events": 22,
+        "local_proofs_reissued": false,
+        "private_agent_witnesses_read": false,
+        "publics": 22,
+        "root": "12099832290739962858616794394175928252345192841696348605098836379354218561364",
+        "status": "pass",
+        "witnesses": 179938
+      }
+    },
+    {
+      "stage": "exact-setup",
+      "exit": -9,
+      "outcome": "rss-guard",
+      "elapsed_s": 44.733442499999995,
+      "peak_rss_bytes": 13562920960,
+      "user_s": 56.776498,
+      "sys_s": 1.172312,
+      "result": null
+    }
+  ],
+  "executables": {
+    "bridge-envelope": "cdf306014fa4fa067f81fe0109c991dff05cdc48e9c24b366f6c37d908bd473e",
+    "proofrelay-view-seal": "8e00c5bb9f52d4e62a7a63572cd421848b4da6fa84f9cee954179c128dc1cfae"
+  }
+}

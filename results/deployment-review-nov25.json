@@ -1,0 +1,401 @@
+{
+  "cost_protocol": "Same 190, 190 and 191 event archives, one cold preparation per method, six whole-process checks per method and workflow. CPU is user+system from wait4. Warm approved keys/codec installation, network and common recording excluded. Compact incremental preparation set to zero.",
+  "cost_cases": [
+    "tasks-64-balanced-rep-0",
+    "tasks-64-ladder-rep-1",
+    "tasks-64-balanced-rep-2"
+  ],
+  "per_workflow_uncached_checks_to_break_even": {
+    "cpu_process_ms": {
+      "aggregate": [
+        1014,
+        944,
+        934
+      ],
+      "compact": [
+        486,
+        450,
+        447
+      ]
+    },
+    "elapsed_process_ms": {
+      "aggregate": [
+        488,
+        439,
+        438
+      ],
+      "compact": [
+        213,
+        193,
+        192
+      ]
+    }
+  },
+  "matched_roles": {
+    "archives": 12,
+    "largest": 3,
+    "full_issue_ms": 282.120042,
+    "full_client_ms": 2.939104,
+    "full_verdict_bytes": 308,
+    "native_issue_ms": 176.087542,
+    "native_client_ms": 7.8130619999999995,
+    "native_client_bytes": 566,
+    "independent_audit_ms": 529.197
+  },
+  "finqa": [
+    {
+      "topology": "balanced",
+      "events": 22,
+      "ids": [
+        "ETR/2016/page_23.pdf-2",
+        "RCL/2012/page_75.pdf-1",
+        "AON/2007/page_175.pdf-2",
+        "AES/2002/page_128.pdf-2",
+        "RSG/2016/page_145.pdf-1",
+        "GS/2012/page_189.pdf-2",
+        "AON/2007/page_188.pdf-4",
+        "MRO/2006/page_93.pdf-4"
+      ],
+      "calls": 8,
+      "correct": 5,
+      "dataset_sha256": "831dbfb2e785dbc227f895ce3f24046433467aec67b09db2bd6ac7692a8a30dc",
+      "framework": "1.0.10"
+    },
+    {
+      "topology": "ladder",
+      "events": 22,
+      "ids": [
+        "PPG/2012/page_29.pdf-2",
+        "KHC/2018/page_132.pdf-3",
+        "GS/2014/page_165.pdf-2",
+        "AON/2015/page_96.pdf-2",
+        "HWM/2015/page_173.pdf-1",
+        "PNC/2012/page_247.pdf-2",
+        "ADBE/2008/page_74.pdf-1",
+        "AWK/2018/page_146.pdf-3"
+      ],
+      "calls": 8,
+      "correct": 4,
+      "dataset_sha256": "831dbfb2e785dbc227f895ce3f24046433467aec67b09db2bd6ac7692a8a30dc",
+      "framework": "1.0.10"
+    }
+  ],
+  "quorum_board": {
+    "median_ms": {
+      "publish_ms": 14.7285,
+      "fetch_ms": 2.251166,
+      "history_ms": 0.615625,
+      "full_monitor_ms": 309.840917,
+      "unsigned_projection_verification_ms": 642.117542
+    },
+    "challenged_after_one_member_stopped": {
+      "case": "tasks-8-balanced-rep-0",
+      "session_slot": "a9914ca128ffa1174d1d8220999b394fccc688e4833ed81596f533aea79eb358",
+      "conflicting_authenticated_checkpoint_refused": "1762cd368245be0780d5fb7e9863b11feeb84e1676125734535e4d9f3d9e9521",
+      "negative": true,
+      "events": 22,
+      "checkpoint_id": "4f11a1526d60f9310fc4207d9dda106136c61a200a40ebcd852e27f0c3ebf319",
+      "registered_revision": 14,
+      "payload_bytes": 45139,
+      "payload_sha256": "f8646cec494687371a79f3c4253b5a0cb85f6339c9f958ed1e62b91c697336ed",
+      "publish_ms": 9.856375,
+      "fetch_ms": 0.826833,
+      "history_ms": 0.610042,
+      "unsigned_projection_verification_ms": null,
+      "challenge_ms": 7.7145,
+      "full_monitor_ms": null,
+      "tip": 18,
+      "challenge_revisions": [
+        15
+      ],
+      "decision": "refuted"
+    }
+  },
+  "bounded_resource_probes": {
+    "wrapper-probe": {
+      "wall_guard_per_stage_s": 120,
+      "rss_guard_bytes": 12884901888,
+      "rows": [
+        {
+          "stage": "batch-export",
+          "exit": 0,
+          "outcome": "pass",
+          "elapsed_s": 0.632784916,
+          "peak_rss_bytes": 688078848,
+          "user_s": 0.545679,
+          "sys_s": 0.058404,
+          "result": {
+            "constraints": 190695,
+            "events": 22,
+            "local_proofs_reissued": false,
+            "private_agent_witnesses_read": false,
+            "publics": 22,
+            "root": "12099832290739962858616794394175928252345192841696348605098836379354218561364",
+            "status": "pass",
+            "witnesses": 179938
+          }
+        },
+        {
+          "stage": "batch-compile",
+          "exit": -9,
+          "outcome": "wall-guard",
+          "elapsed_s": 120.899676458,
+          "peak_rss_bytes": 4754489344,
+          "user_s": 51.576676,
+          "sys_s": 116.673552,
+          "result": null
+        },
+        {
+          "stage": "exact-export",
+          "exit": 0,
+          "outcome": "pass",
+          "elapsed_s": 0.688012915999991,
+          "peak_rss_bytes": 684834816,
+          "user_s": 0.5377529999999999,
+          "sys_s": 0.07657499999999999,
+          "result": {
+            "constraints": 190695,
+            "events": 22,
+            "local_proofs_reissued": false,
+            "private_agent_witnesses_read": false,
+            "publics": 22,
+            "root": "12099832290739962858616794394175928252345192841696348605098836379354218561364",
+            "status": "pass",
+            "witnesses": 179938
+          }
+        },
+        {
+          "stage": "exact-compile",
+          "exit": -9,
+          "outcome": "wall-guard",
+          "elapsed_s": 120.95081966699999,
+          "peak_rss_bytes": 8660582400,
+          "user_s": 90.498422,
+          "sys_s": 96.285968,
+          "result": null
+        }
+      ],
+      "executables": {
+        "bridge-envelope": "cdf306014fa4fa067f81fe0109c991dff05cdc48e9c24b366f6c37d908bd473e",
+        "proofrelay-view-seal": "8e00c5bb9f52d4e62a7a63572cd421848b4da6fa84f9cee954179c128dc1cfae"
+      }
+    },
+    "wrapper-setup": {
+      "wall_guard_per_stage_s": 120,
+      "rss_guard_bytes": 12884901888,
+      "rows": [
+        {
+          "stage": "batch-export",
+          "exit": 0,
+          "outcome": "pass",
+          "elapsed_s": 0.647548875,
+          "peak_rss_bytes": 692699136,
+          "user_s": 0.5316179999999999,
+          "sys_s": 0.059095999999999996,
+          "result": {
+            "constraints": 190695,
+            "events": 22,
+            "local_proofs_reissued": false,
+            "private_agent_witnesses_read": false,
+            "publics": 22,
+            "root": "12099832290739962858616794394175928252345192841696348605098836379354218561364",
+            "status": "pass",
+            "witnesses": 179938
+          }
+        },
+        {
+          "stage": "batch-setup",
+          "exit": -9,
+          "outcome": "wall-guard",
+          "elapsed_s": 120.829831,
+          "peak_rss_bytes": 11365810176,
+          "user_s": 192.30466,
+          "sys_s": 53.850984,
+          "result": null
+        },
+        {
+          "stage": "exact-export",
+          "exit": 0,
+          "outcome": "pass",
+          "elapsed_s": 0.63219220900001,
+          "peak_rss_bytes": 688046080,
+          "user_s": 0.516215,
+          "sys_s": 0.052131,
+          "result": {
+            "constraints": 190695,
+            "events": 22,
+            "local_proofs_reissued": false,
+            "private_agent_witnesses_read": false,
+            "publics": 22,
+            "root": "12099832290739962858616794394175928252345192841696348605098836379354218561364",
+            "status": "pass",
+            "witnesses": 179938
+          }
+        },
+        {
+          "stage": "exact-setup",
+          "exit": -9,
+          "outcome": "rss-guard",
+          "elapsed_s": 44.733442499999995,
+          "peak_rss_bytes": 13562920960,
+          "user_s": 56.776498,
+          "sys_s": 1.172312,
+          "result": null
+        }
+      ],
+      "executables": {
+        "bridge-envelope": "cdf306014fa4fa067f81fe0109c991dff05cdc48e9c24b366f6c37d908bd473e",
+        "proofrelay-view-seal": "8e00c5bb9f52d4e62a7a63572cd421848b4da6fa84f9cee954179c128dc1cfae"
+      }
+    },
+    "bridge512": {
+      "wall_guard_per_stage_s": 120,
+      "rss_guard_bytes": 12884901888,
+      "rows": [
+        {
+          "stage": "bridge-512-setup",
+          "exit": -9,
+          "outcome": "rss-guard",
+          "elapsed_s": 19.933700083,
+          "peak_rss_bytes": 12949045248,
+          "user_s": 15.176437,
+          "sys_s": 3.81235,
+          "result": null
+        }
+      ],
+      "executables": {
+        "bridge-envelope": "cdf306014fa4fa067f81fe0109c991dff05cdc48e9c24b366f6c37d908bd473e",
+        "proofrelay-view-seal": "8e00c5bb9f52d4e62a7a63572cd421848b4da6fa84f9cee954179c128dc1cfae"
+      }
+    },
+    "bridge512-18g": {
+      "wall_guard_per_stage_s": 150,
+      "rss_guard_bytes": 19327352832,
+      "rows": [
+        {
+          "stage": "bridge-512-setup",
+          "exit": 0,
+          "outcome": "pass",
+          "elapsed_s": 102.321788333,
+          "peak_rss_bytes": 13491044352,
+          "user_s": 215.479029,
+          "sys_s": 16.470484,
+          "result": {
+            "aggregate_srs_bytes": 196612,
+            "capacity": 512,
+            "constraints": 7071332,
+            "pairings_in_source_circuit": false,
+            "program_capacity": 128,
+            "public_inputs": 51,
+            "setup_total_ms": 101929.87745799999,
+            "single_party_research_setup": true,
+            "source_pk_bytes": 2746655152,
+            "source_vk_bytes": 1896,
+            "status": "pass",
+            "synthesis_ms": 15608.069792
+          }
+        },
+        {
+          "stage": "bridge-512-prove",
+          "exit": 0,
+          "outcome": "pass",
+          "elapsed_s": 71.88593816599999,
+          "peak_rss_bytes": 13517127680,
+          "user_s": 122.395045,
+          "sys_s": 15.687347,
+          "result": {
+            "agent_private_witnesses_read": false,
+            "aggregate_bytes": 37604,
+            "aggregate_ms": 561.751083,
+            "capacity": 512,
+            "events": 190,
+            "key_load_ms": 6180.19025,
+            "local_proofs_reissued": false,
+            "proof_before_record_signature": true,
+            "source_proof_bytes": 128,
+            "source_prove_ms": 58121.5855,
+            "status": "pass",
+            "synthesis_and_record_views_ms": 5590.557667,
+            "total_prove_ms": 70930.289792
+          }
+        },
+        {
+          "stage": "bridge-512-capture",
+          "exit": 0,
+          "outcome": "pass",
+          "elapsed_s": 0.837728458000015,
+          "peak_rss_bytes": 62324736,
+          "user_s": 1.052389,
+          "sys_s": 0.01622,
+          "result": {
+            "local_equations_checked": false,
+            "record_bytes": 4077,
+            "record_ms": 779.226583,
+            "source_execution_checked": false,
+            "status": "pass",
+            "trusted_randomness_or_chronology": false
+          }
+        },
+        {
+          "stage": "bridge-512-verify",
+          "exit": 0,
+          "outcome": "pass",
+          "elapsed_s": 0.10718562499999962,
+          "peak_rss_bytes": 6242304,
+          "user_s": 0.130455,
+          "sys_s": 0.002472,
+          "result": {
+            "agent_private_witnesses_read": false,
+            "aggregate_verify_ms": 49.529375,
+            "archive_root": "17233329584545508391536089053602228731749431476520160173081062427328233499127",
+            "certificate_bytes": 43816,
+            "certified_view_root": "8793445304534809195652176522450520518903286896623948877041635375206612946610",
+            "events": 190,
+            "pairings_in_source_circuit": false,
+            "private_computation_authorized": true,
+            "record_ms": 4.124375,
+            "source_execution_certified": true,
+            "source_or_packet_archive_read": false,
+            "source_verify_ms": 3.284875,
+            "status": "pass",
+            "total_verify_ms": 101.16066599999999
+          }
+        }
+      ],
+      "executables": {
+        "bridge-envelope": "cdf306014fa4fa067f81fe0109c991dff05cdc48e9c24b366f6c37d908bd473e",
+        "proofrelay-view-seal": "8e00c5bb9f52d4e62a7a63572cd421848b4da6fa84f9cee954179c128dc1cfae"
+      }
+    }
+  },
+  "first_completed_fullbatch_compile": {
+    "batch": true,
+    "canonical_view": true,
+    "capacity": 32,
+    "compile_ms": 82210.710875,
+    "constraints": 22848940,
+    "gt_annotation_assumption": false,
+    "local_key_limbs": [
+      "204487063346404816999308743881186295119",
+      "17171537286088871222403053666280582488"
+    ],
+    "local_proofs_verified_inside_circuit": true,
+    "local_verifier_mode": "full-transcript",
+    "public_inputs": 25,
+    "shape_sha256": "02b9f60118d28b3edfd13c55053e41c9eb885727d650835512238a3b0f9c9c65",
+    "version": "ProofRelay/v23/full-transcript-verifier"
+  },
+  "controls": {
+    "total": 18,
+    "accepted": 6,
+    "rejected": 12
+  },
+  "measurement_binary_sha256": "562862cbcd420b1178b56083318ccd1143b706f6a1acab8ac8297f9309b78efb",
+  "raw_files": [
+    "results/deployment-inputs/review-nov25-cost/observations.json",
+    "results/deployment-inputs/review-nov25-delegation/observations.json",
+    "results/quorum-board-nov25.json",
+    "results/finqa-review-nov25.json",
+    "results/delegation-controls-nov25.json"
+  ]
+}

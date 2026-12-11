@@ -1,0 +1,786 @@
+[
+  {
+    "n": 4,
+    "method": "direct",
+    "clients": 1,
+    "windows": {
+      "t1-n4.bin": {
+        "total_ms": 15.618376,
+        "total_cpu_ms": 13.756999999999998,
+        "client_group_ms": 3.019125,
+        "prep_ms": 12.743792,
+        "wire_per_client": 64
+      },
+      "t2-n4.bin": {
+        "total_ms": 15.806208999999999,
+        "total_cpu_ms": 13.567,
+        "client_group_ms": 3.179209,
+        "prep_ms": 12.61775,
+        "wire_per_client": 64
+      },
+      "t3-n4.bin": {
+        "total_ms": 15.206916,
+        "total_cpu_ms": 13.343,
+        "client_group_ms": 2.998084,
+        "prep_ms": 12.299375,
+        "wire_per_client": 64
+      }
+    },
+    "median": {
+      "total_ms": 15.618376,
+      "total_cpu_ms": 13.567,
+      "client_group_ms": 3.019125,
+      "prep_ms": 12.61775,
+      "wire_per_client": 64
+    }
+  },
+  {
+    "n": 4,
+    "method": "direct",
+    "clients": 2,
+    "windows": {
+      "t1-n4.bin": {
+        "total_ms": 16.695832,
+        "total_cpu_ms": 16.35,
+        "client_group_ms": 4.004917,
+        "prep_ms": 12.743792,
+        "wire_per_client": 64
+      },
+      "t2-n4.bin": {
+        "total_ms": 16.534499999999998,
+        "total_cpu_ms": 15.812999999999999,
+        "client_group_ms": 3.91675,
+        "prep_ms": 12.61775,
+        "wire_per_client": 64
+      },
+      "t3-n4.bin": {
+        "total_ms": 16.0775,
+        "total_cpu_ms": 15.491999999999997,
+        "client_group_ms": 3.7575,
+        "prep_ms": 12.299375,
+        "wire_per_client": 64
+      }
+    },
+    "median": {
+      "total_ms": 16.534499999999998,
+      "total_cpu_ms": 15.812999999999999,
+      "client_group_ms": 3.91675,
+      "prep_ms": 12.61775,
+      "wire_per_client": 64
+    }
+  },
+  {
+    "n": 4,
+    "method": "grouped",
+    "clients": 1,
+    "windows": {
+      "t1-n4.bin": {
+        "total_ms": 12.436333,
+        "total_cpu_ms": 11.389999999999999,
+        "client_group_ms": 12.436333,
+        "prep_ms": 0,
+        "wire_per_client": 3652
+      },
+      "t2-n4.bin": {
+        "total_ms": 12.44925,
+        "total_cpu_ms": 11.399,
+        "client_group_ms": 12.44925,
+        "prep_ms": 0,
+        "wire_per_client": 3652
+      },
+      "t3-n4.bin": {
+        "total_ms": 12.601125,
+        "total_cpu_ms": 11.529,
+        "client_group_ms": 12.601125,
+        "prep_ms": 0,
+        "wire_per_client": 3652
+      }
+    },
+    "median": {
+      "total_ms": 12.44925,
+      "total_cpu_ms": 11.399,
+      "client_group_ms": 12.44925,
+      "prep_ms": 0,
+      "wire_per_client": 3652
+    }
+  },
+  {
+    "n": 4,
+    "method": "grouped",
+    "clients": 2,
+    "windows": {
+      "t1-n4.bin": {
+        "total_ms": 13.304583,
+        "total_cpu_ms": 22.893,
+        "client_group_ms": 13.304583,
+        "prep_ms": 0,
+        "wire_per_client": 3652
+      },
+      "t2-n4.bin": {
+        "total_ms": 13.219916,
+        "total_cpu_ms": 23.025,
+        "client_group_ms": 13.219916,
+        "prep_ms": 0,
+        "wire_per_client": 3652
+      },
+      "t3-n4.bin": {
+        "total_ms": 13.022,
+        "total_cpu_ms": 22.826,
+        "client_group_ms": 13.022,
+        "prep_ms": 0,
+        "wire_per_client": 3652
+      }
+    },
+    "median": {
+      "total_ms": 13.219916,
+      "total_cpu_ms": 22.893,
+      "client_group_ms": 13.219916,
+      "prep_ms": 0,
+      "wire_per_client": 3652
+    }
+  },
+  {
+    "n": 4,
+    "method": "replay",
+    "clients": 1,
+    "windows": {
+      "t1-n4.bin": {
+        "total_ms": 11.982625,
+        "total_cpu_ms": 10.775,
+        "client_group_ms": 11.982625,
+        "prep_ms": 0,
+        "wire_per_client": 3652
+      },
+      "t2-n4.bin": {
+        "total_ms": 12.036792,
+        "total_cpu_ms": 10.984,
+        "client_group_ms": 12.036792,
+        "prep_ms": 0,
+        "wire_per_client": 3652
+      },
+      "t3-n4.bin": {
+        "total_ms": 11.901584,
+        "total_cpu_ms": 10.9,
+        "client_group_ms": 11.901584,
+        "prep_ms": 0,
+        "wire_per_client": 3652
+      }
+    },
+    "median": {
+      "total_ms": 11.982625,
+      "total_cpu_ms": 10.9,
+      "client_group_ms": 11.982625,
+      "prep_ms": 0,
+      "wire_per_client": 3652
+    }
+  },
+  {
+    "n": 4,
+    "method": "replay",
+    "clients": 2,
+    "windows": {
+      "t1-n4.bin": {
+        "total_ms": 12.794125,
+        "total_cpu_ms": 22.154,
+        "client_group_ms": 12.794125,
+        "prep_ms": 0,
+        "wire_per_client": 3652
+      },
+      "t2-n4.bin": {
+        "total_ms": 12.459542,
+        "total_cpu_ms": 21.866999999999997,
+        "client_group_ms": 12.459542,
+        "prep_ms": 0,
+        "wire_per_client": 3652
+      },
+      "t3-n4.bin": {
+        "total_ms": 12.548333,
+        "total_cpu_ms": 22.151999999999997,
+        "client_group_ms": 12.548333,
+        "prep_ms": 0,
+        "wire_per_client": 3652
+      }
+    },
+    "median": {
+      "total_ms": 12.548333,
+      "total_cpu_ms": 22.151999999999997,
+      "client_group_ms": 12.548333,
+      "prep_ms": 0,
+      "wire_per_client": 3652
+    }
+  },
+  {
+    "n": 4,
+    "method": "fused",
+    "clients": 1,
+    "windows": {
+      "t1-n4.bin": {
+        "total_ms": 11.593875,
+        "total_cpu_ms": 10.607,
+        "client_group_ms": 11.593875,
+        "prep_ms": 0,
+        "wire_per_client": 3652
+      },
+      "t2-n4.bin": {
+        "total_ms": 12.07575,
+        "total_cpu_ms": 10.889999999999999,
+        "client_group_ms": 12.07575,
+        "prep_ms": 0,
+        "wire_per_client": 3652
+      },
+      "t3-n4.bin": {
+        "total_ms": 11.540834,
+        "total_cpu_ms": 10.522,
+        "client_group_ms": 11.540834,
+        "prep_ms": 0,
+        "wire_per_client": 3652
+      }
+    },
+    "median": {
+      "total_ms": 11.593875,
+      "total_cpu_ms": 10.607,
+      "client_group_ms": 11.593875,
+      "prep_ms": 0,
+      "wire_per_client": 3652
+    }
+  },
+  {
+    "n": 4,
+    "method": "fused",
+    "clients": 2,
+    "windows": {
+      "t1-n4.bin": {
+        "total_ms": 12.394,
+        "total_cpu_ms": 21.517000000000003,
+        "client_group_ms": 12.394,
+        "prep_ms": 0,
+        "wire_per_client": 3652
+      },
+      "t2-n4.bin": {
+        "total_ms": 12.87275,
+        "total_cpu_ms": 21.814999999999998,
+        "client_group_ms": 12.87275,
+        "prep_ms": 0,
+        "wire_per_client": 3652
+      },
+      "t3-n4.bin": {
+        "total_ms": 12.18975,
+        "total_cpu_ms": 21.602999999999998,
+        "client_group_ms": 12.18975,
+        "prep_ms": 0,
+        "wire_per_client": 3652
+      }
+    },
+    "median": {
+      "total_ms": 12.394,
+      "total_cpu_ms": 21.602999999999998,
+      "client_group_ms": 12.394,
+      "prep_ms": 0,
+      "wire_per_client": 3652
+    }
+  },
+  {
+    "n": 16,
+    "method": "direct",
+    "clients": 1,
+    "windows": {
+      "t1-n16.bin": {
+        "total_ms": 29.106959,
+        "total_cpu_ms": 26.874999999999996,
+        "client_group_ms": 3.421042,
+        "prep_ms": 25.551208,
+        "wire_per_client": 64
+      },
+      "t2-n16.bin": {
+        "total_ms": 28.111290999999998,
+        "total_cpu_ms": 26.262999999999998,
+        "client_group_ms": 3.127916,
+        "prep_ms": 25.025792,
+        "wire_per_client": 64
+      },
+      "t3-n16.bin": {
+        "total_ms": 28.489584,
+        "total_cpu_ms": 26.387,
+        "client_group_ms": 3.200417,
+        "prep_ms": 25.407667,
+        "wire_per_client": 64
+      }
+    },
+    "median": {
+      "total_ms": 28.489584,
+      "total_cpu_ms": 26.387,
+      "client_group_ms": 3.200417,
+      "prep_ms": 25.407667,
+      "wire_per_client": 64
+    }
+  },
+  {
+    "n": 16,
+    "method": "direct",
+    "clients": 2,
+    "windows": {
+      "t1-n16.bin": {
+        "total_ms": 29.5415,
+        "total_cpu_ms": 28.979,
+        "client_group_ms": 4.037125,
+        "prep_ms": 25.551208,
+        "wire_per_client": 64
+      },
+      "t2-n16.bin": {
+        "total_ms": 29.160417,
+        "total_cpu_ms": 28.679000000000002,
+        "client_group_ms": 4.075417,
+        "prep_ms": 25.025792,
+        "wire_per_client": 64
+      },
+      "t3-n16.bin": {
+        "total_ms": 29.431209,
+        "total_cpu_ms": 28.833,
+        "client_group_ms": 4.023542,
+        "prep_ms": 25.407667,
+        "wire_per_client": 64
+      }
+    },
+    "median": {
+      "total_ms": 29.431209,
+      "total_cpu_ms": 28.833,
+      "client_group_ms": 4.037125,
+      "prep_ms": 25.407667,
+      "wire_per_client": 64
+    }
+  },
+  {
+    "n": 16,
+    "method": "grouped",
+    "clients": 1,
+    "windows": {
+      "t1-n16.bin": {
+        "total_ms": 28.072792,
+        "total_cpu_ms": 26.956999999999997,
+        "client_group_ms": 28.072792,
+        "prep_ms": 0,
+        "wire_per_client": 13888
+      },
+      "t2-n16.bin": {
+        "total_ms": 27.644458,
+        "total_cpu_ms": 26.643,
+        "client_group_ms": 27.644458,
+        "prep_ms": 0,
+        "wire_per_client": 13888
+      },
+      "t3-n16.bin": {
+        "total_ms": 27.871958,
+        "total_cpu_ms": 26.636,
+        "client_group_ms": 27.871958,
+        "prep_ms": 0,
+        "wire_per_client": 13888
+      }
+    },
+    "median": {
+      "total_ms": 27.871958,
+      "total_cpu_ms": 26.643,
+      "client_group_ms": 27.871958,
+      "prep_ms": 0,
+      "wire_per_client": 13888
+    }
+  },
+  {
+    "n": 16,
+    "method": "grouped",
+    "clients": 2,
+    "windows": {
+      "t1-n16.bin": {
+        "total_ms": 29.128916,
+        "total_cpu_ms": 54.619,
+        "client_group_ms": 29.128916,
+        "prep_ms": 0,
+        "wire_per_client": 13888
+      },
+      "t2-n16.bin": {
+        "total_ms": 28.458667,
+        "total_cpu_ms": 53.638,
+        "client_group_ms": 28.458667,
+        "prep_ms": 0,
+        "wire_per_client": 13888
+      },
+      "t3-n16.bin": {
+        "total_ms": 29.007667,
+        "total_cpu_ms": 54.084999999999994,
+        "client_group_ms": 29.007667,
+        "prep_ms": 0,
+        "wire_per_client": 13888
+      }
+    },
+    "median": {
+      "total_ms": 29.007667,
+      "total_cpu_ms": 54.084999999999994,
+      "client_group_ms": 29.007667,
+      "prep_ms": 0,
+      "wire_per_client": 13888
+    }
+  },
+  {
+    "n": 16,
+    "method": "replay",
+    "clients": 1,
+    "windows": {
+      "t1-n16.bin": {
+        "total_ms": 26.691708,
+        "total_cpu_ms": 25.429,
+        "client_group_ms": 26.691708,
+        "prep_ms": 0,
+        "wire_per_client": 13888
+      },
+      "t2-n16.bin": {
+        "total_ms": 26.225875,
+        "total_cpu_ms": 25.121000000000002,
+        "client_group_ms": 26.225875,
+        "prep_ms": 0,
+        "wire_per_client": 13888
+      },
+      "t3-n16.bin": {
+        "total_ms": 26.035916,
+        "total_cpu_ms": 25.005,
+        "client_group_ms": 26.035916,
+        "prep_ms": 0,
+        "wire_per_client": 13888
+      }
+    },
+    "median": {
+      "total_ms": 26.225875,
+      "total_cpu_ms": 25.121000000000002,
+      "client_group_ms": 26.225875,
+      "prep_ms": 0,
+      "wire_per_client": 13888
+    }
+  },
+  {
+    "n": 16,
+    "method": "replay",
+    "clients": 2,
+    "windows": {
+      "t1-n16.bin": {
+        "total_ms": 27.814125,
+        "total_cpu_ms": 51.876000000000005,
+        "client_group_ms": 27.814125,
+        "prep_ms": 0,
+        "wire_per_client": 13888
+      },
+      "t2-n16.bin": {
+        "total_ms": 26.691333,
+        "total_cpu_ms": 50.35099999999999,
+        "client_group_ms": 26.691333,
+        "prep_ms": 0,
+        "wire_per_client": 13888
+      },
+      "t3-n16.bin": {
+        "total_ms": 27.018625,
+        "total_cpu_ms": 50.46399999999999,
+        "client_group_ms": 27.018625,
+        "prep_ms": 0,
+        "wire_per_client": 13888
+      }
+    },
+    "median": {
+      "total_ms": 27.018625,
+      "total_cpu_ms": 50.46399999999999,
+      "client_group_ms": 27.018625,
+      "prep_ms": 0,
+      "wire_per_client": 13888
+    }
+  },
+  {
+    "n": 16,
+    "method": "fused",
+    "clients": 1,
+    "windows": {
+      "t1-n16.bin": {
+        "total_ms": 24.914333,
+        "total_cpu_ms": 23.772,
+        "client_group_ms": 24.914333,
+        "prep_ms": 0,
+        "wire_per_client": 13888
+      },
+      "t2-n16.bin": {
+        "total_ms": 24.688042,
+        "total_cpu_ms": 23.473999999999997,
+        "client_group_ms": 24.688042,
+        "prep_ms": 0,
+        "wire_per_client": 13888
+      },
+      "t3-n16.bin": {
+        "total_ms": 24.5875,
+        "total_cpu_ms": 23.437999999999995,
+        "client_group_ms": 24.5875,
+        "prep_ms": 0,
+        "wire_per_client": 13888
+      }
+    },
+    "median": {
+      "total_ms": 24.688042,
+      "total_cpu_ms": 23.473999999999997,
+      "client_group_ms": 24.688042,
+      "prep_ms": 0,
+      "wire_per_client": 13888
+    }
+  },
+  {
+    "n": 16,
+    "method": "fused",
+    "clients": 2,
+    "windows": {
+      "t1-n16.bin": {
+        "total_ms": 25.769,
+        "total_cpu_ms": 47.854,
+        "client_group_ms": 25.769,
+        "prep_ms": 0,
+        "wire_per_client": 13888
+      },
+      "t2-n16.bin": {
+        "total_ms": 25.388625,
+        "total_cpu_ms": 47.422999999999995,
+        "client_group_ms": 25.388625,
+        "prep_ms": 0,
+        "wire_per_client": 13888
+      },
+      "t3-n16.bin": {
+        "total_ms": 25.265709,
+        "total_cpu_ms": 47.09199999999999,
+        "client_group_ms": 25.265709,
+        "prep_ms": 0,
+        "wire_per_client": 13888
+      }
+    },
+    "median": {
+      "total_ms": 25.388625,
+      "total_cpu_ms": 47.422999999999995,
+      "client_group_ms": 25.388625,
+      "prep_ms": 0,
+      "wire_per_client": 13888
+    }
+  },
+  {
+    "n": 64,
+    "method": "direct",
+    "clients": 1,
+    "windows": {
+      "t1-n64.bin": {
+        "total_ms": 81.44624999999999,
+        "total_cpu_ms": 79.48199999999999,
+        "client_group_ms": 3.482875,
+        "prep_ms": 77.963375,
+        "wire_per_client": 64
+      },
+      "t3-n64.bin": {
+        "total_ms": 80.728375,
+        "total_cpu_ms": 78.85499999999999,
+        "client_group_ms": 3.517792,
+        "prep_ms": 77.410666,
+        "wire_per_client": 64
+      }
+    },
+    "median": {
+      "total_ms": 81.0873125,
+      "total_cpu_ms": 79.1685,
+      "client_group_ms": 3.5003335,
+      "prep_ms": 77.6870205,
+      "wire_per_client": 64.0
+    }
+  },
+  {
+    "n": 64,
+    "method": "direct",
+    "clients": 2,
+    "windows": {
+      "t1-n64.bin": {
+        "total_ms": 82.831958,
+        "total_cpu_ms": 82.44399999999999,
+        "client_group_ms": 4.389833,
+        "prep_ms": 77.963375,
+        "wire_per_client": 64
+      },
+      "t3-n64.bin": {
+        "total_ms": 81.490041,
+        "total_cpu_ms": 80.85799999999999,
+        "client_group_ms": 3.974375,
+        "prep_ms": 77.410666,
+        "wire_per_client": 64
+      }
+    },
+    "median": {
+      "total_ms": 82.1609995,
+      "total_cpu_ms": 81.65099999999998,
+      "client_group_ms": 4.182104000000001,
+      "prep_ms": 77.6870205,
+      "wire_per_client": 64.0
+    }
+  },
+  {
+    "n": 64,
+    "method": "grouped",
+    "clients": 1,
+    "windows": {
+      "t1-n64.bin": {
+        "total_ms": 89.746083,
+        "total_cpu_ms": 88.82699999999998,
+        "client_group_ms": 89.746083,
+        "prep_ms": 0,
+        "wire_per_client": 54832
+      },
+      "t3-n64.bin": {
+        "total_ms": 89.438167,
+        "total_cpu_ms": 88.818,
+        "client_group_ms": 89.438167,
+        "prep_ms": 0,
+        "wire_per_client": 54832
+      }
+    },
+    "median": {
+      "total_ms": 89.59212500000001,
+      "total_cpu_ms": 88.82249999999999,
+      "client_group_ms": 89.59212500000001,
+      "prep_ms": 0.0,
+      "wire_per_client": 54832.0
+    }
+  },
+  {
+    "n": 64,
+    "method": "grouped",
+    "clients": 2,
+    "windows": {
+      "t1-n64.bin": {
+        "total_ms": 91.901333,
+        "total_cpu_ms": 180.94299999999996,
+        "client_group_ms": 91.901333,
+        "prep_ms": 0,
+        "wire_per_client": 54832
+      },
+      "t3-n64.bin": {
+        "total_ms": 90.931625,
+        "total_cpu_ms": 178.54799999999997,
+        "client_group_ms": 90.931625,
+        "prep_ms": 0,
+        "wire_per_client": 54832
+      }
+    },
+    "median": {
+      "total_ms": 91.416479,
+      "total_cpu_ms": 179.74549999999996,
+      "client_group_ms": 91.416479,
+      "prep_ms": 0.0,
+      "wire_per_client": 54832.0
+    }
+  },
+  {
+    "n": 64,
+    "method": "replay",
+    "clients": 1,
+    "windows": {
+      "t1-n64.bin": {
+        "total_ms": 83.003083,
+        "total_cpu_ms": 82.262,
+        "client_group_ms": 83.003083,
+        "prep_ms": 0,
+        "wire_per_client": 54832
+      },
+      "t3-n64.bin": {
+        "total_ms": 82.851584,
+        "total_cpu_ms": 81.82499999999999,
+        "client_group_ms": 82.851584,
+        "prep_ms": 0,
+        "wire_per_client": 54832
+      }
+    },
+    "median": {
+      "total_ms": 82.9273335,
+      "total_cpu_ms": 82.0435,
+      "client_group_ms": 82.9273335,
+      "prep_ms": 0.0,
+      "wire_per_client": 54832.0
+    }
+  },
+  {
+    "n": 64,
+    "method": "replay",
+    "clients": 2,
+    "windows": {
+      "t1-n64.bin": {
+        "total_ms": 84.409917,
+        "total_cpu_ms": 165.82999999999998,
+        "client_group_ms": 84.409917,
+        "prep_ms": 0,
+        "wire_per_client": 54832
+      },
+      "t3-n64.bin": {
+        "total_ms": 83.833208,
+        "total_cpu_ms": 164.18499999999997,
+        "client_group_ms": 83.833208,
+        "prep_ms": 0,
+        "wire_per_client": 54832
+      }
+    },
+    "median": {
+      "total_ms": 84.1215625,
+      "total_cpu_ms": 165.0075,
+      "client_group_ms": 84.1215625,
+      "prep_ms": 0.0,
+      "wire_per_client": 54832.0
+    }
+  },
+  {
+    "n": 64,
+    "method": "fused",
+    "clients": 1,
+    "windows": {
+      "t1-n64.bin": {
+        "total_ms": 77.041708,
+        "total_cpu_ms": 75.841,
+        "client_group_ms": 77.041708,
+        "prep_ms": 0,
+        "wire_per_client": 54832
+      },
+      "t3-n64.bin": {
+        "total_ms": 76.940666,
+        "total_cpu_ms": 75.71,
+        "client_group_ms": 76.940666,
+        "prep_ms": 0,
+        "wire_per_client": 54832
+      }
+    },
+    "median": {
+      "total_ms": 76.991187,
+      "total_cpu_ms": 75.7755,
+      "client_group_ms": 76.991187,
+      "prep_ms": 0.0,
+      "wire_per_client": 54832.0
+    }
+  },
+  {
+    "n": 64,
+    "method": "fused",
+    "clients": 2,
+    "windows": {
+      "t1-n64.bin": {
+        "total_ms": 77.991625,
+        "total_cpu_ms": 152.503,
+        "client_group_ms": 77.991625,
+        "prep_ms": 0,
+        "wire_per_client": 54832
+      },
+      "t3-n64.bin": {
+        "total_ms": 77.607875,
+        "total_cpu_ms": 151.656,
+        "client_group_ms": 77.607875,
+        "prep_ms": 0,
+        "wire_per_client": 54832
+      }
+    },
+    "median": {
+      "total_ms": 77.79975,
+      "total_cpu_ms": 152.0795,
+      "client_group_ms": 77.79975,
+      "prep_ms": 0.0,
+      "wire_per_client": 54832.0
+    }
+  }
+]

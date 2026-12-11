@@ -1,0 +1,259 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "case": "setup",
+      "expected_accept": true,
+      "observed_accept": true,
+      "stderr": "",
+      "result": {
+        "aggregate_srs_bytes": 1540,
+        "capacity": 4,
+        "constraints": 165872,
+        "pairings_in_source_circuit": false,
+        "program_capacity": 16,
+        "public_inputs": 51,
+        "setup_total_ms": 1906.0947910000002,
+        "single_party_research_setup": true,
+        "source_pk_bytes": 69344176,
+        "source_vk_bytes": 1896,
+        "status": "pass",
+        "synthesis_ms": 339.532166
+      }
+    },
+    {
+      "case": "prove-before-signature",
+      "expected_accept": true,
+      "observed_accept": true,
+      "stderr": "",
+      "result": {
+        "agent_private_witnesses_read": false,
+        "aggregate_bytes": 10276,
+        "aggregate_ms": 9.205417,
+        "capacity": 4,
+        "events": 4,
+        "key_load_ms": 158.185875,
+        "local_proofs_reissued": false,
+        "proof_before_record_signature": true,
+        "source_proof_bytes": 128,
+        "source_prove_ms": 1259.993875,
+        "status": "pass",
+        "synthesis_and_record_views_ms": 195.710125,
+        "total_prove_ms": 1627.889833
+      }
+    },
+    {
+      "case": "record-after-proof",
+      "expected_accept": true,
+      "observed_accept": true,
+      "stderr": "",
+      "result": {
+        "local_equations_checked": false,
+        "record_bytes": 4070,
+        "record_ms": 18.644375,
+        "source_execution_checked": false,
+        "status": "pass",
+        "trusted_randomness_or_chronology": false
+      }
+    },
+    {
+      "case": "archive-free-verifier",
+      "expected_accept": true,
+      "observed_accept": true,
+      "stderr": "",
+      "result": {
+        "agent_private_witnesses_read": false,
+        "aggregate_verify_ms": 15.695832999999999,
+        "archive_root": "8353346135116647016416089500428056592669283237696480831879953282323526263223",
+        "certificate_bytes": 16023,
+        "certified_view_root": "8312562646307685297813591570958736790023636059819598484529099938862507347665",
+        "events": 4,
+        "pairings_in_source_circuit": false,
+        "private_computation_authorized": true,
+        "record_ms": 3.077292,
+        "source_execution_certified": true,
+        "source_or_packet_archive_read": false,
+        "source_verify_ms": 2.8308750000000003,
+        "status": "pass",
+        "total_verify_ms": 38.660208000000004
+      }
+    },
+    {
+      "case": "cancellation-necessity",
+      "expected_accept": true,
+      "observed_accept": true,
+      "stderr": "",
+      "result": {
+        "invalid_original_equations": 2,
+        "pinned_commitment_check_rejects": true,
+        "private_witnesses_used": false,
+        "record_signature_unchanged": true,
+        "source_rows_unchanged": true,
+        "status": "pass",
+        "unbound_aggregate_and_source_accept": true
+      }
+    },
+    {
+      "case": "reject-unpinned-aggregate",
+      "expected_accept": false,
+      "observed_accept": false,
+      "stderr": "Error: \"recorded aggregate commitments/count\"\n"
+    },
+    {
+      "case": "false-local-source-proof",
+      "expected_accept": true,
+      "observed_accept": true,
+      "stderr": "",
+      "result": {
+        "agent_private_witnesses_read": false,
+        "aggregate_bytes": 10276,
+        "aggregate_ms": 9.050125,
+        "capacity": 4,
+        "events": 4,
+        "key_load_ms": 157.633375,
+        "local_proofs_reissued": false,
+        "proof_before_record_signature": true,
+        "source_proof_bytes": 128,
+        "source_prove_ms": 1262.735041,
+        "status": "pass",
+        "synthesis_and_record_views_ms": 198.622666,
+        "total_prove_ms": 1632.8177500000002
+      }
+    },
+    {
+      "case": "truthful-false-local-record",
+      "expected_accept": true,
+      "observed_accept": true,
+      "stderr": "",
+      "result": {
+        "local_equations_checked": false,
+        "record_bytes": 4071,
+        "record_ms": 19.422208,
+        "source_execution_checked": false,
+        "status": "pass",
+        "trusted_randomness_or_chronology": false
+      }
+    },
+    {
+      "case": "reject-truthful-invalid-local",
+      "expected_accept": false,
+      "observed_accept": false,
+      "stderr": "Error: InvalidProof(\"Proof Verification Failed\")\n"
+    },
+    {
+      "case": "false-original-equations-necessity",
+      "expected_accept": true,
+      "observed_accept": true,
+      "stderr": "",
+      "result": {
+        "false_original_equations": 2,
+        "original_record_unchanged": true,
+        "pinned_aggregate_rejects": true,
+        "private_witnesses_used": false,
+        "security_scope": "false original verifier equations; not a claim that the underlying source value statement has no existential witness",
+        "source_statement_sums_unchanged": true,
+        "status": "pass",
+        "unbound_aggregate_accepts": true
+      }
+    },
+    {
+      "case": "reject-fabricated-vector",
+      "expected_accept": false,
+      "observed_accept": false,
+      "stderr": "Error: \"recorded aggregate commitments/count\"\n"
+    },
+    {
+      "case": "changed-record-challenge",
+      "expected_accept": false,
+      "observed_accept": false,
+      "stderr": "Error: \"bridge record signature\"\n"
+    },
+    {
+      "case": "changed-record-statement_root",
+      "expected_accept": false,
+      "observed_accept": false,
+      "stderr": "Error: \"bridge record signature\"\n"
+    },
+    {
+      "case": "changed-record-archive_root",
+      "expected_accept": false,
+      "observed_accept": false,
+      "stderr": "Error: \"bridge record signature\"\n"
+    },
+    {
+      "case": "changed-record-context_digest",
+      "expected_accept": false,
+      "observed_accept": false,
+      "stderr": "Error: \"approved bridge context/key\"\n"
+    },
+    {
+      "case": "changed-output-sums",
+      "expected_accept": false,
+      "observed_accept": false,
+      "stderr": "Error: \"source bridge proof\"\n"
+    },
+    {
+      "case": "changed-output-view_root",
+      "expected_accept": false,
+      "observed_accept": false,
+      "stderr": "Error: \"source bridge proof\"\n"
+    },
+    {
+      "case": "source.bin-suffix",
+      "expected_accept": false,
+      "observed_accept": false,
+      "stderr": "Error: \"trailing binary data\"\n"
+    },
+    {
+      "case": "source.bin-truncation",
+      "expected_accept": false,
+      "observed_accept": false,
+      "stderr": "Error: IoError(Error { kind: UnexpectedEof, message: \"failed to fill whole buffer\" })\n"
+    },
+    {
+      "case": "aggregate.bin-suffix",
+      "expected_accept": false,
+      "observed_accept": false,
+      "stderr": "Error: \"trailing binary data\"\n"
+    },
+    {
+      "case": "aggregate.bin-truncation",
+      "expected_accept": false,
+      "observed_accept": false,
+      "stderr": "Error: IoError(Error { kind: UnexpectedEof, message: \"failed to fill whole buffer\" })\n"
+    },
+    {
+      "case": "unknown-record-field",
+      "expected_accept": false,
+      "observed_accept": false,
+      "stderr": "Error: Error(\"unknown field `untrusted`, expected one of `version`, `events`, `capacity`, `program`, `context_digest`, `local_key`, `aggregate_srs`, `archive_root`, `archive_sha256`, `statement_root`, `com_ab`, `com_c`, `challenge`\", line: 1, column: 3846)\n"
+    },
+    {
+      "case": "unknown-output-field",
+      "expected_accept": false,
+      "observed_accept": false,
+      "stderr": "Error: Error(\"unknown field `untrusted`, expected `sums` or `view_root`\", line: 1, column: 1447)\n"
+    },
+    {
+      "case": "duplicate-json-field",
+      "expected_accept": false,
+      "observed_accept": false,
+      "stderr": "Error: Error(\"duplicate JSON key\", line: 2, column: 20)\n"
+    },
+    {
+      "case": "wrong-event-count",
+      "expected_accept": false,
+      "observed_accept": false,
+      "stderr": "Error: \"approved bridge context/key\"\n"
+    },
+    {
+      "case": "cross-workflow-source-proof",
+      "expected_accept": false,
+      "observed_accept": false,
+      "stderr": "Error: \"source bridge proof\"\n"
+    }
+  ],
+  "rejection_controls": 18,
+  "necessity_control_executed": true,
+  "private_witnesses_for_conversion": false
+}
