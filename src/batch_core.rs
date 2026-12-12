@@ -95,8 +95,6 @@ pub fn constrain(
         range(&z[j], counter_bits)?;
         range(&out[j], counter_bits)?;
     }
-    range(&z[2], counter_bits)?;
-    range(&out[2], counter_bits)?;
     let call = eq(&p[0], 0)?;
     let retry = eq(&p[0], 1)?;
     let cancel = eq(&p[0], 2)?;

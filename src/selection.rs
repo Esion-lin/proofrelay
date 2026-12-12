@@ -76,15 +76,24 @@ pub fn constrain(
     out: &[FpVar<Fr>],
     x: &[FpVar<Fr>],
 ) -> std::result::Result<(), SynthesisError> {
-    let seen = crate::conservation::bounded_bits(&z[0], 16)?;
     let encoded = crate::conservation::bounded_bits(&z[1], 17)?;
-    let strict = encoded[16].not();
     let enabled = z[1].is_eq(&FpVar::zero())?.not();
+    constrain_with_encoded(z, out, x, &encoded, &enabled)
+}
+pub fn constrain_with_encoded(
+    z: &[FpVar<Fr>],
+    out: &[FpVar<Fr>],
+    x: &[FpVar<Fr>],
+    encoded: &[Boolean<Fr>],
+    enabled: &Boolean<Fr>,
+) -> std::result::Result<(), SynthesisError> {
+    let seen = crate::conservation::bounded_bits(&z[0], 16)?;
+    let strict = encoded[16].not();
     out[1].enforce_equal(&z[1])?;
     let quote = x[0]
         .is_eq(&FpVar::zero())?
         .and(&x[7].is_eq(&FpVar::zero())?)?
-        .and(&enabled)?;
+        .and(enabled)?;
     let mut next = vec![];
     for k in 0..16 {
         strict

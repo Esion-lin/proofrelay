@@ -17,9 +17,7 @@ use ark_r1cs_std::{
     fields::{fp::FpVar, FieldVar},
     select::CondSelectGadget,
 };
-use ark_relations::r1cs::{
-    ConstraintMatrices, ConstraintSynthesizer, ConstraintSystemRef, SynthesisError,
-};
+use ark_relations::r1cs::{ConstraintSynthesizer, ConstraintSystemRef, SynthesisError};
 use ark_serialize::{CanonicalDeserialize, CanonicalSerialize};
 use rand::rngs::OsRng;
 use serde::{Deserialize, Serialize};
@@ -78,11 +76,11 @@ fn statement_root(u: &[Fr], key: &[Fr], xs: &[Vec<Fr>], b: usize) -> Fr {
         hash(u),
     ];
     init.extend_from_slice(key);
-    let mut d = hash(&init);
+    let mut d = hash_wide(&init);
     for (i, x) in xs.iter().enumerate() {
         let mut v = vec![Fr::from(D_ROW), d, Fr::from(i as u64)];
         v.extend(x);
-        d = hash(&v);
+        d = hash_wide(&v);
     }
     d
 }
@@ -282,9 +280,9 @@ impl Transcript for BridgeTranscript {
 }
 #[derive(Clone)]
 struct Circuit {
-    matrix: ConstraintMatrices<Fr>,
+    data: batch::Native,
+    bounds: batch::Bounds,
     u: Vec<Fr>,
-    w: Vec<Fr>,
     key: Vec<Fr>,
     b: usize,
     d: Fr,
@@ -296,10 +294,6 @@ struct Circuit {
     packet_leaves: Option<Vec<[Fr; 2]>>,
     role_counts: [u16; 16],
     role_directory: Option<Fr>,
-}
-fn sum_lc(row: &[(Fr, usize)], vars: &[V]) -> V {
-    row.iter()
-        .fold(V::zero(), |a, (k, i)| a + vars[*i].clone() * (*k))
 }
 fn prefix(cs: ConstraintSystemRef<Fr>, b: usize, count: Fr) -> SR<Vec<Boolean<Fr>>> {
     let n = count.into_bigint().as_ref()[0] as usize;
@@ -315,11 +309,12 @@ fn prefix(cs: ConstraintSystemRef<Fr>, b: usize, count: Fr) -> SR<Vec<Boolean<Fr
 }
 impl ConstraintSynthesizer<Fr> for Circuit {
     fn generate_constraints(self, cs: ConstraintSystemRef<Fr>) -> SR<()> {
-        let u = self
-            .u
-            .iter()
-            .map(|x| V::new_input(cs.clone(), || Ok(*x)))
-            .collect::<SR<Vec<_>>>()?;
+        let (u, trace, a) =
+            batch::synthesize_into(cs.clone(), &self.data, self.bounds, true, true)
+                .map_err(|_| SynthesisError::Unsatisfiable)?;
+        if u.len() != self.u.len() {
+            return Err(SynthesisError::Unsatisfiable);
+        }
         let d = V::new_input(cs.clone(), || Ok(self.d))?;
         let r = if self.packet_leaves.is_none() {
             V::new_input(cs.clone(), || Ok(self.r))?
@@ -338,23 +333,7 @@ impl ConstraintSynthesizer<Fr> for Circuit {
         let directory = self.role_directory
             .map(|v| V::new_input(cs.clone(), || Ok(v)))
             .transpose()?;
-        let w = self
-            .w
-            .iter()
-            .map(|x| V::new_witness(cs.clone(), || Ok(*x)))
-            .collect::<SR<Vec<_>>>()?;
-        let vars = [vec![V::one()], u.clone(), w.clone()].concat();
-        for i in 0..self.matrix.num_constraints {
-            (sum_lc(&self.matrix.a[i], &vars) * sum_lc(&self.matrix.b[i], &vars))
-                .enforce_equal(&sum_lc(&self.matrix.c[i], &vars))?;
-        }
-        let a = prefix(cs.clone(), self.b, self.u[0])?;
-        a[0].enforce_equal(&Boolean::TRUE)?;
-        a.iter()
-            .fold(V::zero(), |z, x| z + V::from(x.clone()))
-            .enforce_equal(&u[0])?;
-        let row =
-            |i: usize| -> Vec<V> { (0..26).map(|j| w[(32 + j) * self.b + i].clone()).collect() };
+        let row = |i: usize| -> Vec<V> { (0..26).map(|j| trace[j][i].clone()).collect() };
         if let Some(digests) = &self.packet_leaves {
             packet_finality::constrain_tree(cs.clone(), &a, digests, row, directory.as_ref())?
                 .enforce_equal(&d)?;
@@ -372,7 +351,7 @@ impl ConstraintSynthesizer<Fr> for Circuit {
                 hash_var(cs.clone(), &u)?,
             ];
             init.extend(self.key.iter().map(|x| V::constant(*x)));
-            let mut running = hash_var(cs.clone(), &init)?;
+            let mut running = hash_var_wide(cs.clone(), &init)?;
             let mut weights = V::one();
             let mut weighted = vec![V::zero(); 26];
             for i in 0..self.b {
@@ -386,7 +365,7 @@ impl ConstraintSynthesizer<Fr> for Circuit {
                     xi.clone(),
                 ]
                 .concat();
-                let next = hash_var(cs.clone(), &fields)?;
+                let next = hash_var_wide(cs.clone(), &fields)?;
                 running = V::conditionally_select(&a[i], &next, &running)?;
                 for j in 0..26 {
                     weighted[j] += &weights * V::conditionally_select(&a[i], &xi[j], &x0[j])?;
@@ -460,37 +439,32 @@ impl ConstraintSynthesizer<Fr> for Circuit {
         Ok(())
     }
 }
-fn matrix_digest(m: &ConstraintMatrices<Fr>) -> Result<String> {
-    let mut bytes = vec![];
-    for n in [
-        m.num_instance_variables,
-        m.num_witness_variables,
-        m.num_constraints,
-    ] {
-        bytes.extend((n as u64).to_le_bytes());
-    }
-    for mat in [&m.a, &m.b, &m.c] {
-        for row in mat {
-            bytes.extend((row.len() as u64).to_le_bytes());
-            for (k, i) in row {
-                k.serialize_compressed(&mut bytes)?;
-                bytes.extend((*i as u64).to_le_bytes());
-            }
-        }
-    }
-    Ok(hex::encode(Sha256::digest(bytes)))
+fn shape_id(bounds: batch::Bounds) -> String {
+    let mut h = Sha256::new();
+    h.update(b"ProofRelay/v25/direct-circuit/v1");
+    h.update((bounds.events as u64).to_le_bytes());
+    h.update((bounds.program as u64).to_le_bytes());
+    hex::encode(h.finalize())
 }
 fn circuit(bundle: &Path, n: usize, bounds: batch::Bounds, r: Fr) -> Result<(Circuit, String)> {
-    let data = batch::load_native(bundle, n, bounds, false)?;
-    let cs = batch::synthesize(&data, bounds, true)?;
-    cs.finalize();
-    let m = cs.to_matrices().ok_or("source matrices")?;
-    let id = matrix_digest(&m)?;
-    let q = cs.borrow().ok_or("source assignments")?;
-    let u = q.instance_assignment[1..].to_vec();
+    circuit_with_packets(bundle, n, bounds, r, None)
+}
+fn circuit_with_packets(
+    bundle: &Path,
+    n: usize,
+    bounds: batch::Bounds,
+    r: Fr,
+    preloaded: Option<Vec<Packet>>,
+) -> Result<(Circuit, String)> {
+    let data = match preloaded {
+        Some(ps) => batch::load_native_with_packets(bundle, n, bounds, ps)?,
+        None => batch::load_native(bundle, n, bounds, false)?,
+    };
+    let u = batch::public_from_native(&data, bounds)?;
     if u.len() != 22 {
         return Err("source public width".into());
     }
+    let id = shape_id(bounds);
     let xs = statements(&data.packets)?;
     let key = key_limbs(bundle)?;
     let n0 = u[18].into_bigint().as_ref()[0] as usize;
@@ -507,16 +481,22 @@ fn circuit(bundle: &Path, n: usize, bounds: batch::Bounds, r: Fr) -> Result<(Cir
         perm.push(i);
     }
     let view_routing = crate::routing::route(&perm)?;
+    let view = crate::archive_view::tree(&crate::archive_view::rows_packets(
+        &data.packets,
+        bounds.events,
+    )?)
+    .last()
+    .ok_or("empty view")?[0];
     let c = Circuit {
-        matrix: m,
+        data,
+        bounds,
         u: u.clone(),
-        w: q.witness_assignment.clone(),
         key: key.clone(),
         b: bounds.events,
         d: statement_root(&u, &key, &xs, bounds.events),
         r,
         s: sums(&xs, bounds.events, r),
-        view: crate::archive_view::root(bundle, n, bounds.events)?,
+        view,
         view_routing,
         packet_leaves: None,
         role_counts: [0; 16],
@@ -547,9 +527,13 @@ pub fn setup(bundle: &Path, n: usize, b: usize, p: usize, keys: &Path) -> Result
     if !cs.is_satisfied()? {
         return Err(format!("bridge relation {:?}", cs.which_is_unsatisfied()?).into());
     }
+    cs.finalize();
     let constraints = cs.num_constraints();
     let publics = public(&c).len();
+    let cm = cs.to_matrices().ok_or("bridge matrices")?;
+    let nonzero = cm.a_num_non_zero + cm.b_num_non_zero + cm.c_num_non_zero;
     let synthesis_ms = t.elapsed().as_secs_f64() * 1000.;
+    drop(cm);
     drop(cs);
     let pk = Groth16::<Bn254>::generate_random_parameters_with_reduction(c, &mut OsRng)?;
     save_bin(keys.join("source.vk"), &pk.vk)?;
@@ -581,7 +565,7 @@ pub fn setup(bundle: &Path, n: usize, b: usize, p: usize, keys: &Path) -> Result
     };
     save(keys.join("manifest.json"), &meta)?;
     Ok(
-        json!({"status":"pass","constraints":constraints,"public_inputs":publics,"synthesis_ms":synthesis_ms,"setup_total_ms":t.elapsed().as_secs_f64()*1000.,"source_pk_bytes":fs::metadata(keys.join("source.pk"))?.len(),"source_vk_bytes":fs::metadata(keys.join("source.vk"))?.len(),"aggregate_srs_bytes":fs::metadata(keys.join("aggregate.srs"))?.len(),"capacity":b,"program_capacity":p,"pairings_in_source_circuit":false,"single_party_research_setup":true}),
+        json!({"status":"pass","constraints":constraints,"nonzero":nonzero,"public_inputs":publics,"synthesis_ms":synthesis_ms,"setup_total_ms":t.elapsed().as_secs_f64()*1000.,"source_pk_bytes":fs::metadata(keys.join("source.pk"))?.len(),"source_vk_bytes":fs::metadata(keys.join("source.vk"))?.len(),"aggregate_srs_bytes":fs::metadata(keys.join("aggregate.srs"))?.len(),"capacity":b,"program_capacity":p,"pairings_in_source_circuit":false,"single_party_research_setup":true}),
     )
 }
 pub fn prove(bundle: &Path, n: usize, keys: &Path, out: &Path) -> Result<Value> {
@@ -591,19 +575,36 @@ pub fn prove(bundle: &Path, n: usize, keys: &Path, out: &Path) -> Result<Value> 
     fs::create_dir_all(out)?;
     let t = Instant::now();
     let m: Meta = load(keys.join("manifest.json"))?;
-    let (b, ps) = recorded_views(bundle, n, keys)?;
-    let r = read_fr(&b.challenge)?;
-    let (c, id) = circuit(bundle, n, m.bounds, r)?;
-    if id != m.source_shape || dec(c.d) != b.statement_root {
-        return Err("approved source shape/row digest".into());
-    }
+    let (prep_res, pk_res) = std::thread::scope(|scope| {
+        let pk_handle = scope.spawn(|| {
+            let t1 = Instant::now();
+            let pk = load_approved_pk(keys, &m)?;
+            Ok::<_, Box<dyn std::error::Error + Send + Sync>>((pk, t1.elapsed().as_secs_f64() * 1000.))
+        });
+        let prep = (|| -> Result<_> {
+            let t0 = Instant::now();
+            let (b, ps) = recorded_views(bundle, n, keys)?;
+            let r = read_fr(&b.challenge)?;
+            let (c, id) = circuit_with_packets(bundle, n, m.bounds, r, Some(ps.clone()))?;
+            if id != m.source_shape || dec(c.d) != b.statement_root {
+                return Err("approved source shape/row digest".into());
+            }
+            Ok((b, ps, c, t0.elapsed().as_secs_f64() * 1000.))
+        })();
+        let pk = pk_handle
+            .join()
+            .map_err(|_| -> Box<dyn std::error::Error + Send + Sync> { "pk load thread panicked".into() })
+            .and_then(|r| r);
+        (prep, pk)
+    });
+    let (b, ps, c, synthesis_ms) = prep_res?;
+    let (pk, load_ms) = pk_res.map_err(|e| -> Box<dyn std::error::Error> { e })?;
+    let prep_wall_ms = t.elapsed().as_secs_f64() * 1000.;
     let pubvals = public(&c);
-    let synthesis_ms = t.elapsed().as_secs_f64() * 1000.;
-    let t1 = Instant::now();
-    let pk = load_approved_pk(keys, &m)?;
-    let load_ms = t1.elapsed().as_secs_f64() * 1000.;
+    let out_sums: Vec<String> = c.s.iter().map(|x| dec(*x)).collect();
+    let out_view = dec(c.view);
     let t2 = Instant::now();
-    let proof = Groth16::<Bn254>::create_random_proof_with_reduction(c.clone(), &pk, &mut OsRng)?;
+    let proof = Groth16::<Bn254>::create_random_proof_with_reduction(c, &pk, &mut OsRng)?;
     if !Groth16::<Bn254>::verify_proof(&prepare_verifying_key(&pk.vk), &proof, &pubvals)? {
         return Err("self verification".into());
     }
@@ -620,11 +621,11 @@ pub fn prove(bundle: &Path, n: usize, keys: &Path, out: &Path) -> Result<Value> 
     save_bin(out.join("aggregate.bin"), &aggregate)?;
     save(
         out.join("outputs.json"),
-        &json!({"sums":c.s.iter().map(|x|dec(*x)).collect::<Vec<_>>(),"view_root":dec(c.view)}),
+        &json!({"sums":out_sums,"view_root":out_view}),
     )?;
     save(out.join("unsigned-record.json"), &b)?;
     Ok(
-        json!({"status":"pass","events":n,"capacity":m.bounds.events,"synthesis_and_record_views_ms":synthesis_ms,"key_load_ms":load_ms,"source_prove_ms":source_prove_ms,"aggregate_ms":aggregate_ms,"total_prove_ms":t.elapsed().as_secs_f64()*1000.,"source_proof_bytes":fs::metadata(out.join("source.bin"))?.len(),"aggregate_bytes":fs::metadata(out.join("aggregate.bin"))?.len(),"agent_private_witnesses_read":false,"local_proofs_reissued":false,"proof_before_record_signature":true}),
+        json!({"status":"pass","events":n,"capacity":m.bounds.events,"synthesis_and_record_views_ms":synthesis_ms,"key_load_ms":load_ms,"prep_wall_ms":prep_wall_ms,"source_prove_ms":source_prove_ms,"aggregate_ms":aggregate_ms,"total_prove_ms":t.elapsed().as_secs_f64()*1000.,"source_proof_bytes":fs::metadata(out.join("source.bin"))?.len(),"aggregate_bytes":fs::metadata(out.join("aggregate.bin"))?.len(),"agent_private_witnesses_read":false,"local_proofs_reissued":false,"proof_before_record_signature":true}),
     )
 }
 pub(crate) fn approved(
@@ -796,17 +797,30 @@ pub(crate) fn verify_rows_and_aggregate(
 
 // Proving parameters are locally approved setup output, not received proofs.
 // Hash pinning permits skipping repeated subgroup checks of this large key.
-fn load_approved_pk(keys: &Path, m: &Meta) -> Result<ProvingKey<Bn254>> {
+fn load_approved_pk(
+    keys: &Path,
+    m: &Meta,
+) -> std::result::Result<ProvingKey<Bn254>, Box<dyn std::error::Error + Send + Sync>> {
     let bytes = fs::read(keys.join("source.pk"))?;
-    if hex::encode(Sha256::digest(&bytes)) != m.pk_sha256 {
+    let (hash_hex, pk_res) = std::thread::scope(|scope| {
+        let hash_handle = scope.spawn(|| hex::encode(Sha256::digest(&bytes)));
+        let mut reader = bytes.as_slice();
+        let pk_res = ProvingKey::<Bn254>::deserialize_uncompressed_unchecked(&mut reader)
+            .map_err(|e| -> Box<dyn std::error::Error + Send + Sync> { Box::new(e) })
+            .and_then(|pk| {
+                if !reader.is_empty() {
+                    Err("proving parameter suffix".into())
+                } else {
+                    Ok(pk)
+                }
+            });
+        let hash_hex = hash_handle.join().unwrap_or_default();
+        (hash_hex, pk_res)
+    });
+    if hash_hex != m.pk_sha256 {
         return Err("approved proving parameter digest".into());
     }
-    let mut reader = bytes.as_slice();
-    let pk = ProvingKey::<Bn254>::deserialize_uncompressed_unchecked(&mut reader)?;
-    if !reader.is_empty() {
-        return Err("proving parameter suffix".into());
-    }
-    Ok(pk)
+    pk_res
 }
 
 // Necessity control: post-challenge public rerandomization cancels two invalid
@@ -901,7 +915,9 @@ mod tests {
     #[test]
     fn bridge_keeps_source_equations() {
         let (mut c, _) = fixture();
-        c.w[33 * c.b] += Fr::one();
+        let mut x1: Fr = decode(&c.data.packets[0].public[1]).unwrap();
+        x1 += Fr::one();
+        c.data.packets[0].public[1] = encode(&x1);
         assert!(!satisfied(c));
     }
     #[test]

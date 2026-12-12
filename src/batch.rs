@@ -40,7 +40,7 @@ impl Bounds {
         self.events.max(2).next_power_of_two()
     }
     pub fn routing(self) -> usize {
-        (4 * self.events + 1).next_power_of_two()
+        (4 * self.events).next_power_of_two()
     }
     pub fn validate(self) -> Result<()> {
         if self.events == 0
@@ -224,7 +224,15 @@ pub fn load_native(
     bounds: Bounds,
     adversarial_advice: bool,
 ) -> Result<Native> {
-    load_native_internal(root, n, bounds, adversarial_advice, true)
+    load_native_internal(root, n, bounds, adversarial_advice, true, None)
+}
+pub fn load_native_with_packets(
+    root: &Path,
+    n: usize,
+    bounds: Bounds,
+    packets: Vec<Packet>,
+) -> Result<Native> {
+    load_native_internal(root, n, bounds, false, true, Some(packets))
 }
 fn load_native_internal(
     root: &Path,
@@ -232,6 +240,7 @@ fn load_native_internal(
     bounds: Bounds,
     adversarial_advice: bool,
     verify_closure: bool,
+    preloaded_packets: Option<Vec<Packet>>,
 ) -> Result<Native> {
     bounds.validate()?;
     if n == 0 || n > bounds.events {
@@ -246,9 +255,13 @@ fn load_native_internal(
     if code.instructions.len() > bounds.program {
         return Err("instruction capacity".into());
     }
-    let packets = (0..n)
-        .map(|i| load(root.join(format!("packets/event-{i}.json"))))
-        .collect::<Result<Vec<Packet>>>()?;
+    let packets = match preloaded_packets {
+        Some(ps) if ps.len() == n => ps,
+        Some(_) => return Err("preloaded packet count".into()),
+        None => (0..n)
+            .map(|i| load(root.join(format!("packets/event-{i}.json"))))
+            .collect::<Result<Vec<Packet>>>()?,
+    };
     let initial = relation::initial(&expected, Challenges::default())?;
     let (mut machine, _, _) = conservation::initial(&expected, Challenges::default())?;
     machine.program = Some(code.clone());
@@ -256,7 +269,7 @@ fn load_native_internal(
     let root_token = token_row(machine.live.get(&1).unwrap())?;
     let mut states = vec![];
     let mut advices = vec![];
-    let mut writes = vec![root_token.clone()];
+    let mut writes = vec![];
     let mut reads = vec![];
     let mut z = initial.clone();
     for (i, p) in packets.iter().enumerate() {
@@ -294,9 +307,12 @@ fn load_native_internal(
     if verify_closure {
         crate::journal::verify_seals(&policy, &expected, &z[10..14], &seals)?;
     }
-    writes.resize(4 * bounds.events + 1, vec![Fr::zero(); ROW]);
-    reads.resize(4 * bounds.events, vec![Fr::zero(); ROW]);
-    reads.push(vec![Fr::zero(); ROW]);
+    // Event 0 strictly consumes the unique created=0 root token (all produced
+    // tokens have created >= 4), so root is bound directly outside the Beneš network.
+    if reads.first() != Some(&root_token) {
+        return Err("root token first read".into());
+    }
+    reads.remove(0);
     let k = bounds.routing();
     writes.resize(k, vec![Fr::zero(); ROW]);
     reads.resize(k, vec![Fr::zero(); ROW]);
@@ -343,6 +359,13 @@ fn choose(b: &B, x: &[V], y: &[V]) -> SR<Vec<V>> {
         .map(|(a, c)| V::conditionally_select(b, a, c))
         .collect()
 }
+fn choose_state(b: &B, x: &[V], y: &[V]) -> SR<Vec<V>> {
+    let mut out = vec![V::zero(); 50];
+    for i in (0..14).chain(47..49) {
+        out[i] = V::conditionally_select(b, &x[i], &y[i])?;
+    }
+    Ok(out)
+}
 fn prefix(cs: ConstraintSystemRef<Fr>, cap: usize, n: usize, pinned: &V) -> SR<Vec<B>> {
     let flags = (0..cap)
         .map(|i| B::new_witness(cs.clone(), || Ok(i < n)))
@@ -364,12 +387,61 @@ fn state_variables(cs: ConstraintSystemRef<Fr>, values: &[Fr]) -> SR<Vec<V>> {
     }
     Ok(z)
 }
+pub fn public_from_native(data: &Native, bounds: Bounds) -> Result<Vec<Fr>> {
+    bounds.validate()?;
+    let n = data.packets.len();
+    if n == 0 || n > bounds.events {
+        return Err("statement capacity".into());
+    }
+    let m = n.max(2).next_power_of_two();
+    let mut input = vec![Fr::from(n as u64), Fr::from(m as u64)];
+    input.push(decode(
+        data.expected["program_root"]
+            .as_str()
+            .ok_or("program root")?,
+    )?);
+    input.extend([
+        Fr::from(data.expected["root_role"].as_u64().ok_or("root role")?),
+        Fr::from(data.expected["root_kind"].as_u64().ok_or("root kind")?),
+        Fr::from(data.expected["root_sku"].as_u64().unwrap_or(0)),
+    ]);
+    input.push(Fr::from(
+        if data.expected["adapter"].as_str() == Some("minimum") {
+            1u64
+        } else {
+            0
+        },
+    ));
+    input.extend_from_slice(&data.initial[4..9]);
+    input.extend_from_slice(&data.initial[10..14]);
+    input.push(data.initial[48]);
+    input.push(decode(
+        data.expected["final"].as_str().ok_or("final result")?,
+    )?);
+    input.extend_from_slice(&data.final_journal);
+    Ok(input)
+}
 /// Fixed-shape batch relation; native advice and routing controls are untrusted.
 pub fn synthesize(
     data: &Native,
     bounds: Bounds,
     conserve: bool,
 ) -> Result<ConstraintSystemRef<Fr>> {
+    let cs = ConstraintSystem::new_ref();
+    cs.set_optimization_goal(ark_relations::r1cs::OptimizationGoal::Constraints);
+    synthesize_into(cs.clone(), data, bounds, conserve, false)?;
+    Ok(cs)
+}
+/// Synthesize the fixed-shape batch relation directly into an existing `cs`,
+/// returning `(public_inputs, trace_columns, active_flags)` so callers avoid
+/// double-synthesis and matrix replay.
+pub fn synthesize_into(
+    cs: ConstraintSystemRef<Fr>,
+    data: &Native,
+    bounds: Bounds,
+    conserve: bool,
+    skip_zero_guard: bool,
+) -> Result<(Vec<V>, Vec<Vec<V>>, Vec<B>)> {
     bounds.validate()?;
     let n = data.packets.len();
     if n == 0 || n > bounds.events {
@@ -377,12 +449,14 @@ pub fn synthesize(
     }
     let m = n.max(2).next_power_of_two();
     let rows = bounds.rows();
-    let cs = ConstraintSystem::new_ref();
-    cs.set_optimization_goal(ark_relations::r1cs::OptimizationGoal::Weight);
-    // A power-of-two zero block separates the trace from the constant coefficient.
-    // This makes native-target trace recovery independent of unknown auxiliary logs.
-    for _ in 0..32*rows {witness(cs.clone(),Fr::zero())?.enforce_equal(&V::zero())?;}
-    // The next32*rows cells are the aligned trace, including six zero columns.
+    if !skip_zero_guard {
+        // A power-of-two zero block separates the trace from the constant coefficient.
+        // This makes native-target trace recovery independent of unknown auxiliary logs.
+        for _ in 0..32 * rows {
+            witness(cs.clone(), Fr::zero())?.enforce_equal(&V::zero())?;
+        }
+    }
+    // The next 32*rows cells are the aligned trace, including six zero columns.
     let all = data
         .packets
         .iter()
@@ -475,6 +549,21 @@ pub fn synthesize(
         .iter()
         .map(|v| public(cs.clone(), *v))
         .collect::<SR<Vec<_>>>()?;
+    let mut u_vars = Vec::with_capacity(22);
+    u_vars.extend([
+        n_public.clone(),
+        m_public.clone(),
+        source_root,
+        root_role,
+        root_kind,
+        root_sku,
+        profile,
+    ]);
+    u_vars.extend(init[4..9].iter().cloned());
+    u_vars.extend(init[10..14].iter().cloned());
+    u_vars.push(init[48].clone());
+    u_vars.push(final_output.clone());
+    u_vars.extend(closed.iter().cloned());
     let mut root = vec![V::zero(); ROW];
     root[0] = V::one();
     root[2] = V::one();
@@ -483,14 +572,16 @@ pub fn synthesize(
     root[10] = init[7].clone();
     root[12] = code[0][program::SKU - 1].clone();
     let mut actual = init.clone();
-    let mut writes = vec![root];
+    let required_bits = conservation::bounded_bits(&init[48], 17)?;
+    let selection_enabled = init[48].is_eq(&V::zero())?.not();
+    let mut writes = vec![];
     let mut reads = vec![];
     let mut queries = vec![];
     let mut query_pcs = vec![];
     for i in 0..bounds.events {
         let a = &active[i];
         let use_i = if i < n { i } else { 0 };
-        let eff = choose(a, &actual, &init)?;
+        let eff = choose_state(a, &actual, &init)?;
         let input = (0..WIDTH)
             .map(|j| V::conditionally_select(a, &trace[j][i], &trace[j][0]))
             .collect::<SR<Vec<_>>>()?;
@@ -512,14 +603,20 @@ pub fn synthesize(
             &input,
             bounds.counter_bits(),
         )?;
-        crate::selection::constrain(&eff[47..49], &candidate[47..49], &input)?;
+        crate::selection::constrain_with_encoded(
+            &eff[47..49],
+            &candidate[47..49],
+            &input,
+            &required_bits,
+            &selection_enabled,
+        )?;
         for row in rr {
             reads.push(choose(a, &row, &vec![V::zero(); ROW])?);
         }
         for row in ww {
             writes.push(choose(a, &row, &vec![V::zero(); ROW])?);
         }
-        actual = choose(a, &candidate, &actual)?;
+        actual = choose_state(a, &candidate, &actual)?;
     }
     let table = code
         .iter()
@@ -532,26 +629,28 @@ pub fn synthesize(
     actual[3].enforce_equal(&V::zero())?;
     actual[9].enforce_equal(&final_output)?;
     let seen = conservation::bounded_bits(&actual[47], 16)?;
-    let required = conservation::bounded_bits(&actual[48], 17)?;
     for i in 0..16 {
-        required[i].and(&seen[i].not())?.enforce_equal(&B::FALSE)?;
+        required_bits[i].and(&seen[i].not())?.enforce_equal(&B::FALSE)?;
     }
     for i in 0..4 {
         actual[10 + i].enforce_equal(&closed[i])?;
     }
-    reads.push(vec![V::zero(); ROW]);
-    let k = bounds.routing();
-    writes.resize(k, vec![V::zero(); ROW]);
-    reads.resize(k, vec![V::zero(); ROW]);
     if conserve {
+        for (x, y) in reads[0].iter().zip(&root) {
+            x.enforce_equal(y)?;
+        }
+        let mut routed_reads = reads[1..].to_vec();
+        let k = bounds.routing();
+        writes.resize(k, vec![V::zero(); ROW]);
+        routed_reads.resize(k, vec![V::zero(); ROW]);
         let routed = routing::constrain(cs.clone(), &writes, &data.routing)?;
-        for (a, b) in routed.iter().zip(&reads) {
+        for (a, b) in routed.iter().zip(&routed_reads) {
             for (x, y) in a.iter().zip(b) {
                 x.enforce_equal(y)?;
             }
         }
     }
-    Ok(cs)
+    Ok((u_vars, trace, active))
 }
 pub fn profile(root: &Path, n: usize, bounds: Bounds) -> Result<serde_json::Value> {
     let native = load_native(root, n, bounds, false)?;
@@ -644,7 +743,7 @@ mod tests {
             program: 4,
         };
         assert!(load_native(&root, 4, b, false).is_err());
-        let mut data = load_native_internal(&root, 4, b, false, false).unwrap();
+        let mut data = load_native_internal(&root, 4, b, false, false, None).unwrap();
         assert!(synthesize(&data, b, true).unwrap().is_satisfied().unwrap());
         let seals: Vec<crate::journal::Seal> = load(root.join("seals.json")).unwrap();
         assert_eq!(seals[0].count, 5);
